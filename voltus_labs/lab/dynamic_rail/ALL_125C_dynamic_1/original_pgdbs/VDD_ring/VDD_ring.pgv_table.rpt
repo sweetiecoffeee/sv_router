@@ -1,0 +1,28 @@
+                     Cell Name |     Power-Grid View |      Number of Instances
+-------------------------------------------------------------------------------
+                        ADDFXL |             StdCell |                       80
+                        ADDHXL |             StdCell |                       12
+                        AND2XL |             StdCell |                       28
+                       AOI22XL |             StdCell |                        8
+                         BUFX6 |             StdCell |                        1
+                         BUFX8 |             StdCell |                        4
+                      CLKBUFX2 |             StdCell |                        1
+                     CLKBUFX20 |             StdCell |                        1
+                      CLKBUFX3 |             StdCell |                        7
+                         INVXL |             StdCell |                       16
+                         MX2X1 |             StdCell |                       16
+                      NAND2BXL |             StdCell |                        8
+                       NAND2XL |             StdCell |                       28
+                      NAND3BXL |             StdCell |                        4
+                       NOR2BXL |             StdCell |                        9
+                        NOR2XL |             StdCell |                        9
+                        OA21XL |             StdCell |                        4
+                     OAI2BB1XL |             StdCell |                        4
+                         OR2XL |             StdCell |                        4
+                RING_CORNER_UL |                Tech |                        4
+                   RING_SWITCH |               Early |                      152
+                       SDFFQXL |             StdCell |                       32
+                     SDFFRHQX1 |             StdCell |                      176
+                  TLATNTSCAX12 |             StdCell |                        2
+                       XNOR2XL |             StdCell |                        8
+                        XOR2XL |             StdCell |                       16

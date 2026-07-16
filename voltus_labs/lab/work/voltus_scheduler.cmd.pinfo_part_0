@@ -1,0 +1,41 @@
+
+Begin Preparing Data for Parasitic Extraction
+.
+Dump of cell mapping and ignore
+Cell DECAP16 is ignored.
+Cell DECAP1 is ignored.
+Cell FILL64 is ignored.
+Cell FILL4 is ignored.
+Cell FILL32 is ignored.
+Cell DECAP2 is ignored.
+Cell FILL16 is ignored.
+Cell DECAP32 is ignored.
+Cell DECAP8 is ignored.
+Cell DECAP64 is ignored.
+Cell FILL1 is ignored.
+Cell DECAP4 is ignored.
+Cell FILL2 is ignored.
+Cell FILL8 is ignored.
+
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:01, mem(process/total/peak)=197.80MB/4505.97MB/2759.32MB)
+
+Begin Parasitic Extraction
+
+Nets to Extract:
+VSS
+VDD_external
+VDD_AO
+
+   0% at 15:07:16 07/16/2026 
+
+ 100% at 15:07:16 07/16/2026 
+
+Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=201.94MB/4506.06MB/2759.32MB)
+
+Hostname train15
+
+Wall clock 5.164074
+
+CPU time 0.280942
+
+Peak memory (process): 293814272

@@ -1,0 +1,17 @@
+Voltage source current:
+      Range  Source       Source        Location    Layer
+      Index  Current      Name          (um)
+      -----  --------     -------------------------------
+         1   -0.0000e+00A   VSSvsrc1   3.39, 375.35  METAL_5
+*
+* Data filtering results for voltage source current:
+  Minimum, Average, Maximum Voltage Source Current: 0.000A, 0.000A, 0.000A
+  Total Current: 0.000A
+    Range 1(    0.000A  -      0.000A ):         1 (100.00%)
+    Range 2(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 3(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 4(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 5(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 6(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 7(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 8(    0.000A  -      0.000A ):         0 (  0.00%)

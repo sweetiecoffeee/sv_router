@@ -1,0 +1,6 @@
+#INFO# Design: /tmp/innovus_temp_13069_train15_idec_vt27cD/eps_out_13069.def.gz | Library: ./era_vss/era_work/incremental_output0/pgv/techonly.cl
+#RAILVERSION# v21.17-s068_1
+#TITLE# TC_SUM
+#XLABEL# Time (ns)
+#YLABEL# Current (Amp)
+0 -0.1

@@ -1,0 +1,104 @@
+[07/15 15:45:23      0s] 
+[07/15 15:45:23      0s] Cadence Voltus(TM) IC Power Integrity Solution.
+[07/15 15:45:23      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[07/15 15:45:23      0s] 
+[07/15 15:45:23      0s] Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+[07/15 15:45:23      0s] Options:	
+[07/15 15:45:23      0s] Date:		Wed Jul 15 15:45:23 2026
+[07/15 15:45:23      0s] Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+[07/15 15:45:23      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
+[07/15 15:45:23      0s] 
+[07/15 15:45:23      0s] License:
+[07/15 15:45:23      0s] 		[15:45:23.050081] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+[07/15 15:45:23      0s] 		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+[07/15 15:45:23      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[07/15 15:45:29      5s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+[07/15 15:45:32      7s] @(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+[07/15 15:45:32      7s] @(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+[07/15 15:45:32      7s] @(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+[07/15 15:45:32      7s] @(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+[07/15 15:45:32      7s] @(#)CDS: CPE v22.10-p001
+[07/15 15:45:32      7s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[07/15 15:45:32      7s] @(#)CDS: SGN 21.20-d001 (11-Feb-2022) (64 bit executable, TkQt5.9.1)
+[07/15 15:45:32      7s] @(#)CDS: RCDB 11.15.0
+[07/15 15:45:32      7s] @(#)CDS: STYLUS 22.10-a006_1 (05/21/2022 01:23 PDT)
+[07/15 15:45:32      7s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[07/15 15:45:32      8s] **INFO: (TMPDIR-1001): Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_16112_EayLYE'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_16112_EayLYE'.
+[07/15 15:45:33      8s] Turn off visibility of signal net in Voltus by default.
+[07/15 15:45:33      8s] <CMD> setLayerPreference net -isVisible 0
+[07/15 15:45:33      8s] <CMD> setLayerPreference clock -isVisible 0
+[07/15 15:45:42      9s] <CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+[07/15 15:51:05     29s] <CMD> set_pg_library_mode -cell_decap_file ../data/voltus/decap.cmd
+[07/15 15:51:05     29s] 
+[07/15 15:51:05     29s] Usage: set_pg_library_mode [-help] [-add_ploc_cells <string>] [-bulk_ground_pins <string>]
+[07/15 15:51:05     29s]                            [-bulk_power_pins <string>] [-calculate_metal_layer_density {true false}]
+[07/15 15:51:05     29s]                            [-cell_decap_file <string>] [-cell_ploc_details <string>]
+[07/15 15:51:05     29s]                            -celltype {stdcells macros techonly} [-current_distribution <string>]
+[07/15 15:51:05     29s]                            [-custom_label <string>] [-decap_cells <string>] [-default_area_cap <string>]
+[07/15 15:51:05     29s]                            [-default_power_voltage <string>] [-design_qrc_layermap <string>]
+[07/15 15:51:05     29s]                            [-enable_distributed_processing {true false}]
+[07/15 15:51:05     29s]                            [-enable_multi_voltage_cap_generation {true false}]
+[07/15 15:51:05     29s]                            -extraction_tech_file <string> [-filler_cells <string>]
+[07/15 15:51:05     29s]                            [-fine_grain_memory_cell {true false}] [-gds_files <string>]
+[07/15 15:51:05     29s]                            [-gds_layermap <string>] [-generate_port_using_gds <string>]
+[07/15 15:51:05     29s]                            [-ground_pins <string>] [-ignore_gds_cells <string>]
+[07/15 15:51:05     29s]                            [-internal_ground_pins <string>] [-internal_power_pins <string>]
+[07/15 15:51:05     29s]                            [-layer_tap_node_distance <string>]
+[07/15 15:51:05     29s]                            [-layers_to_be_ignored_during_tap_creation <string>]
+[07/15 15:51:05     29s]                            [-layers_to_have_ports_created <string>] [-lef_layermap <string>]
+[07/15 15:51:05     29s]                            [-liberty_files <string>] [-max_metal_density_tile_dimension <string>]
+[07/15 15:51:05     29s]                            [-pin_shape_current_distribution <string>] [-power_pins <string>]
+[07/15 15:51:05     29s]                            [-powergate_finegrain_simulation {true false}]
+[07/15 15:51:05     29s]                            [-powergate_parameters <string>] [-powergate_parameters_file <string>]
+[07/15 15:51:05     29s]                            [-spice_corners <string>] [-spice_netlist_list_file <string>]
+[07/15 15:51:05     29s]                            [-spice_subckts <string>] [-spice_subckts_xyscaling <float>]
+[07/15 15:51:05     29s]                            [-stop@via <string>] [-tap_node_distance_file <string>]
+[07/15 15:51:05     29s]                            [-tech_gds_layermap <string>] [-temperature <string>]
+[07/15 15:51:05     29s]                            [-use_powergate_data_from_lib {true false}]
+[07/15 15:51:05     29s]                            [-cell_list_file <string> | -macros_config_file <string> | -exclude_cell_list_file <string>]
+[07/15 15:51:05     29s]                            [-spice_models <string> | -enable_device_size_current_distribution {true false}]
+[07/15 15:51:05     29s] 
+[07/15 15:51:05     29s] **ERROR: (IMPTCM-46):	Argument "" is required for command "set_pg_library_mode", either this option is not specified or an option prior to it is not specified correctly.
+  
+[07/15 15:51:54     33s] <CMD> set_pg_library_mode -celltype techonly -default_area_cap 0.01 -filler_cells FILL* -decap_cells DECAP* -extraction_tech_file ../data/qrc/gpdk090_9l.tch -lef_layermap ../data/voltus/lefdef.layermap -power_pins {VDD 0.9 VDDG 0.9 TVDD 0.9} -ground_pins VSS -powergate_parameters {{HEADER_SWITCH TVDD VDD 750 0.5 4.0e-8} {RING_SWITCH TVDD VDD 750 0.5 4.0e-8}}
+[07/15 15:53:25     42s] <CMD> generate_pg_library -output ./techonly_pgv
+[07/15 15:53:32     42s] Started PGV Library Generator at 15:53:24 07/15/2026
+[07/15 15:53:32     42s] 
+[07/15 15:53:32     42s] ** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+[07/15 15:53:32     42s] 	Mode: TECH 
+[07/15 15:53:32     42s] 	Capacitance: area_cap 
+[07/15 15:53:32     42s] 	Current Distribution: estimation 
+[07/15 15:53:32     42s] 	Grid Port Definition: LEF 
+[07/15 15:53:32     42s] 	Grid Current Sinks: LEF pin 
+[07/15 15:53:32     42s] 	Power Gate: yes
+[07/15 15:53:32     42s] 
+[07/15 15:53:32     42s] ** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+[07/15 15:53:32     42s] /home/idec/voltus_labs/data/lef/gsclib090_tech.lef
+[07/15 15:53:32     42s] /home/idec/voltus_labs/data/lef/gsclib090_macro.lef
+[07/15 15:53:32     42s] /home/idec/voltus_labs/data/lef/decap.lef
+[07/15 15:53:32     42s] /home/idec/voltus_labs/data/lef/pll.lef
+[07/15 15:53:32     42s] /home/idec/voltus_labs/data/lef/pso_header.lef
+[07/15 15:53:32     42s] /home/idec/voltus_labs/data/lef/pso_ring.lef
+[07/15 15:53:32     42s] /home/idec/voltus_labs/data/lef/buf_ao.lef
+[07/15 15:53:32     42s] 
+[07/15 15:53:32     42s] ** WARN:  (VOLTUS_LGEN-3577): Voltage for node GVDD has not been specified
+[07/15 15:53:32     42s] using "set_pg_library_mode -power_pins -ground_pins".  Using 1.2 as default
+[07/15 15:53:32     42s] voltage value.
+[07/15 15:53:32     42s] 
+[07/15 15:53:32     42s] ** INFO:  (VOLTUS_LGEN-3606): 
+[07/15 15:53:32     42s] Power Grid View Generation Statistics:
+[07/15 15:53:32     42s]         # Total number of cells: 503 
+[07/15 15:53:32     42s]         # TECH view created: 503 (100%)
+[07/15 15:53:32     42s] Finished PGV Library Generator at 15:53:32 07/15/2026 (cpu=0:00:01, real=0:00:08, peak mem=1342.62MB)
+[07/15 15:53:32     42s] Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:44, real=0:08:10, mem=1342.62MB)
+[07/15 16:06:40     91s] **INFO (INTERRUPT): One more Ctrl-C to exit Voltus IC Power Integrity Solution ...
+[07/15 16:06:40     91s] Voltus IC Power Integrity Solution terminated by user interrupt.
+[07/15 16:06:40     91s] 
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Wed Jul 15 16:06:40 2026
+  Total CPU time:     0:01:26
+  Total real time:    0:21:18
+  Peak memory (main): 1342.62MB
+

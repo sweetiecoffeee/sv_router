@@ -1,0 +1,43 @@
+{
+    "net_name": "VDD_AO",
+    "smg": {
+        "config": {
+            "name": "VDD_AO",
+            "output_path": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO",
+            "nominal_voltage": "0.899999976"
+        },
+        "result": {
+            "DefInstData": {
+                "path": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO\/VDD_AO.defInstData",
+                "type": "proto::voltus.def_instdata_mgr.proto.DefInstDataManager"
+            },
+            "layerInfo": {
+                "path": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO\/layerInfo",
+                "type": "proto.voltus.layer_manager.LayerManager"
+            },
+            "pgdb": {
+                "path": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO"
+            },
+            "cellview": {
+                "path": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO\/VDD_AO.cellviews",
+                "type": "txt"
+            },
+            "pgv_table": {
+                "path": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO\/VDD_AO.pgv_table.rpt",
+                "type": "txt"
+            },
+            "pg_candidate": {
+                "dir": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO\/pg_candidate",
+                "net": "VDD_AO"
+            },
+            "grid_report": {
+                "path": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO\/VDD_AO.grid.report",
+                "type": "txt"
+            },
+            "missing_pgv": {
+                "path": ".\/dynamic_rail\/ALL_125C_dynamic_1\/\/VDD_AO\/VDD_AO.missingPGVData.protobuf",
+                "type": "protobuf.VOLTUS.SMGDATA.MissingPGV"
+            }
+        }
+    }
+}

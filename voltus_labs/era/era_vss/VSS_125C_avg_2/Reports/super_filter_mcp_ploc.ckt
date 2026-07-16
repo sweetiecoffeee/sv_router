@@ -1,0 +1,39 @@
+.SUBCKT dummy
++ VSSvsrc8
++ VSSvsrc7
++ VSSvsrc4
++ VSSvsrc3
++ VSSvsrc6
++ VSSvsrc5
++ VSSvsrc2
++ VSSvsrc1
++ VSSvsrc10
++ VSSvsrc9
+
+*Header information for model connection protocol
+*[MCP Begin]
+*[MCP Version] 1.1
+*[Structure Type] DIE
+*[MCP Source] voltus_rail64 Version v21.17-s068_1 (03/14/2023 11:15:55)
+
+*[Coordinate Unit] um
+*[Connection] super_filter dummy 10
+*[Connection Type] PKG
+*[REM]
+*[REM] List of pins for power nets
+*[REM]
+*[Ground Nets]
+*VSSvsrc8 VSSvsrc8 VSS 28.59 0.5
+*VSSvsrc7 VSSvsrc7 VSS 28.59 379.5
+*VSSvsrc4 VSSvsrc4 VSS 113.59 0.5
+*VSSvsrc3 VSSvsrc3 VSS 113.59 379.5
+*VSSvsrc6 VSSvsrc6 VSS 198.59 0.5
+*VSSvsrc5 VSSvsrc5 VSS 198.59 379.5
+*VSSvsrc2 VSSvsrc2 VSS 283.59 0.5
+*VSSvsrc1 VSSvsrc1 VSS 283.59 299.5
+*VSSvsrc10 VSSvsrc10 VSS 1 375.35
+*VSSvsrc9 VSSvsrc9 VSS 1 3.39
+*[MCP End]
+*End of header information for model connection protocol
+
+.ENDS dummy

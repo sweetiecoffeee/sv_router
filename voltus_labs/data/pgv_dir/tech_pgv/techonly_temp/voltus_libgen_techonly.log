@@ -1,0 +1,59 @@
+
+*** Command file: /tmp/ssv_tmpdir_4179_0cBdPY/voltus_libgen_4179.cmd ***
+input_type pr_techonly
+setvar process_sub_conducting_layers true
+setvar output_directory_path ./techonly_pgv
+setvar generate_port_powerview true
+setvar library_name techonly
+setvar tech_file /servers/esd_noida/sakshin/voltus_labs/data/qrc/gpdk090_9l.tch
+include /servers/esd_noida/sakshin/voltus_labs/data/voltus/lefdef.layermap
+generic_power_names 0.9 {VDD}
+generic_power_names 0.9 {VDDG}
+generic_power_names 0.9 {TVDD}
+generic_ground_names 0.0 {VSS}
+cell_decap_area {*} 0.01
+port_power_gate cell HEADER_SWITCH supply TVDD switched VDD ron 750 idsat 0.5 ileak 4e-08
+port_power_gate cell RING_SWITCH supply TVDD switched VDD ron 750 idsat 0.5 ileak 4e-08
+filler_cell_list	{ \
+	FILL*\
+}
+decap_cell_list	{ \
+	DECAP*\
+}
+cell_list {*}
+detailed_powerview_cell_list {*}
+setvar default_frequency 200e+06
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_tech.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_macro.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pll.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/decap.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_header.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_ring.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/buf_ao.lef}
+
+***End of command file.***
+Started PGV Library Generator at 11:33:16 03/19/2019
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: TECH 
+	Capacitance: area_cap 
+	Current Distribution: estimation 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: LEF pin 
+	Power Gate: yes
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_tech.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_macro.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pll.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/decap.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_header.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_ring.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/buf_ao.lef
+
+** INFO:  (VOLTUS_LGEN-3606): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 503 
+        # TECH view created: 503 (100%)
+Finished PGV Library Generator at 11:34:23 03/19/2019 (cpu=0:00:03, real=0:01:07, peak mem=502.78MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:53, real=0:10:27, mem=502.69MB)

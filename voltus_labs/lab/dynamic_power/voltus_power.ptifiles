@@ -1,0 +1,5 @@
+VSS	./dynamic_power/dynamic_VSS.ptiavg
+VDD_AO	./dynamic_power/dynamic_VDD_AO.ptiavg
+VDD_column	./dynamic_power/dynamic_VDD_column.ptiavg
+VDD_ring	./dynamic_power/dynamic_VDD_ring.ptiavg
+VDD_external	./dynamic_power/dynamic_VDD_external.ptiavg

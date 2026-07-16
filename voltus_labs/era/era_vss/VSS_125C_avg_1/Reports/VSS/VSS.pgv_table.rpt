@@ -1,0 +1,45 @@
+                     Cell Name |     Power-Grid View |      Number of Instances
+-------------------------------------------------------------------------------
+                        ADDFXL |                Tech |                      400
+                        ADDHXL |                Tech |                       60
+                        AND2X8 |                Tech |                       21
+                        AND2XL |                Tech |                      140
+                      AOI222XL |                Tech |                        8
+                       AOI22XL |                Tech |                       32
+                        BUFX16 |                Tech |                       13
+                         BUFX6 |                Tech |                        2
+                         BUFX8 |                Tech |                        4
+                      CLKBUFX2 |                Tech |                        8
+                     CLKBUFX20 |                Tech |                       20
+                      CLKBUFX3 |                Tech |                       35
+                      CLKBUFX6 |                Tech |                        1
+                     CLKINVX20 |                Tech |                        1
+                      CLKMX2X3 |                Tech |                        1
+                         FILL1 |                Tech |                     1390
+                        FILL16 |                Tech |                      489
+                         FILL2 |                Tech |                     1309
+                        FILL32 |                Tech |                      210
+                         FILL4 |                Tech |                     1207
+                        FILL64 |                Tech |                      369
+                         FILL8 |                Tech |                     1001
+                 HEADER_SWITCH |                Tech |                       76
+                         INVXL |                Tech |                      111
+                         MX2X1 |                Tech |                       80
+                      NAND2BXL |                Tech |                       40
+                       NAND2XL |                Tech |                      140
+                      NAND3BXL |                Tech |                       20
+                       NOR2BXL |                Tech |                       45
+                        NOR2XL |                Tech |                       45
+                        OA21XL |                Tech |                       20
+                     OAI2BB1XL |                Tech |                       12
+                         OR2XL |                Tech |                       20
+                RING_CORNER_UL |                Tech |                        4
+                   RING_SWITCH |                Tech |                      152
+                       SDFFQXL |                Tech |                      160
+                     SDFFRHQX1 |                Tech |                      880
+                  TLATNTSCAX12 |                Tech |                        5
+                   TLATNTSCAX6 |                Tech |                        1
+                       XNOR2XL |                Tech |                       40
+                        XOR2XL |                Tech |                       80
+      current_region_ERA1_id_1 |      Current Region |                        1
+                           pll |                Tech |                        1

@@ -1,0 +1,17 @@
+
+Results for reff:
+=================
+
+*
+* Data filtering results for Effective Resistance:
+	Minimum, Average, Maximum Effective resistance: 2.80054Ohm, 8.60728Ohm, 18.3524Ohm
+	Range 1( 16.4084Ohm -  18.3542Ohm):       94 (3.51%)
+	Range 2( 14.4644Ohm -  16.4084Ohm):       90 (3.36%)
+	Range 3( 12.5204Ohm -  14.4644Ohm):       94 (3.51%)
+	Range 4( 10.5765Ohm -  12.5204Ohm):      155 (5.79%)
+	Range 5( 8.63248Ohm -  10.5765Ohm):      845 (31.55%)
+	Range 6(  6.6885Ohm -  8.63248Ohm):      676 (25.24%)
+	Range 7( 4.74452Ohm -   6.6885Ohm):      504 (18.82%)
+	Range 8( 2.80026Ohm -  4.74452Ohm):      220 (8.22%)
+
+

@@ -1,0 +1,7 @@
+#Mapping of always-on and equivalent switch rails:
+
+VSS  0V
+VDD_AO  0.9V
+   |---VDD_column  0.9V
+   |---VDD_ring  0.9V
+VDD_external  0.9V

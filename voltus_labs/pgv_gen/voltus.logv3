@@ -1,0 +1,122 @@
+[07/15 16:32:01      0s] 
+[07/15 16:32:01      0s] Cadence Voltus(TM) IC Power Integrity Solution.
+[07/15 16:32:01      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[07/15 16:32:01      0s] 
+[07/15 16:32:01      0s] Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+[07/15 16:32:01      0s] Options:	
+[07/15 16:32:01      0s] Date:		Wed Jul 15 16:32:01 2026
+[07/15 16:32:01      0s] Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+[07/15 16:32:01      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
+[07/15 16:32:01      0s] 
+[07/15 16:32:01      0s] License:
+[07/15 16:32:01      0s] 		[16:32:01.050025] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+[07/15 16:32:01      0s] 		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+[07/15 16:32:01      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[07/15 16:32:08      5s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+[07/15 16:32:10      7s] @(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+[07/15 16:32:10      7s] @(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+[07/15 16:32:10      7s] @(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+[07/15 16:32:10      7s] @(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+[07/15 16:32:10      7s] @(#)CDS: CPE v22.10-p001
+[07/15 16:32:10      7s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[07/15 16:32:10      7s] @(#)CDS: SGN 21.20-d001 (11-Feb-2022) (64 bit executable, TkQt5.9.1)
+[07/15 16:32:10      7s] @(#)CDS: RCDB 11.15.0
+[07/15 16:32:10      7s] @(#)CDS: STYLUS 22.10-a006_1 (05/21/2022 01:23 PDT)
+[07/15 16:32:10      7s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[07/15 16:32:11      8s] **INFO: (TMPDIR-1001): Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_60141_KBfX4N'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_60141_KBfX4N'.
+[07/15 16:32:11      8s] Turn off visibility of signal net in Voltus by default.
+[07/15 16:32:11      8s] <CMD> setLayerPreference net -isVisible 0
+[07/15 16:32:11      8s] <CMD> setLayerPreference clock -isVisible 0
+[07/15 16:32:21      9s] <CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+[07/15 16:37:23     41s] <CMD> set_pg_library_mode -celltype macros -spice_subckts ../data/netlists/pll.sp -spice_models ../data/netlists/spectre_load.sp -spice_corners {{}} -gds_files ../data/gds/pll.gds -gds_layermap ../data/voltus/gds.layermap -extraction_tech_file ../data/qrc/gpdk090_9l.tch -lef_layermap ../data/voltus/lefdef.layermap -power_pins {VDD 0.9} -ground_pins VSS -cell_list_file ../data/voltus/macro.list -current_distribution propagation -stop@via CONT -powergate_finegrain_simulation false
+[07/15 16:37:49     42s] <CMD> generate_pg_library -output ./macro_pgv
+[07/15 16:37:49     42s] 
+[07/15 16:37:49     42s] ** INFO:  (VOLTUS_LGEN-3449): Layer(s) CSUBSTRATE, SOURCE_DRAIN defined in
+[07/15 16:37:49     42s] technology file are neither present in lefdef layer map nor in gds layer
+[07/15 16:37:49     42s] map files.
+[07/15 16:37:49     42s] Started PGV Library Generator at 16:37:48 07/15/2026
+[07/15 16:37:49     42s] 
+[07/15 16:37:49     42s] ** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+[07/15 16:37:49     42s] 	Mode: allcells 
+[07/15 16:37:49     42s] 	Capacitance: simulation_based 
+[07/15 16:37:49     42s] 	Current Distribution: estimation 
+[07/15 16:37:49     42s] 	Grid Port Definition: LEF 
+[07/15 16:37:49     42s] 	Grid Current Sinks: CONT 
+[07/15 16:37:49     42s] 	Power Gate: no
+[07/15 16:37:49     42s] 
+[07/15 16:37:49     42s] ** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+[07/15 16:37:49     42s] /home/idec/voltus_labs/data/lef/gsclib090_tech.lef
+[07/15 16:37:49     42s] /home/idec/voltus_labs/data/lef/gsclib090_macro.lef
+[07/15 16:37:49     42s] /home/idec/voltus_labs/data/lef/decap.lef
+[07/15 16:37:49     42s] /home/idec/voltus_labs/data/lef/pll.lef
+[07/15 16:37:49     42s] /home/idec/voltus_labs/data/lef/pso_header.lef
+[07/15 16:37:49     42s] /home/idec/voltus_labs/data/lef/pso_ring.lef
+[07/15 16:37:49     42s] /home/idec/voltus_labs/data/lef/buf_ao.lef
+[07/15 16:37:49     42s] 
+[07/15 16:37:49     42s] ** INFO:  (VOLTUS_LGEN-3597): Processing GDS files: 
+[07/15 16:37:49     42s] /home/idec/voltus_labs/data/gds/pll.gds
+[07/15 16:37:49     42s] 
+[07/15 16:37:49     42s] Begin Reading GDS for LEF generation 
+[07/15 16:37:49     42s] 
+[07/15 16:37:49     42s] Ended Reading GDS for LEF generation : (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=70.78MB/2912.08MB/1330.64MB)
+[07/15 16:37:50     42s] 
+[07/15 16:37:50     42s] Begin running Spectre for device characterization
+[07/15 16:37:51     42s]   0% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s]  12% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s]  28% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s]  43% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s]  59% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s]  75% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s]  90% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s] 100% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s] Ended running Spectre for device characterization: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=25.45MB/3155.64MB/1362.88MB)
+[07/15 16:37:51     42s] ** INFO:  (VOLTUS_LSIM-5369): There are no power gate cells in the netlist.
+[07/15 16:37:51     42s]   0% at 16:37:51 07/15/2026
+[07/15 16:37:51     42s] 
+[07/15 16:37:51     42s] Begin Reading GDS for parasitic extraction 
+[07/15 16:38:21     42s] .
+[07/15 16:38:21     42s] 
+[07/15 16:38:21     42s] Ended Reading GDS for parasitic extraction : (cpu=0:00:00, real=0:00:30, mem(process/total/peak)=79.79MB/2990.51MB/1363.39MB)
+[07/15 16:38:21     42s] 
+[07/15 16:38:21     42s] ** INFO:  (VOLTUS_LGEN-3258): Extracting pll, 0 more cells to extract.
+[07/15 16:38:21     42s] 
+[07/15 16:38:21     42s] ** INFO:  (VOLTUS_LGEN-3718): Using up to 1 cpus for parallel processing.
+[07/15 16:38:34     42s] 
+[07/15 16:38:34     42s] ** INFO:  (VOLTUS_LGEN-3265): 
+[07/15 16:38:34     42s] Power Grid View Generation Statistics:
+[07/15 16:38:34     42s]         # Total number of cells: 1 
+[07/15 16:38:34     42s]         # EARLY view created: 1 (100%)
+[07/15 16:38:34     42s]         # IR view created: 1 (100%)
+[07/15 16:38:34     42s]         # EM view created: 1 (100%)
+[07/15 16:38:34     42s] 
+[07/15 16:38:34     42s] Finished PGV Library Generator at 16:38:34 07/15/2026 (cpu=0:00:10, real=0:00:46, peak mem=1540.91MB)
+[07/15 16:38:34     42s] Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:52, real=0:06:35, mem=1341.68MB)
+[07/15 16:41:09    110s] <CMD_INTERNAL> zoomBox -15.52900 -31.62100 284.53100 130.69200 .uiCellView.win
+[07/15 16:42:13    113s] <CMD_INTERNAL> zoomBox -5.77300 -6.30600 57.05100 27.67800 .uiCellView.win
+[07/15 16:42:13    113s] <CMD_INTERNAL> zoomBox -2.43700 -1.00400 30.35900 16.73700 .uiCellView.win
+[07/15 16:42:14    113s] <CMD_INTERNAL> zoomBox -3.83800 -3.40700 41.55700 21.14900 .uiCellView.win
+[07/15 16:42:14    113s] <CMD_INTERNAL> zoomBox -5.77500 -6.73100 57.05500 27.25600 .uiCellView.win
+[07/15 16:42:33    114s] <CMD_INTERNAL> zoomBox 0.20900 1.32200 54.25300 30.55600 .uiCellView.win
+[07/15 16:42:33    114s] <CMD_INTERNAL> zoomBox 1.91900 3.66300 40.96600 24.78500 .uiCellView.win
+[07/15 16:42:37    114s] <CMD_INTERNAL> zoomBox 5.53900 8.37500 26.79300 19.87200 .uiCellView.win
+[07/15 16:42:37    114s] <CMD_INTERNAL> zoomBox -1.41800 1.93200 46.48400 27.84400 .uiCellView.win
+[07/15 16:42:37    114s] <CMD_INTERNAL> zoomBox -6.06700 -2.51200 60.23500 33.35300 .uiCellView.win
+[07/15 16:42:38    114s] <CMD_INTERNAL> zoomBox -7.56500 -5.47500 70.43700 36.71900 .uiCellView.win
+[07/15 16:42:39    114s] <CMD_INTERNAL> zoomBox -8.49900 -9.44300 83.26800 40.19700 .uiCellView.win
+[07/15 16:43:02    115s] <CMD_INTERNAL> zoomBox -0.40800 -0.86300 53.63700 28.37200 .uiCellView.win
+[07/15 16:43:02    115s] <CMD_INTERNAL> zoomBox 0.37400 0.14200 46.31300 24.99200 .uiCellView.win
+[07/15 16:43:03    115s] <CMD_INTERNAL> zoomBox 1.03800 0.99600 40.08700 22.11900 .uiCellView.win
+[07/15 16:43:03    115s] <CMD_INTERNAL> zoomBox 1.60300 1.72200 34.79500 19.67700 .uiCellView.win
+[07/15 16:43:03    115s] <CMD_INTERNAL> zoomBox 2.08300 2.33900 30.29700 17.60100 .uiCellView.win
+[07/15 16:43:04    116s] <CMD_INTERNAL> zoomBox -2.41200 -3.43800 72.39500 37.02800 .uiCellView.win
+[07/15 16:43:04    116s] <CMD_INTERNAL> zoomBox -5.18600 -7.00000 98.35400 49.00800 .uiCellView.win
+[07/15 16:43:05    116s] <CMD_INTERNAL> zoomBox -3.68700 -5.07500 84.32200 42.53200 .uiCellView.win
+[07/15 16:44:43    121s] 
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Wed Jul 15 16:44:43 2026
+  Total CPU time:     0:01:16
+  Total real time:    0:12:44
+  Peak memory (main): 1540.91MB
+

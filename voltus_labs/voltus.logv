@@ -1,0 +1,109 @@
+[07/16 10:26:04      0s] 
+[07/16 10:26:04      0s] Cadence Voltus(TM) IC Power Integrity Solution.
+[07/16 10:26:04      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[07/16 10:26:04      0s] 
+[07/16 10:26:04      0s] Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+[07/16 10:26:04      0s] Options:	
+[07/16 10:26:04      0s] Date:		Thu Jul 16 10:26:04 2026
+[07/16 10:26:04      0s] Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+[07/16 10:26:04      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
+[07/16 10:26:04      0s] 
+[07/16 10:26:04      0s] License:
+[07/16 10:26:04      0s] 		[10:26:04.050025] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+[07/16 10:26:04      0s] 		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+[07/16 10:26:04      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[07/16 10:26:19      5s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+[07/16 10:26:23      8s] @(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+[07/16 10:26:23      8s] @(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+[07/16 10:26:23      8s] @(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+[07/16 10:26:23      8s] @(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+[07/16 10:26:23      8s] @(#)CDS: CPE v22.10-p001
+[07/16 10:26:23      8s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[07/16 10:26:23      8s] @(#)CDS: SGN 21.20-d001 (11-Feb-2022) (64 bit executable, TkQt5.9.1)
+[07/16 10:26:23      8s] @(#)CDS: RCDB 11.15.0
+[07/16 10:26:23      8s] @(#)CDS: STYLUS 22.10-a006_1 (05/21/2022 01:23 PDT)
+[07/16 10:26:23      8s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[07/16 10:26:23      8s] **INFO: (TMPDIR-1001): Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_3360_Jhs50c'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_3360_Jhs50c'.
+[07/16 10:26:25      8s] Turn off visibility of signal net in Voltus by default.
+[07/16 10:26:25      8s] <CMD> setLayerPreference net -isVisible 0
+[07/16 10:26:25      8s] <CMD> setLayerPreference clock -isVisible 0
+[07/16 10:27:44     12s] <CMD> set_power -help
+[07/16 10:27:44     12s] 
+[07/16 10:27:44     12s] Usage: set_power [-help] [<value>] [-ascii_power_file <string>] [-cell <string>] [-clock <string>]
+[07/16 10:27:44     12s]                  [-custom_macro_pwl <string>] [-default_dynamic_pgv_mode <string>]
+[07/16 10:27:44     12s]                  [-dynamic_async_mode <string>] [-dynamic_switch_pattern <string>]
+[07/16 10:27:44     12s]                  [-exclude_clock <string>] [-exclude_ddv_modes <string>] [-force]
+[07/16 10:27:44     12s]                  [-include_ddv_modes <string>] [-instance <string>] [-internal] [-leakage]
+[07/16 10:27:44     12s]                  [-no_propagation] [-pg_net <string>] [-pg_pin <string>] [-pin <string>] [-pwl]
+[07/16 10:27:44     12s]                  [-region <string>] [-repeat] [-reset] [-scale_factor <string>] [-static_mode <string>]
+[07/16 10:27:44     12s]                  [-sticky] [-switching] [-trigger_time_adjustment <string>]
+[07/16 10:27:44     12s] 
+[07/16 10:27:44     12s] -help                                # Prints out the command usage
+[07/16 10:27:44     12s] <value>                              # Specifies power in milliwatts during static power calculation or
+[07/16 10:27:44     12s]                                      # piecewise linear ( -pwl ) current waveform in ns and mA, during
+[07/16 10:27:44     12s]                                      # dynamic power calculation for cell or instance. (string, optional)
+[07/16 10:27:44     12s] -ascii_power_file <string>           # Specifies the name of an instance list file. This file contains
+[07/16 10:27:44     12s]                                      # the list of instances in the format: 'instance_name power_value <
+[07/16 10:27:44     12s]                                      # pin_name >'. (string, optional)
+[07/16 10:27:44     12s] -cell <string>                       # Specifies the cell name. If the cell or instance name is not
+[07/16 10:27:44     12s]                                      # specified, the power will be distributed to all rails.
+[07/16 10:27:44     12s]                                      # (string, optional)
+[07/16 10:27:44     12s] -clock <string>                      # Specifies the power value for clock networks. list of clocks|all
+[07/16 10:27:44     12s]                                      # (string, optional)
+[07/16 10:27:44     12s] -custom_macro_pwl <string>           # Specifies to use a custom trigger file to apply instance or cell
+[07/16 10:27:44     12s]                                      # PWL waveforms. (string, optional)
+[07/16 10:27:44     12s] -default_dynamic_pgv_mode <string>   # default ddv mode (string, optional)
+[07/16 10:27:44     12s] -dynamic_async_mode <string>         # Specifies instance or cell asynchronous mode. (string, optional)
+[07/16 10:27:44     12s] -dynamic_switch_pattern <string>     # Specifies stimulus pattern on the pins of an instance and cell.
+[07/16 10:27:44     12s]                                      # (string, optional)
+[07/16 10:27:44     12s] -exclude_clock <string>              # Excludes clock networks when specifying a scale factor or power
+[07/16 10:27:44     12s]                                      # specification for the whole design. clocks to exclude|all
+[07/16 10:27:44     12s]                                      # (string, optional)
+[07/16 10:27:44     12s] -exclude_ddv_modes <string>          # DDV modes excluded (string, optional)
+[07/16 10:27:44     12s] -force                               # Specifies to apply the set_power command even if there are
+[07/16 10:27:44     12s]                                      # Verilog mismatches. (bool, optional)
+[07/16 10:27:44     12s] -include_ddv_modes <string>          # DDV modes included (string, optional)
+[07/16 10:27:44     12s] -instance <string>                   # Specifies the instance name. If the cell or instance name is not
+[07/16 10:27:44     12s]                                      # specified, the power will be distributed to all rails.
+[07/16 10:27:44     12s]                                      # (string, optional)
+[07/16 10:27:44     12s] -internal                            # Specifies the target internal power of the design, cell, or
+[07/16 10:27:44     12s]                                      # instance. (bool, optional)
+[07/16 10:27:44     12s] -leakage                             # Specifies the target leakage power of the design, cell, instance,
+[07/16 10:27:44     12s]                                      # or power net. (bool, optional)
+[07/16 10:27:44     12s] -no_propagation                      # Support post state-propagation user-defined dynamic switch
+[07/16 10:27:44     12s]                                      # pattern (bool, optional)
+[07/16 10:27:44     12s] -pg_net <string>                     # The specified power or pwl for the cell, instance or design is
+[07/16 10:27:44     12s]                                      # applied to the specified rail. (string, optional)
+[07/16 10:27:44     12s] -pg_pin <string>                     # Specifies switch pattern to a specific pg pin on instance.
+[07/16 10:27:44     12s]                                      # (string, optional)
+[07/16 10:27:44     12s] -pin <string>                        # Specifies pin-wise power numbers for a specific instance.
+[07/16 10:27:44     12s]                                      # (string, optional)
+[07/16 10:27:44     12s] -pwl                                 # Specifies that power argument ( power | pwl ) is a waveform
+[07/16 10:27:44     12s]                                      # rather than a power number. (bool, optional)
+[07/16 10:27:44     12s] -region <string>                     # Specifies region for power target. (string, optional)
+[07/16 10:27:44     12s] -repeat                              # Repeats dynamic switch pattern of all the clock cycles in the
+[07/16 10:27:44     12s]                                      # simulation period. (bool, optional)
+[07/16 10:27:44     12s] -reset                               # Resets all specified options back to default values.
+[07/16 10:27:44     12s]                                      # (bool, optional)
+[07/16 10:27:44     12s] -scale_factor <string>               # Scales the power value by the specified scale factor.
+[07/16 10:27:44     12s]                                      # (string, optional)
+[07/16 10:27:44     12s] -static_mode <string>                # static MvMf mode (string, optional)
+[07/16 10:27:44     12s] -sticky                              # Applies the simulation based PWL waveform as is, to the specified
+[07/16 10:27:44     12s]                                      # cell/instance for dynamic power analysis. (bool, optional)
+[07/16 10:27:44     12s] -switching                           # Specifies the target switching power of the design, cell, or
+[07/16 10:27:44     12s]                                      # instance. (bool, optional)
+[07/16 10:27:44     12s] -trigger_time_adjustment <string>    # Specified trigger_time_adjustment will be used to shift tool
+[07/16 10:27:44     12s]                                      # calculated trigger time of a memory/macro (string, optional)
+[07/16 10:27:44     12s] 
+[07/16 10:27:44     12s] 
+[07/16 14:07:05    698s] **INFO (INTERRUPT): One more Ctrl-C to exit Voltus IC Power Integrity Solution ...
+[07/16 14:07:06    698s] Voltus IC Power Integrity Solution terminated by user interrupt.
+[07/16 14:07:06    698s] 
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Thu Jul 16 14:07:06 2026
+  Total CPU time:     0:11:39
+  Total real time:    3:41:17
+  Peak memory (main): 1291.87MB
+

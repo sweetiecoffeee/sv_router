@@ -1,0 +1,1 @@
+create_current_region  area="0.000000 0.000000 355.000000 380.000000 label=ERA1 layer=Metal4 pwrnet=VSS current=100.000000mA 

@@ -1,0 +1,24 @@
+                     Cell Name |     Power-Grid View |      Number of Instances
+-------------------------------------------------------------------------------
+                        ADDFXL |             StdCell |                       80
+                        ADDHXL |             StdCell |                       12
+                        AND2XL |             StdCell |                       28
+                       AOI22XL |             StdCell |                        8
+                        BUFX16 |             StdCell |                        6
+                      CLKBUFX2 |             StdCell |                        2
+                     CLKBUFX20 |             StdCell |                        3
+                      CLKBUFX3 |             StdCell |                        7
+                         INVXL |             StdCell |                       16
+                         MX2X1 |             StdCell |                       16
+                      NAND2BXL |             StdCell |                        8
+                       NAND2XL |             StdCell |                       28
+                      NAND3BXL |             StdCell |                        4
+                       NOR2BXL |             StdCell |                        9
+                        NOR2XL |             StdCell |                        9
+                        OA21XL |             StdCell |                        4
+                     OAI2BB1XL |             StdCell |                        4
+                         OR2XL |             StdCell |                        4
+                       SDFFQXL |             StdCell |                       32
+                     SDFFRHQX1 |             StdCell |                      176
+                       XNOR2XL |             StdCell |                        8
+                        XOR2XL |             StdCell |                       16

@@ -1,0 +1,144 @@
+
+  XTC64 - Circuit Extractor - Version 22.10-XP-2022-08-01.adrian (08/01/2022 14:53:57)
+--------------------------------------------------------
+   Copyright (c) 2007, Cadence Design Systems, Inc.
+
+INFO: Command line:
+ /tools/CADENCE/VOLTUS/tools.lnx86/voltus_components/xp_tools/anls/sub/bin.ACTUAL/voltus_libgds \
+    ./macro_pgv/macros_pll_temp/XTC_EXTLibgenXTCAuxCmdFile1.ncl ./macro_pgv/macros_pll_temp/lvsNeuXtcCmdFile.cmd \
+    ./macro_pgv/macros_pll_temp/XTC_EXTLibgenXTCAuxCmdFile2.ncl -slave
+
+INFO: User: idec
+INFO: Path: /home/idec/voltus_labs/pgv_gen
+INFO: Host: train15
+INFO: Time: Wed Jul 15 16:37:51 2026
+
+INFO: Current Process Limit (in bytes):
+    Data Size	: 4294967295k
+    File Size	: 4294967295k
+    Memory	: 4294967295k
+    Stack Size	: 64512k
+
+INFO: Write derived layers into file derived_layers.xtc.
+INFO: Start Reading GDSII file [./macro_pgv/macros_pll_temp/LibgenGeneratedForeigns.gds]...
+INFO: Reading struct <pll_SHC>....
+INFO: pll_SHC has 0 metal, 0 diff, 0 poly, 0 via, 0 li, 1 instances
+INFO: End Reading GDSII file...
+INFO: Start Reading GDSII file [/home/idec/voltus_labs/data/gds/pll.gds]...
+INFO: Reading struct <VIA5ARRAY_CDNS_396445569920>....
+INFO: Identified VIA5ARRAY_CDNS_396445569920 for via cell explode.
+INFO: VIA5ARRAY_CDNS_396445569920 has 2 metal, 0 diff, 0 poly, 6 via, 0 li, 0 instances
+INFO: Reading struct <VIA4ARRAY_CDNS_396445569921>....
+INFO: Identified VIA4ARRAY_CDNS_396445569921 for via cell explode.
+INFO: VIA4ARRAY_CDNS_396445569921 has 2 metal, 0 diff, 0 poly, 6 via, 0 li, 0 instances
+INFO: Reading struct <VIA3ARRAY_CDNS_396445569922>....
+INFO: Identified VIA3ARRAY_CDNS_396445569922 for via cell explode.
+INFO: VIA3ARRAY_CDNS_396445569922 has 2 metal, 0 diff, 0 poly, 6 via, 0 li, 0 instances
+INFO: Reading struct <VIA2ARRAY_CDNS_396445569923>....
+INFO: Identified VIA2ARRAY_CDNS_396445569923 for via cell explode.
+INFO: VIA2ARRAY_CDNS_396445569923 has 2 metal, 0 diff, 0 poly, 6 via, 0 li, 0 instances
+INFO: Reading struct <VIA1ARRAY_CDNS_396445569924>....
+INFO: Identified VIA1ARRAY_CDNS_396445569924 for via cell explode.
+INFO: VIA1ARRAY_CDNS_396445569924 has 2 metal, 0 diff, 0 poly, 6 via, 0 li, 0 instances
+INFO: Reading struct <VIA1X>....
+INFO: Identified VIA1X for via cell explode.
+INFO: VIA1X has 2 metal, 0 diff, 0 poly, 1 via, 0 li, 0 instances
+INFO: Reading struct <VIA2X>....
+INFO: Identified VIA2X for via cell explode.
+INFO: VIA2X has 2 metal, 0 diff, 0 poly, 1 via, 0 li, 0 instances
+INFO: Reading struct <VIA1V>....
+INFO: Identified VIA1V for via cell explode.
+INFO: VIA1V has 2 metal, 0 diff, 0 poly, 1 via, 0 li, 0 instances
+INFO: Reading struct <VIA2H>....
+INFO: Identified VIA2H for via cell explode.
+INFO: VIA2H has 2 metal, 0 diff, 0 poly, 1 via, 0 li, 0 instances
+INFO: Reading struct <VIA2TOS>....
+INFO: Identified VIA2TOS for via cell explode.
+INFO: VIA2TOS has 2 metal, 0 diff, 0 poly, 1 via, 0 li, 0 instances
+INFO: Reading struct <VIA1H>....
+INFO: Identified VIA1H for via cell explode.
+INFO: VIA1H has 2 metal, 0 diff, 0 poly, 1 via, 0 li, 0 instances
+INFO: Reading struct <AND3X8>....
+INFO: AND3X8 has 55 metal, 2 diff, 51 poly, 85 via, 0 li, 0 instances
+INFO: Reading struct <AND2X8>....
+INFO: AND2X8 has 46 metal, 2 diff, 39 poly, 74 via, 0 li, 0 instances
+INFO: Reading struct <DFFSRX4>....
+INFO: DFFSRX4 has 172 metal, 2 diff, 108 poly, 183 via, 0 li, 0 instances
+INFO: Reading struct <FILL64>....
+INFO: Identified FILL64 for via cell explode.
+INFO: FILL64 has 6 metal, 2 diff, 0 poly, 128 via, 0 li, 0 instances
+INFO: Reading struct <FILL16>....
+INFO: Identified FILL16 for via cell explode.
+INFO: FILL16 has 4 metal, 2 diff, 0 poly, 32 via, 0 li, 0 instances
+INFO: Reading struct <FILL1>....
+INFO: Identified FILL1 for via cell explode.
+INFO: FILL1 has 4 metal, 2 diff, 0 poly, 2 via, 0 li, 0 instances
+INFO: Reading struct <FILL4>....
+INFO: Identified FILL4 for via cell explode.
+INFO: FILL4 has 4 metal, 2 diff, 0 poly, 8 via, 0 li, 0 instances
+INFO: Reading struct <pll>....
+INFO: pll has 90 metal, 0 diff, 0 poly, 0 via, 0 li, 263 instances
+INFO: End Reading GDSII file...
+INFO: Start loading Ports from file "./macro_pgv/macros_pll_temp/XtcPortLabelFile"....
+INFO: Writing command file report in file "./macro_pgv/macros_pll_temp/cmd.report".
+INFO: Writing the values of XTC variables in file "./macro_pgv/macros_pll_temp/vars.report".
+WARNING: GDS layer 38 (METAL_7 in command file) did not appear in GDS files.
+WARNING: GDS layer 40 (METAL_8 in command file) did not appear in GDS files.
+WARNING: GDS layer 42 (METAL_9 in command file) did not appear in GDS files.
+WARNING: GDS layer 37 (VIA_6 in command file) did not appear in GDS files.
+WARNING: GDS layer 39 (VIA_7 in command file) did not appear in GDS files.
+WARNING: GDS layer 41 (VIA_8 in command file) did not appear in GDS files.
+WARNING: GDS layer 63, datatype 0 appeared in GDS file but not declared in the command file.
+WARNING: GDS layer 2, datatype 0 appeared in GDS file but not declared in the command file.
+WARNING: GDS layer 4, datatype 0 appeared in GDS file but not declared in the command file.
+WARNING: GDS layer 1, datatype 0 appeared in GDS file but not declared in the command file.
+INFO: Start Pre-Extraction Process...
+INFO: Total of 3 Structures are scheduled to be extracted.
+INFO: End Pre-Extraction Process...
+INFO: Start Extracting Structures...
+INFO: (3) Extracting Structure: DFFSRX4 ...
+INFO: (2) Extracting Structure: AND3X8 ...
+INFO: (1) Extracting Structure: pll_SHC ...
+WARNING: Improper overlap or connection at or near [8, 10] in structure pll_SHC between layers METAL_1_out and junk1.
+WARNING: Improper overlap or connection at or near [1, 14] in structure pll_SHC between layers junk1 and METAL_1_out.
+INFO: --- Start explosion
+INFO: Auto-explode pll_SHC completed (5 instances)...
+INFO: Delete derived layers.
+INFO: End Extracting Structures...
+INFO: Validating port file(s) ...
+ERROR: File ./macro_pgv/macros_pll_temp/XtcPortLabelFile, Line 3: Port reset @ (1.62, 0.2875) does not touch any geometry
+ERROR: File ./macro_pgv/macros_pll_temp/XtcPortLabelFile, Line 5: Port control2 @ (5.62, 0.2875) does not touch any geometry
+INFO: Beginning to generate the netlist...
+INFO: Processing pin-order file: ./macro_pgv/macros_pll_temp/pinOrder
+INFO: Beginning the striping process...
+INFO: Total number of stripes to be generated = 2
+INFO: Top level MBB is (-120, 0),  (79880, 40000) 
+INFO: ...writing stripe #0 : pll_SHC_000.stripe.gz
+INFO: ...writing stripe #1 : pll_SHC_001.stripe.gz
+--------------------------------------------------------------------------
+	Warning/Error Message Summary
+Count			Warning/Error Message
+--------------------------------------------------------------------------
+    2 WARNING: Improper overlap or connection at or near [**, **] in st...
+    6 WARNING: GDS layer ** (** in command file) did not appear in GDS ...
+    4 WARNING: GDS layer **, datatype ** appeared in GDS file but not d...
+    2 ERROR: File **, Line **: Port ** @ (**, **) does not touch any ...
+
+INFO: Extraction summary:
+-----------------------
+INFO: The extracted design has 3 level of hierarchy.
+INFO: There were 3 cells extracted which instanced 1 times.
+INFO: There were 15 cells pre-exploded.
+INFO: There were 1 auto explosions.
+INFO: There were 0 cells ignored.
+INFO: There were 0 cells suppressed.
+INFO: There were 0 shorts.
+INFO: There were 0 opens.
+INFO: There were 0 bristles.
+INFO: There were 12 warnings.
+INFO: There were 2 errors.
+INFO: There were 0 fatal errors.
+
+INFO: Using 2.0703 Meg.
+INFO: CPU Time: 0h 0m 0s.
+INFO: Time: Wed Jul 15 16:37:51 2026

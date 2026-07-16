@@ -1,0 +1,23 @@
+
+Begin Preparing Data for Parasitic Extraction
+.
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:01, mem(process/total/peak)=206.58MB/5006.19MB/2867.93MB)
+
+Begin Parasitic Extraction
+
+Nets to Extract:
+VSS
+
+   0% at 15:39:05 07/15/2026 
+
+ 100% at 15:39:05 07/15/2026 
+
+Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=206.58MB/5006.19MB/2867.93MB)
+
+Hostname train15
+
+Wall clock 5.160789
+
+CPU time 0.301062
+
+Peak memory (process): 296513536

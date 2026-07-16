@@ -1,0 +1,203 @@
+#######################################################
+#                                                     
+#  Voltus IC Power Integrity Solution Command Logging File                     
+#  Created on Thu Jul 16 14:34:40 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+#@(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+#@(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+#@(#)CDS: CPE v22.10-p001
+
+set_multi_cpu_usage -localCpu 6
+read_lib -lef {../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/pll.lef ../data/lef/decap.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef}
+read_view_definition ../design/viewDefinition.tcl
+read_verilog ../design/postRouteOpt.design.dat/super_filter.v.gz
+set_top_module super_filter -ignore_undefined_cell
+read_def ../design/super_filter.def.gz
+read_power_domain -cpf ../design/super_filter.cpf
+read_spef -rc_corner RC_wc_125 -decoupled ../design/postRouteOpt_RC_wc_125.spef.gz
+start_gui
+set_rail_analysis_mode -method static -power_switch_eco false -accuracy hd -power_grid_library {../pgv_gen/techonly_pgv/techonly.cl ../pgv_gen/stdcells_pgv ../pgv_gen/macro_pgv} -analysis_view AV_wc_on -process_techgen_em_rules false -enable_rlrp_analysis true -vsrc_search_distance 50 -ignore_shorts false -enable_manufacturing_effects false -report_via_current_direction false -temperature 125
+set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+set_pg_nets -net VSS -voltage 0 -threshold 0.09
+set_rail_analysis_domain -name ALL -pwrnets { VDD_external VDD_AO} -gndnets { VSS}
+set_power_data -reset
+set_power_data -format current -scale 1 {static_power/static_VDD_AO.ptiavg static_power/static_VDD_column.ptiavg static_power/static_VDD_external.ptiavg static_power/static_VDD_ring.ptiavg static_power/static_VSS.ptiavg}
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type domain -results_directory ./static_rail ALL
+set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+set_pg_nets -net VSS -voltage 0 -threshold 0.09
+set_rail_analysis_domain -name ALL -pwrnets { VDD_external VDD_AO} -gndnets { VSS}
+set_power_data -reset
+set_power_data -format current -scale 1 {static_power/static_VDD_AO.ptiavg static_power/static_VDD_external.ptiavg static_power/static_VDD_column.ptiavg static_power/static_VDD_ring.ptiavg static_power/static_VSS.ptiavg}
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type domain -results_directory ./static_rail ALL
+set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+set_pg_nets -net VSS -voltage 0 -threshold 0.09
+set_rail_analysis_domain -name ALL -pwrnets { VDD_external VDD_AO} -gndnets { VSS}
+set_power_data -reset
+set_power_data -format current -scale 1 {static_power/static_VDD_AO.ptiavg static_power/static_VDD_column.ptiavg static_power/static_VDD_external.ptiavg static_power/static_VDD_ring.ptiavg static_power/static_VSS.ptiavg}
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type domain -results_directory ./static_rail ALL
+set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+set_pg_nets -net VSS -voltage 0 -threshold 0.09
+set_rail_analysis_domain -name ALL -pwrnets { VDD_external VDD_AO} -gndnets { VSS}
+set_power_data -reset
+set_power_data -format current -scale 1 {static_power/static_VDD_AO.ptiavg static_power/static_VDD_column.ptiavg static_power/static_VDD_external.ptiavg static_power/static_VDD_ring.ptiavg static_power/static_VSS.ptiavg}
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type domain -results_directory ./static_rail ALL
+set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+set_pg_nets -net VSS -voltage 0 -threshold 0.09
+set_rail_analysis_domain -name ALL -pwrnets { VDD_external VDD_AO} -gndnets { VSS}
+set_power_data -reset
+set_power_data -format current -scale 1 {static_power/static_VDD_AO.ptiavg static_power/static_VDD_column.ptiavg static_power/static_VDD_external.ptiavg static_power/static_VDD_ring.ptiavg static_power/static_VSS.ptiavg}
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type domain -results_directory ./static_rail ALL
+set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+set_pg_nets -net VSS -voltage 0 -threshold 0.09
+set_rail_analysis_domain -name ALL -pwrnets { VDD_external VDD_AO} -gndnets { VSS}
+set_power_data -reset
+set_power_data -format current -scale 1 {static_power/static_VDD_AO.ptiavg static_power/static_VDD_column.ptiavg static_power/static_VDD_external.ptiavg static_power/static_VDD_ring.ptiavg static_power/static_VSS.ptiavg}
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type domain -results_directory ./static_rail ALL
+set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+set_pg_nets -net VSS -voltage 0 -threshold 0.09
+set_rail_analysis_domain -name ALL -pwrnets { VDD_external VDD_AO} -gndnets { VSS}
+set_power_data -reset
+set_power_data -format current -scale 1 {static_power/static_VDD_AO.ptiavg static_power/static_VDD_column.ptiavg static_power/static_VDD_external.ptiavg static_power/static_VDD_ring.ptiavg static_power/static_VSS.ptiavg}
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type domain -results_directory ./static_rail ALL
+set_rail_analysis_mode -method static -power_switch_eco false -accuracy hd -power_grid_library {../pgv_gen/techonly_pgv/techonly.cl ../pgv_gen/stdcells_pgv/stdcells.cl ../pgv_gen/macro_pgv/macros_pll.cl} -analysis_view AV_wc_on -process_techgen_em_rules false -enable_rlrp_analysis true -vsrc_search_distance 50 -ignore_shorts false -enable_manufacturing_effects false -report_via_current_direction false -temperature 125
+set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+set_pg_nets -net VSS -voltage 0 -threshold 0.09
+set_rail_analysis_domain -name ALL -pwrnets { VDD_external VDD_AO} -gndnets { VSS}
+set_power_data -reset
+set_power_data -format current -scale 1 {static_power/static_VDD_AO.ptiavg static_power/static_VDD_column.ptiavg static_power/static_VDD_external.ptiavg static_power/static_VDD_ring.ptiavg static_power/static_VSS.ptiavg}
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type domain -results_directory ./static_rail ALL
+setLayerPreference powerNet -color {#0000FF #0010DE #0020BD #00319C #00417B #00525A #006239 #007318 #088300 #299400 #4AA400 #6AB400 #8BC500 #ACD500 #CDE600 #EEF600 #FFF900 #FFED00 #FFE200 #FFD600 #FFCB00 #FFBF00 #FFB400 #FFA800 #FF9500 #FF8000 #FF6A00 #FF5500 #FF4000 #FF2A00 #FF1500 #FF0000}
+set_power_rail_display -plot none
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -enable_voltage_sources 0
+set_power_rail_display -enable_percentage_range 0
+fit
+::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1 -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1 -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+set_power_rail_display -plot none
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ir
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -enable_rlrp 1 -plot rlrp
+set_power_rail_display -plot rlrp -enable_rlrp 1
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+zoomBox 24.76450 50.44100 228.60850 328.05700
+zoomBox 31.17100 70.53400 204.43850 306.50800
+zoomBox 41.24500 102.13000 166.43100 272.62150
+zoomBox 45.17900 114.46950 151.58750 259.38750
+zoomBox 55.83500 147.89300 111.38150 223.54200
+zoomBox 60.32600 161.93750 94.43850 208.39550
+zoomBox 61.39800 165.29000 90.39400 204.78000
+zoomBox 53.78000 141.46850 119.13150 230.47100
+zoomBox 41.24100 102.25750 166.43500 272.75950
+zoomBox 17.22100 27.14150 257.05400 353.77100
+set_power_rail_display -plot res
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+zoomBox 8.43400 -9.78100 290.59050 374.48950
+zoomBox -14.80250 -49.33050 317.14650 402.75250
+set_power_rail_display -plot ivdd
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdn
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot tc
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot rc
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ir
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+zoomBox 27.40250 11.82400 267.23550 338.45400
+zoomBox 64.59650 75.63600 211.88450 276.22800
+zoomBox 73.30750 91.20600 198.50250 261.70950
+zoomBox 92.26350 125.62050 169.14900 230.33150
+zoomBox 106.61350 152.22100 146.74850 206.88100
+zoomBox 112.66100 163.43050 137.30900 196.99850
+zoomBox 106.61350 152.22050 146.74850 206.88050
+zoomBox 96.76600 133.43850 162.11950 222.44400
+zoomBox 73.39800 88.29950 198.59500 258.80600
+zoomBox 42.68050 28.96250 246.54350 306.60450
+zoomBox 12.10600 -30.09850 294.26950 354.18100
+zoomBox -7.33700 -67.65750 324.62000 384.43650
+zoomBox -30.21150 -111.84450 360.32650 420.03100
+zoomBox 26.02600 -76.69650 357.98350 375.39800
+zoomBox -17.15650 -113.18400 373.38200 418.69200
+set_power_rail_display -enable_result_browser 1
+zoomBox 162.155 61.09 168.155 67.09
+zoomBox 161.575 61.09 167.575 67.09
+zoomBox 147.22 61.09 153.22 67.09

@@ -1,0 +1,91 @@
+INFO (PRL-725): EDP: start server on train15:39915
+
+INFO (PRL-756): Thu Jul 16 15:51:25 2026: Successfully connected to the master.
+
+INFO (PRL-760): sending server data to client train15 39915 1 15430 
+
+Invoking: "/tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd Reff_domain/PD_AO_125C_reff_1/voltus_rail_smg.VDD_AO.cmd -l Reff_domain/PD_AO_125C_reff_1/voltus_rail_smg.VDD_AO.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VDD_AO:
+- NODE
+  Total node: 6991
+    Top Level grid node: 6535
+      Top level interface node: 3647
+    Missing interface node: 0
+    Cell internal node: 456
+- ELEM
+  Total element: 8557
+    Top Level grid element: 6657
+    Cell internal element: 1900
+- INST
+  Instance logically connected: 2198
+    Tech: 4
+    StdCell: 1965
+    Macro:
+      Early: 229
+      IR: 0
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 3647
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=37.91MB/6724.34MB/3013.08MB)
+
+Analysis_Output_Directory is Reff_domain/PD_AO_125C_reff_1//VDD_AO
+Analysis_Power_Domain is PD_AO
+
+
+
+Begin Report Generation
+
+
+Net VDD_AO:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     METAL_6                       52          47          2          0
+1     VIA_5                          0          50          0          0
+2     METAL_5                       64          19          0          1
+3     VIA_4                          0          54          0          0
+4     METAL_4                      277         228          0          0
+5     VIA_3                          0         253          0          0
+6     METAL_3                      313          30          0          0
+7     VIA_2                          0         313          0          0
+8     METAL_2                      320           6          0          0
+9     VIA_1                          0         314          0          0
+10    METAL_1                     5509        5343       3564          0
+11    REDUCED                      456        1900          0          0
+                            ----------  ----------  ---------  ---------
+12    Circuit total               6992        8557       3566          1
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=347.51MB/16028.43MB/3034.84MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=347.51MB/16028.43MB/3034.84MB)
+
+Begin Effective resistance Report Generation
+  Minimum, Average, Maximum Effective Resistance: 3.390Ohm, 12.972Ohm, 33.974Ohm
+    Range 1(   30.151Ohm  -     33.977Ohm ):       149 (  6.13%)
+    Range 2(   26.328Ohm  -     30.151Ohm ):       153 (  6.30%)
+    Range 3(   22.505Ohm  -     26.328Ohm ):       250 ( 10.29%)
+    Range 4(   18.682Ohm  -     22.505Ohm ):         0 (  0.00%)
+    Range 5(   14.859Ohm  -     18.682Ohm ):         1 (  0.04%)
+    Range 6(   11.036Ohm  -     14.859Ohm ):       340 ( 13.99%)
+    Range 7(    7.213Ohm  -     11.036Ohm ):       957 ( 39.38%)
+    Range 8(    3.390Ohm  -      7.213Ohm ):       580 ( 23.87%)
+  GIF plot: Reff_domain/PD_AO_125C_reff_1/Reports/VDD_AO/effr.gif
+Ended Effective resistance Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=360.18MB/16028.43MB/3059.50MB)
+
+Ended Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=360.18MB/16028.43MB/3059.50MB)
+
+INFO (PRL-700): EDP: Close channel handler 14 when receive message in connection server side
+
+INFO (PRL-701): EDP: Close channel handler 14 when meet event 25 in connection server side
+

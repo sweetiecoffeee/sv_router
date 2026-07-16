@@ -1,0 +1,11 @@
+* The organization, structure, and layout of this file are copyrights
+* and confidential and proprietary trade secrets of Cadence Design Systems,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc.
+Library Name             : lib_merged
+Library Major Version    : 7
+Application Name         : mergegrid
+Application Version      : v3.1.0
+Date Created             : 2026-Jul-16 16:33:00 (2026-Jul-16 07:33:00 GMT)
+Date Modified            : 2026-Jul-16 16:33:00 (2026-Jul-16 07:33:00 GMT)
+Custom Label             : 

@@ -1,0 +1,40 @@
+#######################################################
+#                                                     
+#  Voltus IC Power Integrity Solution Command Logging File                     
+#  Created on Wed Jul 15 16:32:11 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+#@(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+#@(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+#@(#)CDS: CPE v22.10-p001
+
+setLayerPreference net -isVisible 0
+setLayerPreference clock -isVisible 0
+read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+set_pg_library_mode -celltype macros -spice_subckts ../data/netlists/pll.sp -spice_models ../data/netlists/spectre_load.sp -spice_corners {{}} -gds_files ../data/gds/pll.gds -gds_layermap ../data/voltus/gds.layermap -extraction_tech_file ../data/qrc/gpdk090_9l.tch -lef_layermap ../data/voltus/lefdef.layermap -power_pins {VDD 0.9} -ground_pins VSS -cell_list_file ../data/voltus/macro.list -current_distribution propagation -stop@via CONT -powergate_finegrain_simulation false
+generate_pg_library -output ./macro_pgv
+zoomBox -15.52900 -31.62100 284.53100 130.69200 .uiCellView.win
+zoomBox -5.77300 -6.30600 57.05100 27.67800 .uiCellView.win
+zoomBox -2.43700 -1.00400 30.35900 16.73700 .uiCellView.win
+zoomBox -3.83800 -3.40700 41.55700 21.14900 .uiCellView.win
+zoomBox -5.77500 -6.73100 57.05500 27.25600 .uiCellView.win
+zoomBox 0.20900 1.32200 54.25300 30.55600 .uiCellView.win
+zoomBox 1.91900 3.66300 40.96600 24.78500 .uiCellView.win
+zoomBox 5.53900 8.37500 26.79300 19.87200 .uiCellView.win
+zoomBox -1.41800 1.93200 46.48400 27.84400 .uiCellView.win
+zoomBox -6.06700 -2.51200 60.23500 33.35300 .uiCellView.win
+zoomBox -7.56500 -5.47500 70.43700 36.71900 .uiCellView.win
+zoomBox -8.49900 -9.44300 83.26800 40.19700 .uiCellView.win
+zoomBox -0.40800 -0.86300 53.63700 28.37200 .uiCellView.win
+zoomBox 0.37400 0.14200 46.31300 24.99200 .uiCellView.win
+zoomBox 1.03800 0.99600 40.08700 22.11900 .uiCellView.win
+zoomBox 1.60300 1.72200 34.79500 19.67700 .uiCellView.win
+zoomBox 2.08300 2.33900 30.29700 17.60100 .uiCellView.win
+zoomBox -2.41200 -3.43800 72.39500 37.02800 .uiCellView.win
+zoomBox -5.18600 -7.00000 98.35400 49.00800 .uiCellView.win
+zoomBox -3.68700 -5.07500 84.32200 42.53200 .uiCellView.win
+exit

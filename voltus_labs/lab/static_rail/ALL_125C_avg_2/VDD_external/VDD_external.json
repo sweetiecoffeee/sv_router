@@ -1,0 +1,39 @@
+{
+    "net_name": "VDD_external",
+    "smg": {
+        "config": {
+            "name": "VDD_external",
+            "output_path": ".\/static_rail\/ALL_125C_avg_2\/\/VDD_external",
+            "nominal_voltage": "0.899999976"
+        },
+        "result": {
+            "DefInstData": {
+                "path": ".\/static_rail\/ALL_125C_avg_2\/\/VDD_external\/VDD_external.defInstData",
+                "type": "proto::voltus.def_instdata_mgr.proto.DefInstDataManager"
+            },
+            "layerInfo": {
+                "path": ".\/static_rail\/ALL_125C_avg_2\/\/VDD_external\/layerInfo",
+                "type": "proto.voltus.layer_manager.LayerManager"
+            },
+            "pgdb": {
+                "path": ".\/static_rail\/ALL_125C_avg_2\/\/VDD_external"
+            },
+            "cellview": {
+                "path": ".\/static_rail\/ALL_125C_avg_2\/\/VDD_external\/VDD_external.cellviews",
+                "type": "txt"
+            },
+            "pgv_table": {
+                "path": ".\/static_rail\/ALL_125C_avg_2\/\/VDD_external\/VDD_external.pgv_table.rpt",
+                "type": "txt"
+            },
+            "grid_report": {
+                "path": ".\/static_rail\/ALL_125C_avg_2\/\/VDD_external\/VDD_external.grid.report",
+                "type": "txt"
+            },
+            "missing_pgv": {
+                "path": ".\/static_rail\/ALL_125C_avg_2\/\/VDD_external\/VDD_external.missingPGVData.protobuf",
+                "type": "protobuf.VOLTUS.SMGDATA.MissingPGV"
+            }
+        }
+    }
+}

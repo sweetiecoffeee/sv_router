@@ -1,0 +1,5 @@
+current_data_file scale=1 /home/idec/voltus_labs/lab/static_power/static_VDD_AO.ptiavg
+current_data_file scale=1 /home/idec/voltus_labs/lab/static_power/static_VDD_column.ptiavg
+current_data_file scale=1 /home/idec/voltus_labs/lab/static_power/static_VDD_external.ptiavg
+current_data_file scale=1 /home/idec/voltus_labs/lab/static_power/static_VDD_ring.ptiavg
+current_data_file scale=1 /home/idec/voltus_labs/lab/static_power/static_VSS.ptiavg

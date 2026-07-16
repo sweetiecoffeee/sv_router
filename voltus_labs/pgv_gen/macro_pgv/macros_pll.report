@@ -1,0 +1,19 @@
+
+==============================================================================
+Library path name:		./macro_pgv
+Library name:			macros_pll
+Hierarchical library:		NO
+User login:			idec
+Date:				2026-Jul-15 16:37:49 (2026-Jul-15 07:37:49 GMT)
+ToolIdentifier: 		VOLTUS
+Application version: 		Voltus Version: 22.10-p001_1 voltus_libGen Version 22.10-XP-2022-08-01.adrian (08/01/2022 14:53:57)
+Number of cells in library:	1
+==============================================================================
+Cell                PowerNets       Grid Capacitance     Intrinsic Capacitance     Total Capacitance      PowerGrid Views
+--------------------------------------------------------------------------------------------------------------------------------------------|
+
+pll 
+                    VDD(0.9000)     6.26472e-14              8.46157e-14                   1.47263e-13               EARLY(2 taps)EM(103 taps) IR(103 taps)
+                    VSS(0.0000)     6.70725e-14              8.46157e-14                   1.51688e-13               EARLY(2 taps)EM(81 taps) IR(81 taps)
+ Cell Type = MACRO                                     Cell_Status: PASS
+----------------------------------------------------------------------------------------------------------------------------------------------------------| 

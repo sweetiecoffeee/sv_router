@@ -1,0 +1,151 @@
+
+Results for ir (linear filters):
+================================
+
+*
+* Data filtering results for IR drop:
+	Minimum, Average, Maximum IR Drop: 0.818662V, 0.842915V, 0.9V
+	Range 1( 0.81858V  - 0.828829V ):      114 (2.52%)
+	Range 2(0.828829V  - 0.838997V ):      193 (4.27%)
+	Range 3(0.838997V  - 0.849164V ):     4001 (88.44%)
+	Range 4(0.849164V  - 0.859331V ):      145 (3.21%)
+	Range 5(0.859331V  - 0.869498V ):        3 (0.07%)
+	Range 6(0.869498V  - 0.879666V ):       39 (0.86%)
+	Range 7(0.879666V  - 0.889833V ):       23 (0.51%)
+	Range 8(0.889833V  -  0.90009V ):        6 (0.13%)
+
+
+
+Results for ir (limit filters):
+===============================
+
+*
+* Data filtering results for IR drop:
+	Minimum, Average, Maximum IR Drop: 0.818662V, 0.842915V, 0.9V
+	Range 1(0.809919V  -     0.81V ):        0 (0.00%)
+	Range 2(    0.81V  -   0.8175V ):        0 (0.00%)
+	Range 3(  0.8175V  -    0.825V ):       54 (1.19%)
+	Range 4(   0.825V  -   0.8325V ):       66 (1.46%)
+	Range 5(  0.8325V  -     0.84V ):      965 (21.33%)
+	Range 6(    0.84V  -   0.8475V ):     3168 (70.03%)
+	Range 7(  0.8475V  -    0.855V ):      153 (3.38%)
+	Range 8(   0.855V  - 0.900091V ):      118 (2.61%)
+
+======> FAILED ! (unconnected section(s) with 2 nodes)
+
+
+Results for tc:
+===============
+
+*
+* Data filtering results for tap current:
+	Minimum, Average, Maximum Tap Current: 0A, 2.08171e-05A, 0.00161116A
+	Range 1(   0.001A  - 1.0001e+09A ):        3 (0.08%)
+	Range 2(  0.0001A  -    0.001A ):       51 (1.41%)
+	Range 3(   1e-05A  -   0.0001A ):     1544 (42.69%)
+	Range 4(   1e-06A  -    1e-05A ):      135 (3.73%)
+	Range 5(   1e-07A  -    1e-06A ):        3 (0.08%)
+	Range 6(   1e-08A  -    1e-07A ):        0 (0.00%)
+	Range 7(   1e-09A  -    1e-08A ):       38 (1.05%)
+	Range 8(       0A  -    1e-09A ):     1843 (50.95%)
+
+
+
+Results for iv:
+===============
+
+*
+* Data filtering results for instance based IR drop:
+	Minimum, Average, Maximum Instance Based IR Drop: 0.0804621V, 0.710895V, 0.85423V
+	Range 1(0.0804541V  -     0.81V ):      623 (17.22%)
+	Range 2(    0.81V  -   0.8175V ):        0 (0.00%)
+	Range 3(  0.8175V  -    0.825V ):       51 (1.41%)
+	Range 4(   0.825V  -   0.8325V ):       62 (1.71%)
+	Range 5(  0.8325V  -     0.84V ):      564 (15.59%)
+	Range 6(    0.84V  -   0.8475V ):     2217 (61.29%)
+	Range 7(  0.8475V  -    0.855V ):      100 (2.76%)
+	Range 8(   0.855V  -  0.90009V ):        0 (0.00%)
+
+
+
+Results for vc:
+===============
+
+*
+* Data filtering results for voltage source current:
+	Minimum, Average, Maximum Voltage Source Current: -0.0189426A, -0.0189426A, -0.0189426A
+*	Total current: -0.0189426A
+	Range 1(-0.0189426A  - -0.0189407A ):        1 (100.00%)
+	Range 2(-0.0189426A  - -0.0189426A ):        0 (0.00%)
+	Range 3(-0.0189426A  - -0.0189426A ):        0 (0.00%)
+	Range 4(-0.0189426A  - -0.0189426A ):        0 (0.00%)
+	Range 5(-0.0189426A  - -0.0189426A ):        0 (0.00%)
+	Range 6(-0.0189426A  - -0.0189426A ):        0 (0.00%)
+	Range 7(-0.0189426A  - -0.0189426A ):        0 (0.00%)
+	Range 8(-0.0189445A  - -0.0189426A ):        0 (0.00%)
+
+
+
+Results for pi:
+===============
+
+*
+* Data filtering results for power gate I/Idsat:
+	Minimum, Average, Maximum Power Gate I/Idsat: 0.000301371, 0.0427319, 0.77683
+	Range 1(       1   -   1.0001  ):        0 (0.00%)
+	Range 2(0.665897   -  0.77683  ):        7 (3.07%)
+	Range 3(0.554965   - 0.665897  ):        0 (0.00%)
+	Range 4(0.444032   - 0.554965  ):        1 (0.44%)
+	Range 5(0.333099   - 0.444032  ):        0 (0.00%)
+	Range 6(0.222167   - 0.333099  ):        1 (0.44%)
+	Range 7(0.111234   - 0.222167  ):        5 (2.19%)
+	Range 8(0.000301341   - 0.111234  ):      214 (93.86%)
+
+
+
+Results for pv:
+===============
+
+*
+* Data filtering results for power gate voltage:
+	Minimum, Average, Maximum Power Gate Voltage: 6.05308e-05V, 0.00858277V, 0.156028V
+	Range 1(0.136532V  - 0.156043V ):        7 (3.07%)
+	Range 2(0.117036V  - 0.136532V ):        0 (0.00%)
+	Range 3( 0.09754V  - 0.117036V ):        1 (0.44%)
+	Range 4(0.0780441V  -  0.09754V ):        0 (0.00%)
+	Range 5(0.0585482V  - 0.0780441V ):        0 (0.00%)
+	Range 6(0.0390523V  - 0.0585482V ):        1 (0.44%)
+	Range 7(0.0195564V  - 0.0390523V ):        5 (2.19%)
+	Range 8(6.05248e-05V  - 0.0195564V ):      214 (93.86%)
+
+
+
+Results for dd:
+===============
+
+*
+* Data filtering results for decoupling cap density:
+	Minimum, Average, Maximum Decoupling Cap Density: 0F/um^2, 3.08358e-16F/um^2, 7.17639e-16F/um^2
+	Range 1(6.27934e-16F/um^2 - 7.17711e-16F/um^2):      137 (1.85%)
+	Range 2(5.38229e-16F/um^2 - 6.27934e-16F/um^2):      406 (5.48%)
+	Range 3(4.48524e-16F/um^2 - 5.38229e-16F/um^2):      860 (11.60%)
+	Range 4(3.5882e-16F/um^2 - 4.48524e-16F/um^2):     1514 (20.43%)
+	Range 5(2.69115e-16F/um^2 - 3.5882e-16F/um^2):     1262 (17.03%)
+	Range 6(1.7941e-16F/um^2 - 2.69115e-16F/um^2):     1622 (21.88%)
+	Range 7(8.97049e-17F/um^2 - 1.7941e-16F/um^2):      713 (9.62%)
+	Range 8(       0F/um^2 - 8.97049e-17F/um^2):      898 (12.12%)
+
+
+
+Begin Capacitance Report Generation
+	Type                  disconnected          connected             used                
+	Intrinsic-decap/filler  0.000F                0.000F                0.000F              
+	Intrinsic-standard    0.000F                23.250pF              23.250pF            
+	Intrinsic-macro       0.000F                87.581fF              87.581fF            
+	Load Cap              0.000F                14.807pF              14.807pF            
+	Grid Cap              0.000F                2.004pF               2.004pF             
+	Total Cap             0.000F                40.148pF              40.148pF            
+
+
+Ended Capacitance Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=411.95MB/14773.39MB/3545.48MB)
+

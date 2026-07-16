@@ -1,0 +1,177 @@
+
+Summary
+=======
+
+	Simulation time = 1.6e-08s
+	Threshold (Vt)  = 0.81V
+
+	Measured maximum rush current          = 0.0143737A
+	Measured wake-up time for switched net = 2.65e-09s
+
+	Number of power switches turned on in this simulation = 71 [of total 152]
+	Last power switch to turn-on in this simulation is 'ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_147_228_72:NSLEEPIN' at time 1.59865e-08s.
+
+
+Detailed Report
+===============
+
+   A. Reporting all the power gate instances which are turned on.
+
+	ORDER       TURN-ON TIME  PEAK CURRENT    INSTANCES
+	1             7.61026e-10   0.0020879     ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_142_1:NSLEEPIN
+	2             9.76834e-10   0.00208701    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_145_2:NSLEEPIN
+	3             1.1943e-09    0.00208632    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_147_3:NSLEEPIN
+	4             1.4117e-09    0.00208582    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_150_4:NSLEEPIN
+	5             1.6291e-09    0.00208553    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_153_5:NSLEEPIN
+	6             1.8465e-09    0.0020854     ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_156_6:NSLEEPIN
+	7             2.0639e-09    0.00208056    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_159_7:NSLEEPIN
+	8             2.2813e-09    0.00144982    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_162_8:NSLEEPIN
+	9             2.4987e-09    0.000763588   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_165_9:NSLEEPIN
+	10            2.7161e-09    0.000415528   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_167_10:NSLEEPIN
+	11            2.9335e-09    0.000233236   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_170_11:NSLEEPIN
+	12            3.1509e-09    0.000118628   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_173_12:NSLEEPIN
+	13            3.3683e-09    7.1892e-05    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_176_13:NSLEEPIN
+	14            3.5857e-09    4.43148e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_179_14:NSLEEPIN
+	15            3.8031e-09    2.51656e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_182_15:NSLEEPIN
+	16            4.0205e-09    1.78417e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_185_16:NSLEEPIN
+	17            4.2379e-09    1.26554e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_188_17:NSLEEPIN
+	18            4.4553e-09    8.67919e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_190_18:NSLEEPIN
+	19            4.6727e-09    8.8973e-06    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_193_19:NSLEEPIN
+	20            4.8901e-09    9.28222e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_196_20:NSLEEPIN
+	21            5.1075e-09    9.72664e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_199_21:NSLEEPIN
+	22            5.3249e-09    1.01893e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_202_22:NSLEEPIN
+	23            5.5423e-09    1.0675e-05    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_205_23:NSLEEPIN
+	24            5.7597e-09    1.11914e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_208_24:NSLEEPIN
+	25            5.9771e-09    1.17331e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_211_25:NSLEEPIN
+	26            6.1945e-09    1.23229e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_213_26:NSLEEPIN
+	27            6.4119e-09    1.29361e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_216_27:NSLEEPIN
+	28            6.6293e-09    1.37103e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_219_28:NSLEEPIN
+	29            6.8467e-09    1.45099e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_222_29:NSLEEPIN
+	30            7.0641e-09    1.53803e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_23_225_30:NSLEEPIN
+	31            7.29025e-09   1.67431e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_32_228_32:NSLEEPIN
+	32            7.50783e-09   1.63853e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_35_228_33:NSLEEPIN
+	33            7.7253e-09    1.61073e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_37_228_34:NSLEEPIN
+	34            7.9427e-09    1.5908e-05    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_40_228_35:NSLEEPIN
+	35            8.1601e-09    1.57863e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_43_228_36:NSLEEPIN
+	36            8.3775e-09    1.57416e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_46_228_37:NSLEEPIN
+	37            8.5949e-09    1.12766e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_49_228_38:NSLEEPIN
+	38            8.8123e-09    9.88638e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_52_228_39:NSLEEPIN
+	39            9.0297e-09    9.83319e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_55_228_40:NSLEEPIN
+	40            9.2471e-09    9.82769e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_58_228_41:NSLEEPIN
+	41            9.4645e-09    9.86985e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_60_228_42:NSLEEPIN
+	42            9.6819e-09    9.95989e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_63_228_43:NSLEEPIN
+	43            9.8993e-09    1.00982e-05   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_66_228_44:NSLEEPIN
+	44            1.01167e-08   9.96593e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_69_228_45:NSLEEPIN
+	45            1.03341e-08   7.66393e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_72_228_46:NSLEEPIN
+	46            1.05515e-08   5.54792e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_75_228_47:NSLEEPIN
+	47            1.07689e-08   4.44794e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_78_228_48:NSLEEPIN
+	48            1.09863e-08   2.6064e-06    ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_81_228_49:NSLEEPIN
+	49            1.12037e-08   2.21834e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_83_228_50:NSLEEPIN
+	50            1.14211e-08   1.77108e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_86_228_51:NSLEEPIN
+	51            1.16385e-08   1.61317e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_89_228_52:NSLEEPIN
+	52            1.18559e-08   1.59387e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_92_228_53:NSLEEPIN
+	53            1.20733e-08   1.59654e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_95_228_54:NSLEEPIN
+	54            1.22907e-08   1.60629e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_98_228_55:NSLEEPIN
+	55            1.25081e-08   1.62317e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_101_228_56:NSLEEPIN
+	56            1.27255e-08   1.47555e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_103_228_57:NSLEEPIN
+	57            1.29429e-08   1.51153e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_106_228_58:NSLEEPIN
+	58            1.31603e-08   1.55417e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_109_228_59:NSLEEPIN
+	59            1.33777e-08   1.50151e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_112_228_60:NSLEEPIN
+	60            1.35951e-08   1.39096e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_115_228_61:NSLEEPIN
+	61            1.38125e-08   1.28645e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_118_228_62:NSLEEPIN
+	62            1.40299e-08   1.06606e-06   ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_121_228_63:NSLEEPIN
+	63            1.42473e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_124_228_64:NSLEEPIN
+	64            1.44647e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_126_228_65:NSLEEPIN
+	65            1.46821e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_129_228_66:NSLEEPIN
+	66            1.48995e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_132_228_67:NSLEEPIN
+	67            1.51169e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_135_228_68:NSLEEPIN
+	68            1.53343e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_138_228_69:NSLEEPIN
+	69            1.55517e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_141_228_70:NSLEEPIN
+	70            1.57691e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_144_228_71:NSLEEPIN
+	71            1.59865e-08   8.1e-07       ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_147_228_72:NSLEEPIN
+
+
+   B. Reporting power gate instances which failed to turned on.
+
+	ORDER       INSTANCES
+	1             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_101_133_131:NSLEEPIN
+	2             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_103_133_130:NSLEEPIN
+	3             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_106_133_129:NSLEEPIN
+	4             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_109_133_128:NSLEEPIN
+	5             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_112_133_127:NSLEEPIN
+	6             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_115_133_126:NSLEEPIN
+	7             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_118_133_125:NSLEEPIN
+	8             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_121_133_124:NSLEEPIN
+	9             ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_124_133_123:NSLEEPIN
+	10            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_126_133_122:NSLEEPIN
+	11            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_129_133_121:NSLEEPIN
+	12            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_132_133_120:NSLEEPIN
+	13            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_135_133_119:NSLEEPIN
+	14            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_138_133_118:NSLEEPIN
+	15            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_141_133_117:NSLEEPIN
+	16            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_144_133_116:NSLEEPIN
+	17            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_147_133_115:NSLEEPIN
+	18            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_149_133_114:NSLEEPIN
+	19            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_149_228_73:NSLEEPIN
+	20            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_152_133_113:NSLEEPIN
+	21            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_152_228_74:NSLEEPIN
+	22            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_155_133_112:NSLEEPIN
+	23            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_155_228_75:NSLEEPIN
+	24            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_158_133_111:NSLEEPIN
+	25            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_158_228_76:NSLEEPIN
+	26            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_161_133_110:NSLEEPIN
+	27            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_161_228_77:NSLEEPIN
+	28            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_142_108:NSLEEPIN
+	29            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_145_107:NSLEEPIN
+	30            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_147_106:NSLEEPIN
+	31            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_150_105:NSLEEPIN
+	32            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_153_104:NSLEEPIN
+	33            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_156_103:NSLEEPIN
+	34            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_159_102:NSLEEPIN
+	35            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_162_101:NSLEEPIN
+	36            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_165_100:NSLEEPIN
+	37            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_167_99:NSLEEPIN
+	38            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_170_98:NSLEEPIN
+	39            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_173_97:NSLEEPIN
+	40            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_176_96:NSLEEPIN
+	41            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_179_95:NSLEEPIN
+	42            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_182_94:NSLEEPIN
+	43            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_185_93:NSLEEPIN
+	44            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_188_92:NSLEEPIN
+	45            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_190_91:NSLEEPIN
+	46            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_193_90:NSLEEPIN
+	47            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_196_89:NSLEEPIN
+	48            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_199_88:NSLEEPIN
+	49            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_202_87:NSLEEPIN
+	50            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_205_86:NSLEEPIN
+	51            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_208_85:NSLEEPIN
+	52            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_211_84:NSLEEPIN
+	53            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_213_83:NSLEEPIN
+	54            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_216_82:NSLEEPIN
+	55            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_219_81:NSLEEPIN
+	56            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_222_80:NSLEEPIN
+	57            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_164_225_79:NSLEEPIN
+	58            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_32_133_155:NSLEEPIN
+	59            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_35_133_154:NSLEEPIN
+	60            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_37_133_153:NSLEEPIN
+	61            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_40_133_152:NSLEEPIN
+	62            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_43_133_151:NSLEEPIN
+	63            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_46_133_150:NSLEEPIN
+	64            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_49_133_149:NSLEEPIN
+	65            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_52_133_148:NSLEEPIN
+	66            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_55_133_147:NSLEEPIN
+	67            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_58_133_146:NSLEEPIN
+	68            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_60_133_145:NSLEEPIN
+	69            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_63_133_144:NSLEEPIN
+	70            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_66_133_143:NSLEEPIN
+	71            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_69_133_142:NSLEEPIN
+	72            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_72_133_141:NSLEEPIN
+	73            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_75_133_140:NSLEEPIN
+	74            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_78_133_139:NSLEEPIN
+	75            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_81_133_138:NSLEEPIN
+	76            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_83_133_137:NSLEEPIN
+	77            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_86_133_136:NSLEEPIN
+	78            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_89_133_135:NSLEEPIN
+	79            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_92_133_134:NSLEEPIN
+	80            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_95_133_133:NSLEEPIN
+	81            ring/PSO_RING_psoI_PD_ring_1_RING_SWITCH_98_133_132:NSLEEPIN

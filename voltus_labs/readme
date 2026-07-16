@@ -1,0 +1,95 @@
+************************************************************************************
+The Training Data is the property of Cadence or third parties from whom 
+Cadence has obtained rights, and they contain intellectual property of
+Cadence and/or its licensors. In order to protect Cadence's and its licensors
+rights, Customer shall not create a derivative work thereof or Use any of 
+the Training Data to develop the same or similar item or let any third party 
+do so. Customer shall not: (i) rent, lease, sub-license, time share, lend 
+or transfer any Training Data to a third party; or (ii) let any the Training 
+Data be accessed or Used by anyone other than Customer; or (iii) distribute 
+externally or to any third party any communication that compares the features,
+functions or performance characteristics of any Cadence Product with any other
+similar product of Customer or a third party; or (iv) use the Training Data 
+to benchmark a competitors tools without Cadence's express prior written
+approval. Customer shall not remove or alter any of Cadence's or its licensors
+copyright notices; or restrictive or ownership legends appearing on or in 
+any Training Data and shall reproduce such legends on all copies permitted to 
+be made. Third party licensors are listed in the Documentation.
+************************************************************************************
+
+I.      Course Title and Version:
+
+        Voltus Power Grid Analysis and Signoff - Version 22.1
+	- Last Modified 12/06/2022  
+
+II.     Course Developer:
+
+        Sakshi Nema - sakshin@cadence.com
+
+III.    Minimum Hardware Requirements:
+
+	Installation requirement - 500 MB
+	
+	Lab requirement - retain at least 1GB for the course 
+	duration for saving of intermediate files and designs.
+
+IV.     Software Products Required:
+
+	Install at least the following softwares:
+	******************************************
+	Voltus IC Power Integrity Solution 
+		- SSV221 Base (or later)
+	Innovus Implementation System
+		- INNOVUS221 Base (or later)
+	******************************************
+	This course uses the following licenses :
+	Voltus IC Power Integrity Solution XL (VTS-XL/VTS200)
+	Voltus IC Power Integrity Solution Advanced Analysis GXL (VTS-AA/VTS201)
+	Innovus Implementation System (INVS100)	
+
+V.     Testing the course installation:
+
+	If you are not in a Cadence classroom, make sure you installed the required softwares.
+	Set all the paths within .class_setup file correctly, and have already installed the proper licenses.
+
+	Then, test the database installation, by entering:
+		ln -s .test/testscript.cmd .testscript # Optional step
+		source .testscript
+		If the script passes through without any error then you can be confident that:
+		 there are no errors with the tool and you have setup the database correctly.
+
+		If not:
+			If you still have a problem running the lab, 
+			please look into what the error is in the .test/testReport file and try to fix it. 
+			You may not have installed the required software in your path.
+			You may not have a proper license.
+		Check and fix these issues.
+		Otherwise please contact Cadence Design Systems Inc.
+
+VI.	Course install:
+
+	Copy and untar the Voltus_22_1.tar.gz database to the login directory.
+	In a Cadence classroom, you should automatically be changed to the voltus_labs directory upon login. 
+
+VII.	Environment setup:
+
+	The voltus_labs directory contains a class_setup file which contains the variables:
+	VOLTUS_HOME pointing to the install directory for VOLTUS221, and 
+	INNOVUS_HOME which points to the install directory for INNOVUS221
+ 
+	source class_setup file
+
+VIII	Instructor Guide:
+
+	A detailed instructor guide is available to assist you in
+	teaching this course, which can be accessed from the ESD homepage.
+
+IX.	Directory Structure
+	data: data directory
+	design: top level design directory
+	era: early rail analysis
+	native_pu: native power up analysis
+	pgv_gen: power grid library generation directory
+	res_analysis: effective resistance analysis directory
+	tcl: tcl script
+	

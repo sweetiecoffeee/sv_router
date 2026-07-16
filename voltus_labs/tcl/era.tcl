@@ -1,0 +1,23 @@
+#set_multi_cpu_usage -localCpu 6
+
+set_rail_analysis_mode \
+	-method 			era_static \
+	-accuracy 			xd \
+	-extraction_tech_file 		../data/qrc/gpdk090_9l.tch \
+	-temperature			125 \
+	-era_current_region_file 	../tcl/VSS.curRegion
+
+set_power_pads \
+	-format 			xy \
+	-file 				../design/super_filter_VSS.pp \
+	-net 				VSS
+
+set_pg_nets \
+	-net 				VSS \
+	-voltage 			0 \
+	-threshold 			0.05
+
+analyze_rail \
+	-type 				net \
+	-output 		./era_vss \
+					VSS

@@ -1,0 +1,10 @@
+VDD_AO	./static_power/static_VDD_AO.ptiavg
+VDD_column	./static_power/static_VDD_column.ptiavg
+VDD_external	./static_power/static_VDD_external.ptiavg
+VDD_ring	./static_power/static_VDD_ring.ptiavg
+VSS	./static_power/static_VSS.ptiavg
+VDD_AO	./static_power/static_VDD_AO.ptiavg
+VDD_column	./static_power/static_VDD_column.ptiavg
+VDD_external	./static_power/static_VDD_external.ptiavg
+VDD_ring	./static_power/static_VDD_ring.ptiavg
+VSS	./static_power/static_VSS.ptiavg

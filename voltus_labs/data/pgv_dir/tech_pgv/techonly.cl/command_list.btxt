@@ -1,0 +1,6 @@
+temperature -1
+extraction_tech_file /servers/esd_noida/sakshin/voltus_labs/data/qrc/gpdk090_9l.tch
+spice_subckts_xyscaling 1000
+use_powergate_data_from_lib 0
+default_frequency 2e+08
+decap_frequency 1e+08

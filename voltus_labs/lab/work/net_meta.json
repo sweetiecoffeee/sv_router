@@ -1,0 +1,25 @@
+{
+    "extracted_nets": {
+        "VDD_AO": {
+            "is_analyze_net": "true",
+            "switch_nets": [
+                "VDD_column",
+                "VDD_ring"
+            ]
+        },
+        "VDD_column": {
+            "is_analyze_net": "false",
+            "supply_net": "VDD_AO"
+        },
+        "VDD_ring": {
+            "is_analyze_net": "false",
+            "supply_net": "VDD_AO"
+        },
+        "VSS": {
+            "is_analyze_net": "true"
+        },
+        "VDD_external": {
+            "is_analyze_net": "true"
+        }
+    }
+}

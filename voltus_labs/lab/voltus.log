@@ -1,0 +1,884 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+Options:	-file ../tcl/load_design.tcl 
+Date:		Thu Jul 16 14:07:54 2026
+Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux release 8.10 (Green Obsidian)
+
+License:
+		[14:07:54.050089] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_8528_FxiYzj'.
+#@ Processing -files option
+Sourcing tcl/tk file '../tcl/load_design.tcl' ...
+<CMD> set_multi_cpu_usage -localCpu 6
+<CMD> read_lib -lef {../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/pll.lef ../data/lef/decap.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef}
+<CMD> read_view_definition ../design/viewDefinition.tcl
+<CMD> read_verilog ../design/postRouteOpt.design.dat/super_filter.v.gz
+<CMD> set_top_module super_filter -ignore_undefined_cell
+#% Begin Load MMMC data ... (date=07/16 14:08:07, mem=1201.8M)
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=07/16 14:08:07, total cpu=0:00:00.0, real=0:00:00.0, peak res=1203.5M, current mem=1203.5M)
+RC_bc_0 RC_wc_125
+
+Loading LEF file ../data/lef/gsclib090_tech.lef ...
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+
+Loading LEF file ../data/lef/gsclib090_macro.lef ...
+Set DBUPerIGU to M2 pitch 580.
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file ../data/lef/gsclib090_macro.lef at line 50427.
+
+Loading LEF file ../data/lef/pll.lef ...
+
+Loading LEF file ../data/lef/decap.lef ...
+
+Loading LEF file ../data/lef/pso_header.lef ...
+
+Loading LEF file ../data/lef/pso_ring.lef ...
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file ../data/lef/pso_ring.lef at line 294.
+
+Loading LEF file ../data/lef/buf_ao.lef ...
+**WARN: (IMPLF-200):	Pin 'A' in macro 'BUFAO' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'BUFAO' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'NSLEEPIN' in macro 'HEADER_SWITCH' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'NSLEEPOUT' in macro 'HEADER_SWITCH' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'reset' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'control1' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'control2' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'ref_clk' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'pll_clk' in macro 'pll' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from ../design/viewDefinition.tcl
+Starting library reading in 'Multi-threaded flow' (with '6' threads)
+Reading   timing library /home/idec/voltus_labs/data/libs/slow.lib_ecsm.
+Read 479 cells in library slow.
+Reading   timing library /home/idec/voltus_labs/data/libs/pll.lib.
+**WARN: (TECHLIB-302):	No function defined for cell 'pll'. The cell will only be used for analysis. (File /home/idec/voltus_labs/data/libs/pll.lib)
+Read 1 cells in library pll.
+Reading   timing library /home/idec/voltus_labs/data/libs/bufao.lib.
+Read 1 cells in library bufao.
+Reading   timing library /home/idec/voltus_labs/data/libs/pso_header.lib.
+Read 1 cells in library header.
+Reading   timing library /home/idec/voltus_labs/data/libs/pso_ring.lib.
+Read 1 cells in library pso_ring_wc.
+Library reading multithread flow ended.
+*** End library_loading (cpu=0.04min, real=0.00min, mem=183.0M, fe_cpu=0.19min, fe_real=0.22min, fe_mem=1446.9M) ***
+#% Begin Load netlist data ... (date=07/16 14:08:07, mem=1290.2M)
+*** Begin netlist parsing (mem=1446.9M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Pin 'VDD' of cell 'HEADER_SWITCH' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Reading verilog netlist '../design/postRouteOpt.design.dat/super_filter.v.gz'
+
+*** Memory Usage v#1 (Current mem = 1594.934M, initial mem = 529.957M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:01.0, mem=1594.9M) ***
+#% End Load netlist data ... (date=07/16 14:08:08, total cpu=0:00:00.2, real=0:00:01.0, peak res=1382.6M, current mem=1382.6M)
+Set top cell to super_filter.
+Building hierarchical netlist for Cell super_filter ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 556 modules.
+** info: there are 2521 stdCell insts.
+** info: there are 153 macros.
+
+*** Memory Usage v#1 (Current mem = 1915.379M, initial mem = 529.957M) ***
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+../design/base.sdc
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: AV_wc_on
+    RC-Corner Name        : RC_wc_125
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '../data/qrc/gpdk090_9l.tch'
+Initializing multi-corner resistance tables ...
+Multithreaded Timing Analysis is initialized with 6 threads
+
+Reading timing constraints file '../design/base.sdc' ...
+Current (total cpu=0:00:11.9, real=0:00:14.0, peak res=2004.4M, current mem=2004.4M)
+**WARN: (TCLCMD-1142):	Virtual clock 'io_clk' is being created with no source objects. (File ../design/base.sdc, Line 1).
+
+INFO (CTE): Reading of timing constraints file ../design/base.sdc completed, with 1 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2022.4M, current mem=2022.4M)
+Current (total cpu=0:00:12.0, real=0:00:14.0, peak res=2022.4M, current mem=2022.4M)
+Total number of combinational cells: 319
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% Begin Load MMMC data post ... (date=07/16 14:08:08, mem=2044.9M)
+#% End Load MMMC data post ... (date=07/16 14:08:08, total cpu=0:00:00.0, real=0:00:00.0, peak res=2044.9M, current mem=2044.9M)
+<CMD> read_def ../design/super_filter.def.gz
+Reading DEF file '../design/super_filter.def.gz', current time is Thu Jul 16 14:08:09 2026 ...
+--- DIVIDERCHAR '/'
+--- UnitsPerDBU = 1.0000
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+--- DIEAREA (0 0) (710000 760000)
+defIn read 10000 lines...
+defIn read 20000 lines...
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via1' in via instance 'VIA1X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'M4_M3v_1x2_HV_N' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'M4_M3v_1x2_HV_N' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via1' in via instance 'VIA1X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**WARN: (EMS-62):	Message <IMPDF-360> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+defIn read 30000 lines...
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Extracting macro/IO cell pins and blockage ...... 
+Pin and blockage extraction finished
+defIn read 40000 lines...
+defIn read 50000 lines...
+defIn read 60000 lines...
+defIn read 70000 lines...
+defIn read 80000 lines...
+DEF file '../design/super_filter.def.gz' is parsed, current time is Thu Jul 16 14:08:09 2026.
+Updating the floorplan ...
+<CMD> read_power_domain -cpf ../design/super_filter.cpf
+Loading CPF file ../design/super_filter.cpf ...
+INFO: processed 31 CPF commands in 111 lines from file ../design/super_filter.cpf, with 0 errors
+Checking CPF file ...
+CPF_RUNTIME: freeTimingGraph: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: clean_up_msv: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: commit_pg_nets: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: switchable_pg_nets: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: virtual_ports: cpu=0:00:00.00 real=0:00:00.00
+Total 0 new pin(s) connected to net 'VDD_AO'
+Total 0 new pin(s) connected to net 'VSS'
+INFO: restore power domain PD_external fence = 35.09 265.06 160.09 345.06
+INFO: restore power domain PD_ring fence = 35.09 145.0 160.09 225.0
+INFO: restore power domain PD_column fence = 24.94 14.5 169.94 114.5
+DC_wc DC_bc
+CPF_RUNTIME: commit_power_domain: cpu=0:00:00.01 real=0:00:00.00
+CPF_RUNTIME: assignSNetVoltages: cpu=0:00:00.02 real=0:00:00.00
+CPF_RUNTIME: define_low_power_cells: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: buildTimingGraph: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: applyDefaultGncRules: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: commit_global_connect: cpu=0:00:00.02 real=0:00:00.00
+Checking existing shifter/isolation cell for global net connection ...
+CPF_RUNTIME: GNC_connect_existing_iso_shifter: cpu=0:00:00.01 real=0:00:00.00
+CPF_RUNTIME: build_shifter_table: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: add_shifter_table: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: connectAlwaysOnBuf: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: commitEnbConn: cpu=0:00:00.00 real=0:00:00.00
+Cell 'RING_SWITCH' has been added to powerDomain PD_ring connection specification.
+Cell 'HEADER_SWITCH' has been added to powerDomain PD_column connection specification.
+CPF_RUNTIME: commit_pso -pgconn: cpu=0:00:00.00 real=0:00:00.00
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 1
+Total number of pulse generator cells: 0
+Total number of always on buffers: 1
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+No level shifter cell in libraries.
+<CMD> read_spef -rc_corner RC_wc_125 -decoupled ../design/postRouteOpt_RC_wc_125.spef.gz
+
+SPEF files for RC Corner RC_wc_125:
+Top-level spef file '../design/postRouteOpt_RC_wc_125.spef.gz'.
+Start spef parsing (MEM=2795.42).
+SPEF file ../design/postRouteOpt_RC_wc_125.spef.gz.
+Number of Resistors     : 43922
+Number of Ground Caps   : 33214
+Number of Coupling Caps : 0
+
+End spef parsing (MEM=2804.42 CPU=0:00:00.2 REAL=0:00:00.0).
+5 nets are missing in SPEF file. The names of these nets are saved in ./RC_wc_125.missing_nets.rpt.
+<CMD> start_gui
+Turn off visibility of signal net in Voltus by default.
+AV_bc_off AV_bc_on AV_wc_off AV_wc_on
+<CMD> set_power_analysis_mode -reset
+<CMD> set_power_analysis_mode -method static -analysis_view AV_wc_on -corner max -create_binary_db true -write_static_currents true -honor_negative_energy true -ignore_control_signals true
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+<CMD> set_power -reset
+<CMD> set_power -cell pll -pin VDD 0.5
+** INFO:  (VOLTUS_POWR-2151): Static set_power command is specified. Enabling the static power calculation. 
+
+<CMD> set_power -instance u0 -pin VDD 0.5
+<CMD> set_switching_activity -reset
+<CMD> set_switching_activity -input_port rst -activity 0.25 -duty 0.30
+'set_switching_activity' finished successfully.
+<CMD> set_switching_activity -pin [get_pins -of_objects [get_cells RC_CGIC* -hierarchical] -filter "direction == out"] -activity 0.1
+'set_switching_activity' finished successfully.
+<CMD> propagate_activity
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE DB initialization (MEM=2891.16 CPU=0:00:00.0 REAL=0:00:00.0) 
+#################################################################################
+# Design Name: super_filter
+# Design Mode: 65nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Using master clock 'ref_clk' for generated clock 'pll_clk' in view 'AV_wc_on'
+Start delay calculation (fullDC) (6 T). (MEM=3019.48)
+../design/base.sdc
+End delay calculation. (MEM=3708.5 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=3708.5 CPU=0:00:00.5 REAL=0:00:00.0)
+ref_clk(125MHz) io_clk(125MHz) test_clk(62.5MHz) pll_clk(62.5MHz) ** INFO:  (VOLTUS_POWR-2054): Setting default frequency to the dominant frequency 62.5MHz.
+
+	To force set default frequency/period. Use either of the following command options:
+		set_power_analysis_mode        -default_frequency <frequency value>
+		set_default_switching_activity -period            <period value>.
+
+** INFO:  (VOLTUS_POWR-1747): No hierarchy separator specified - trying default '/'.
+
+
+Starting Levelizing
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT)
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 10%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 20%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 30%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 40%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 50%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 60%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 70%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 80%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 90%
+
+Finished Levelizing
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT)
+
+Starting Activity Propagation
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT)
+** INFO:  (VOLTUS_POWR-1356): No default input activity has been set. Defaulting to 0.2.
+Use 'set_default_switching_activity -input_activity' command to change the default activity value.
+
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 10%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 20%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 30%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 40%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 50%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 60%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 70%
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT): 80%
+
+Finished Activity Propagation
+2026-Jul-16 14:13:49 (2026-Jul-16 05:13:49 GMT)
+<CMD> set_power_output_dir -reset
+<CMD> set_power_output_dir ./static_power
+<CMD> set_default_switching_activity -reset
+<CMD> set_default_switching_activity -input_activity 0.3 -period 4.0 -seq_activity 0.2 -clock_gates_output 0.5
+** INFO:  (VOLTUS_POWR-2054): Setting default frequency to the dominant frequency 250MHz.
+
+	To force set default frequency/period. Use either of the following command options:
+		set_power_analysis_mode        -default_frequency <frequency value>
+		set_default_switching_activity -period            <period value>.
+
+** INFO:  (VOLTUS_POWR-3229): Using user defined default frequency 250MHz for power calculation.
+
+'set_default_switching_activity' finished successfully.
+<CMD> read_activity_file -reset
+<CMD> set_power -reset
+<CMD> set_powerup_analysis -reset
+<CMD> set_dynamic_power_simulation -reset
+<CMD> report_power -rail_analysis_format VS -outfile ./static_power/super_filter.rpt
+env CDS_WORKAREA is set to /home/idec/voltus_labs/lab
+
+Power Net Detected:
+        Voltage	    Name
+           0.9V	    VDD_ring
+           0.9V	    VDD_column
+             0V	    VSS
+           0.9V	    VDD_external
+           0.9V	    VDD_AO
+Using Power View: AV_wc_on.
+
+Begin Power Analysis
+
+           0.9V	    VDD_ring
+           0.9V	    VDD_column
+             0V	    VSS
+           0.9V	    VDD_external
+           0.9V	    VDD_AO
+
+Begin Processing Timing Library for Power Calculation
+
+Begin Processing Timing Library for Power Calculation
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2486.00MB/5022.96MB/2486.00MB)
+
+Begin Processing Timing Window Data for Power Calculation
+
+ref_clk(125MHz) io_clk(125MHz) test_clk(62.5MHz) pll_clk(62.5MHz) Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2486.00MB/5022.96MB/2486.00MB)
+
+Begin Processing User Attributes
+
+** INFO:  (VOLTUS_POWR-1747): No hierarchy separator specified - trying default '/'.
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2486.00MB/5022.96MB/2486.00MB)
+
+Begin Processing Signal Activity
+
+
+Starting Activity Propagation
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT)
+** WARN:  (VOLTUS_POWR-1518): There is a conflict between clockgate output activity assignment
+and an assigned clock root on net
+pll_clk
+Honoring the clock root assignment.
+
+** INFO:  (VOLTUS_POWR-1520): Assigning clockgate output activity to net: clk
+
+** WARN:  (VOLTUS_POWR-1519): There is a conflict between clockgate output activity assignment
+and an activity assignment from user defined activity on net
+rc_gclk
+Honoring the user defined activity assignment.
+
+** WARN:  (VOLTUS_POWR-1519): There is a conflict between clockgate output activity assignment
+and an activity assignment from user defined activity on net
+rc_gclk_135
+Honoring the user defined activity assignment.
+
+** WARN:  (VOLTUS_POWR-1519): There is a conflict between clockgate output activity assignment
+and an activity assignment from user defined activity on net
+column/rc_gclk_1782
+Honoring the user defined activity assignment.
+
+** WARN:  (VOLTUS_POWR-1519): There is a conflict between clockgate output activity assignment
+and an activity assignment from user defined activity on net
+column/rc_gclk
+Honoring the user defined activity assignment.
+
+** WARN:  (VOLTUS_POWR-1519): There is a conflict between clockgate output activity assignment
+and an activity assignment from user defined activity on net
+ring/rc_gclk_1782
+Honoring the user defined activity assignment.
+
+** WARN:  (VOLTUS_POWR-1519): There is a conflict between clockgate output activity assignment
+and an activity assignment from user defined activity on net
+ring/rc_gclk
+Honoring the user defined activity assignment.
+
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 10%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 20%
+
+Finished Activity Propagation
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT)
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2486.00MB/5022.96MB/2486.00MB)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 1
+      # of cell(s) missing leakage table: 1
+      ----------------------------------------------------------
+CellName                                  Missing Table(s)
+pll                                       internal power, leakage power, 
+
+
+
+Starting Calculating power
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT)
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+** WARN:  (VOLTUS_POWR-3103): Cannot finish the internal power calculation for pin VDD of instance HEADER_SWITCH (cellname HEADER_SWITCH). Check if the pin attribute matches between liberty and LEF.
+
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 10%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 20%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 30%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 40%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 50%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 60%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 70%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 80%
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT): 90%
+
+Finished Calculating power
+2026-Jul-16 14:15:41 (2026-Jul-16 05:15:41 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2493.50MB/5082.98MB/2493.50MB)
+
+Begin Processing User Attributes
+
+Begin Processing set_power
+Ended Processing set_power: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2493.50MB/5082.98MB/2493.50MB)
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2493.50MB/5082.98MB/2493.50MB)
+
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2493.50MB/5082.98MB/2493.50MB)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2493.86MB/5082.98MB/2493.86MB)
+Begin Static Power Report Generation
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        1.92878019 	   74.3594%
+Total Switching Power:       0.43628741 	   16.8200%
+Total Leakage Power:         0.22879451 	    8.8206%
+Total Power:                 2.59386211
+-----------------------------------------------------------------------------------------
+** WARN:  (VOLTUS_POWR-3424): Cell SDFFRHQX1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell XOR2XL has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell CLKBUFX20 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell AOI222XL has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OAI2BB1XL has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell BUFX8 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell MX2X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell CLKBUFX2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell CLKBUFX6 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell pll has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell INVXL has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell BUFX6 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell ADDHXL has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell TLATNTSCAX6 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NAND2XL has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell ADDFXL has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell RING_SWITCH has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NOR2BXL has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell TLATNTSCAX12 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NAND2BXL has no power pin defined in LEF/PGV.
+
+** WARN:  (EMS-27): Message (VOLTUS_POWR-3424) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2494.84MB/5082.98MB/2494.84MB)
+
+Begin Creating Binary Database
+Ended Creating Binary Database: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=3010.91MB/6621.40MB/3010.91MB)
+
+Output file is ./static_power/super_filter.rpt.
+<CMD> read_power_rail_results -power_db ./static_power/power.db
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin Loading power.db in main thread.
+
+
+Begin Power Analysis
+
+           0.9V	    VDD_ring
+           0.9V	    VDD_column
+             0V	    VSS
+           0.9V	    VDD_external
+           0.9V	    VDD_AO
+Begin Restoring Power Databases
+Begin Restoring Binary Database : ./static_power/power.db
+** INFO:  (VOLTUS_POWR-3042): Load clock data from database: total of '4' clocks
+
+io_clk(125MHz) test_clk(62.5MHz) ref_clk(125MHz) pll_clk(62.5MHz) ** INFO:  (VOLTUS_POWR-3043): Load rail data from database: total of '4' rails
+
+** INFO:  (VOLTUS_POWR-3044): Load net data from database: total of '3165' nets
+
+** INFO:  (VOLTUS_POWR-3045): Load instance data from database: total of '2674' instances
+
+Ended Restoring Binary Database : ./static_power/power.db: (cpu=0:00:00,
+real=0:00:00, mem(process/total/peak)=3038.20MB/6641.95MB/3038.20MB)
+
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+** INFO:  (VOLTUS_POWR-3229): Using user defined default frequency 250MHz for power calculation.
+
+'set_default_switching_activity' finished successfully.
+'set_switching_activity' finished successfully.
+'set_switching_activity' finished successfully.
+'set_switching_activity' finished successfully.
+'set_switching_activity' finished successfully.
+'set_switching_activity' finished successfully.
+'set_switching_activity' finished successfully.
+'set_switching_activity' finished successfully.
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+
+Ended Loading power.db in main thread.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3038.57MB/6641.95MB/3038.57MB)
+
+
+Begin Building Instance DB As No Rail Loaded.
+
+Loading Instances from FEDB.
+
+Total Instances Number: 8653.
+
+Begin Building Pin Map.
+
+Pin Name List: 6 Pins Loaded.
+
+
+End Building Pin Map.
+
+Ended Building Instance DB As No Rail Loaded.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3038.57MB/6641.95MB/3038.57MB)
+
+
+Begin Loading power plots in Multi-Thread mode.
+
+[Warning] Cannot get decap instances successfully.
+Ended Loading ip_i Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9614)
+
+Ended Loading ip_l Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9611)
+
+Ended Loading ip_s Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9613)
+
+Ended Loading ipd_i Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9615)
+
+Ended Loading ipd_s Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9614)
+
+Ended Loading ipd_l Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9611)
+
+Ended Loading ipd Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=8528, tid=9612)
+
+Ended Loading ip Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=8528, tid=9610)
+
+Ended Loading ip_clk Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9612)
+
+Ended Loading freq Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9613)
+
+Ended Loading ip_tr Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=8528, tid=9610)
+
+Ended Loading slack Plot.: (cpu=00:00:00:004, real=00:00:00:005, pid=8528, tid=9615)
+
+Ended Loading load Plot.: (cpu=00:00:00:003, real=00:00:00:007, pid=8528, tid=9611)
+
+Ended Loading td Plot.: (cpu=00:00:00:003, real=00:00:00:007, pid=8528, tid=9614)
+
+Ended Loading activity Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=8528, tid=8528)
+
+
+Ended Loading power plots in Multi-Thread mode.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3038.57MB/6641.95MB/3038.57MB)
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3040.57MB/6641.95MB/3040.57MB)
+
+calculate sorted Tile based Power Density for reporting
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3040.57MB/6641.95MB/3040.57MB)
+
+
+Begin Preparing Data for Renders
+
+
+Begin Generating Image cache for plots
+
+
+Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3254.65MB/6649.95MB/3254.65MB)
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3254.65MB/6649.95MB/3254.65MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3254.65MB/6649.95MB/3254.65MB)
+
+<CMD> set_power_rail_display -plot ip
+<CMD_INTERNAL> fit
+<CMD> set_power_rail_display -plot freq
+<CMD> set_power_rail_display -plot td
+<CMD> set_power_rail_display -plot ip
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot td
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot freq
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot slack
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot ip
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD_INTERNAL> zoomBox 21.28400 74.77200 261.10000 401.37850
+<CMD> selectInst external/MULT16_reg_0_3
+<CMD> deselectAll
+<CMD> selectInst ring/SUM_reg_3_6
+<CMD> report_power -outfile clk.rpt -clock_network { pll_clk } -cell_type all -sort { total }
+env CDS_WORKAREA is set to /home/idec/voltus_labs/lab
+report_power is using restored power database.
+To re-run power calculation, use set_power_analysis_mode command to set new
+conditions for power analysis.
+.
+Using Power View: AV_wc_on.
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=3304.59MB/6653.34MB/3304.59MB)
+Begin Static Power Report Generation
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        1.92878019 	   74.3594%
+Total Switching Power:       0.43628741 	   16.8200%
+Total Leakage Power:         0.22879451 	    8.8206%
+Total Power:                 2.59386211
+-----------------------------------------------------------------------------------------
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=3304.59MB/6653.34MB/3304.59MB)
+
+
+Output file is ./static_power/clk.rpt.
+<CMD> report_instance_power A01/g3743 -file inst_pwr.rpt
+** WARN:  (VOLTUS_POWR-2053):  Unknown/Hiearchical instance A01/g3743 in 'report_instance_power'.
+
+<CMD> deselectAll
+<CMD> selectInst external/SUM_reg_1_14
+<CMD> deselectAll
+<CMD> selectInst external/add_94_37_I3/g703
+<CMD> report_instance_power add_94_37_I3/g703 -file inst_pwr.rpt
+** WARN:  (VOLTUS_POWR-2053):  Unknown/Hiearchical instance add_94_37_I3/g703 in 'report_instance_power'.
+
+<CMD> report_instance_power add_94_37_l3/g703 -file inst_pwr.rpt
+** WARN:  (VOLTUS_POWR-2053):  Unknown/Hiearchical instance add_94_37_l3/g703 in 'report_instance_power'.
+
+<CMD> report_instance_power add_94_37_13/g703 -file inst_pwr.rpt
+** WARN:  (VOLTUS_POWR-2053):  Unknown/Hiearchical instance add_94_37_13/g703 in 'report_instance_power'.
+
+<CMD> report_instance_power external/add_94_37_I3/g703 -file inst_pwr.rpt
+<CMD> deselectAll
+<CMD> selectInst ring/SUM_reg_1_14
+<CMD> setLayerPreference allM1 -isVisible 0
+<CMD> setLayerPreference allM2Cont -isVisible 0
+<CMD> setLayerPreference allM3Cont -isVisible 1
+<CMD> setLayerPreference allM4Cont -isVisible 1
+<CMD> setLayerPreference allM5Cont -isVisible 1
+<CMD> setLayerPreference allM6Cont -isVisible 1
+<CMD> setLayerPreference allM7Cont -isVisible 1
+<CMD> setLayerPreference allM8Cont -isVisible 1
+<CMD> setLayerPreference allM9Cont -isVisible 1
+<CMD> deselectAll
+<CMD> selectInst ring/MULT16_reg_2_10
+<CMD> setLayerPreference allM1 -isVisible 1
+<CMD> setLayerPreference allM2Cont -isVisible 1
+<CMD> setLayerPreference allM3Cont -isVisible 1
+<CMD> setLayerPreference allM4Cont -isVisible 1
+<CMD> setLayerPreference allM5Cont -isVisible 1
+<CMD> setLayerPreference allM6Cont -isVisible 1
+<CMD> setLayerPreference allM7Cont -isVisible 1
+<CMD> setLayerPreference allM8Cont -isVisible 1
+<CMD> setLayerPreference allM9Cont -isVisible 1
+<CMD> deselectAll
+<CMD> selectInst ring/add_94_37_I4/g696
+
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Thu Jul 16 14:34:07 2026
+  Total CPU time:     0:01:37
+  Total real time:    0:26:14
+  Peak memory (main): 3336.40MB
+

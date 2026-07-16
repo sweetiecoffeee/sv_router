@@ -1,0 +1,63 @@
+ **********************************************************
+
+ Running the Installation Test Script
+
+ **********************************************************
+
+
+Test Started Tue Sep  6 17:04:13 2022
+
+	totalSwap, Need: ANY MB, Found: 8191 MB: OK.
+	physMem, Need: ANY MB, Found: 162 MB: OK.
+	machType, Need: ANY, Found: x86_64: OK.
+	cpuArch, Need: ANY, Found: x86_64: OK.
+	osVersion, Need: ANY, Found: 3.10.0-1127.8.2.el7.x86_64: OK.
+	freeDisk, Need: 100 MB, Found: 500639 MB: OK.
+	osName, Need: Linux,SunOS, Found: Linux: OK.
+Done comparing the system profiles.
+
+
+Comparing the directory map listing.
+Done comparing the directory map listing.
+
+ERROR: Directory Maps dont match.
+
+Required Tool Executable: voltus
+Required Tool Version: v21.1
+Finding the first occurence of the 'voltus' in your PATH.
+The tool 'voltus' is installed in '/icd/flow/SSV/SSV211/21.10-p003_1/lnx86/tools.lnx86/bin'.
+
+Running the command: 'voltus -version'
+
+Detected cadence.com domain. This build is not fully tested or qualified. Use it at your own risk.
+
+@(#)CDS: Voltus IC Power Integrity Solution v21.10-p003_1 (64bit) 05/14/2021 14:57 (Linux 3.10.0-693.el7.x86_64)
+
+INFO: I found the version v21.1.
+
+Required Tool Executable: innovus
+Required Tool Version: v21.1
+Finding the first occurence of the 'innovus' in your PATH.
+The tool 'innovus' is installed in '/icd/flow/INNOVUS/INNOVUS211/21.10-p004_1//lnx86/tools.lnx86/bin'.
+
+Running the command: 'innovus -version'
+
+Detected cadence.com domain. This build is not fully tested or qualified. Use it at your own risk.
+
+@(#)CDS: Innovus v21.10-p004_1 (64bit) 05/18/2021 11:58 (Linux 3.10.0-693.el7.x86_64)
+
+INFO: I found the version v21.1.
+
+
+End testing Tue Sep  6 17:04:22 2022
+
+
+Testing of 'Voltus' FAILED.
+
+ with 0 WARNINGS and 1 ERRORS. 
+Check .test/testReport for problems.
+
+
+
+.
+

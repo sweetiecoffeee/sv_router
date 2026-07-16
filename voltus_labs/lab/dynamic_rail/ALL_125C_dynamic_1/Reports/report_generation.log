@@ -1,0 +1,558 @@
+Begin Preparing Database for Report Generation
+    Net VSS:
+        
+        Circuit profile:
+                                                              Current    Voltage
+        Layer Name                       Nodes   Resistors    Sources    Sources
+        ----- --------------------  ----------  ----------  ---------  ---------
+        0     METAL_7                        3           2          0          0
+        1     VIA_6                          0           2          0          0
+        2     METAL_6                       68          50          0          0
+        3     VIA_5                          0          48          0          0
+        4     METAL_5                       69          31          0          1
+        5     VIA_4                          0          45          0          0
+        6     METAL_4                      240         203          0          0
+        7     VIA_3                          0         215          0          0
+        8     METAL_3                      216           1          0          0
+        9     VIA_2                          0         215          0          0
+        10    METAL_2                      238           5          0          0
+        11    VIA_1                          0         218          0          0
+        12    METAL_1                     5552        5465       3579          0
+        13    SOURCE_DRAIN                   3           0          3          0
+        14    REDUCED                        0          50          0          0
+                                    ----------  ----------  ---------  ---------
+        15    Circuit total               6390        6550       3582          1
+
+    Net VDD_AO:
+        
+        Circuit profile:
+                                                              Current    Voltage
+        Layer Name                       Nodes   Resistors    Sources    Sources
+        ----- --------------------  ----------  ----------  ---------  ---------
+        0     METAL_6                       66          52          0          0
+        1     VIA_5                          0          50          0          0
+        2     METAL_5                       67          22          0          1
+        3     VIA_4                          0          54          0          0
+        4     METAL_4                      284         235          0          0
+        5     VIA_3                          0         253          0          0
+        6     METAL_3                      343          60          0          0
+        7     VIA_2                          0         313          0          0
+        8     METAL_2                      336           7          0          0
+        9     VIA_1                          0         314          0          0
+        10    METAL_1                     5767        5538       3564          0
+        11    SOURCE_DRAIN                  93           0         53          0
+        12    REDUCED                      456        2134          0          0
+                                    ----------  ----------  ---------  ---------
+        13    Circuit total               7413        9032       3617          1
+
+    Net VDD_external:
+        
+        Circuit profile:
+                                                              Current    Voltage
+        Layer Name                       Nodes   Resistors    Sources    Sources
+        ----- --------------------  ----------  ----------  ---------  ---------
+        0     METAL_6                       49          44          0          0
+        1     VIA_5                          0          44          0          0
+        2     METAL_5                       51          16          0          1
+        3     VIA_4                          0          30          0          0
+        4     METAL_4                       30           0          0          0
+        5     VIA_3                          0          30          0          0
+        6     METAL_3                       30           0          0          0
+        7     VIA_2                          0          30          0          0
+        8     METAL_2                       30           0          0          0
+        9     VIA_1                          0          30          0          0
+        10    METAL_1                      599         584        473          0
+                                    ----------  ----------  ---------  ---------
+        11    Circuit total                790         808        473          1
+Ended Preparing Database for Report Generation
+
+************************************************************************************
+
+Begin IR Drop (Linear) Report Generation
+    Net VSS:
+          Voltage: 0
+          Threshold: 0.09
+          Minimum, Average, Maximum IR Drop: 0.000V, 60.585mV, 76.569mV
+            Range 1(  66.998mV  -    76.576mV ):      1386 ( 26.62%)
+            Range 2(  57.427mV  -    66.998mV ):      2785 ( 53.49%)
+            Range 3(  47.855mV  -    57.427mV ):       169 (  3.25%)
+            Range 4(  38.284mV  -    47.855mV ):        22 (  0.42%)
+            Range 5(  28.713mV  -    38.284mV ):       524 ( 10.06%)
+            Range 6(  19.142mV  -    28.713mV ):       288 (  5.53%)
+            Range 7(   9.571mV  -    19.142mV ):        30 (  0.58%)
+            Range 8(    0.000V  -     9.571mV ):         3 (  0.06%)
+        *** Note : 2 disconnected nodes are excluded from the report.
+        *** Note : 1180 powergate instance nodes are excluded from the report.
+            Layer with maximum IR Drop:  METAL_5
+              METAL_7: 0.00022215 [0.029525 - 0.029747]
+              METAL_6: 0.067987 [0.00049484 - 0.068482]
+              METAL_5: 0.070858 [0 - 0.070858]
+              METAL_4: 0.064438 [0.010796 - 0.075234]
+              METAL_3: 0.062006 [0.013319 - 0.075325]
+              METAL_2: 0.061874 [0.013541 - 0.075416]
+              METAL_1: 0.062805 [0.013764 - 0.076569]
+              SOURCE_DRAIN: 0.00057557 [0.059026 - 0.059602]
+          Worst case interval: 12
+          IR Report: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/VSS.main.rpt
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/ir_linear.gif
+
+    Net VDD_AO:
+          Voltage: 0.9
+          Threshold: 0.81
+          Minimum, Average, Maximum IR Drop: 0.819V, 0.843V, 0.900V
+            Range 1(    0.819V  -      0.829V ):       114 (  2.52%)
+            Range 2(    0.829V  -      0.839V ):       193 (  4.27%)
+            Range 3(    0.839V  -      0.849V ):      4001 ( 88.44%)
+            Range 4(    0.849V  -      0.859V ):       145 (  3.21%)
+            Range 5(    0.859V  -      0.869V ):         3 (  0.07%)
+            Range 6(    0.869V  -      0.880V ):        39 (  0.86%)
+            Range 7(    0.880V  -      0.890V ):        23 (  0.51%)
+            Range 8(    0.890V  -      0.900V ):         6 (  0.13%)
+        *** Note : 2 disconnected nodes are excluded from the report.
+        *** Note : 2090 powergate instance nodes are excluded from the report.
+            Layer with maximum IR Drop:  METAL_1
+              METAL_6: 0.060574 [0.83926 - 0.89984]
+              METAL_5: 0.060767 [0.83923 - 0.9]
+              METAL_4: 0.057341 [0.83368 - 0.89102]
+              METAL_3: 0.056185 [0.83298 - 0.88916]
+              METAL_2: 0.056523 [0.83228 - 0.8888]
+              METAL_1: 1e+06 [0.81866 - 1e+06]
+              SOURCE_DRAIN: 0.00062907 [0.84467 - 0.8453]
+          Worst case interval: 0
+          IR Report: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/VDD_AO.main.rpt
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/ir_linear.gif
+
+    Net VDD_external:
+          Voltage: 0.9
+          Threshold: 0.81
+          Minimum, Average, Maximum IR Drop: 0.872V, 0.886V, 0.900V
+            Range 1(    0.872V  -      0.875V ):        29 (  3.68%)
+            Range 2(    0.875V  -      0.879V ):         3 (  0.38%)
+            Range 3(    0.879V  -      0.882V ):        71 (  9.00%)
+            Range 4(    0.882V  -      0.886V ):       262 ( 33.21%)
+            Range 5(    0.886V  -      0.889V ):       341 ( 43.22%)
+            Range 6(    0.889V  -      0.893V ):        74 (  9.38%)
+            Range 7(    0.893V  -      0.896V ):         6 (  0.76%)
+            Range 8(    0.896V  -      0.900V ):         3 (  0.38%)
+            Layer with maximum IR Drop:  METAL_1
+              METAL_6: 0.015496 [0.88431 - 0.8998]
+              METAL_5: 0.016012 [0.88399 - 0.9]
+              METAL_4: 0.0085459 [0.88367 - 0.89222]
+              METAL_3: 0.0088018 [0.88335 - 0.89215]
+              METAL_2: 0.0090576 [0.88303 - 0.89209]
+              METAL_1: 0.020422 [0.87161 - 0.89203]
+          Worst case interval: 317
+          IR Report: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external/VDD_external.main.rpt
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external/ir_linear.gif
+Ended IR Drop (Linear) Report Generation
+
+************************************************************************************
+
+Begin IR Drop (Limit) Report Generation
+    Net VSS:
+          Voltage: 0
+          Threshold: 0.09
+          Minimum, Average, Maximum IR Drop: 0.000V, 60.585mV, 76.569mV
+            Range 1(  90.000mV  -    90.009mV ):         0 (  0.00%)
+            Range 2(  82.500mV  -    90.000mV ):         0 (  0.00%)
+            Range 3(  75.000mV  -    82.500mV ):       270 (  5.19%)
+            Range 4(  67.500mV  -    75.000mV ):      1037 ( 19.92%)
+            Range 5(  60.000mV  -    67.500mV ):      2670 ( 51.28%)
+            Range 6(  52.500mV  -    60.000mV ):       327 (  6.28%)
+            Range 7(  45.000mV  -    52.500mV ):        43 (  0.83%)
+            Range 8(  -1.000uV  -    45.000mV ):       860 ( 16.52%)
+        *** Note : 2 disconnected nodes are excluded from the report.
+        *** Note : 1180 powergate instance nodes are excluded from the report.
+            Layer with maximum IR Drop:  METAL_5
+              METAL_7: 0.00022215 [0.029525 - 0.029747]
+              METAL_6: 0.067987 [0.00049484 - 0.068482]
+              METAL_5: 0.070858 [0 - 0.070858]
+              METAL_4: 0.064438 [0.010796 - 0.075234]
+              METAL_3: 0.062006 [0.013319 - 0.075325]
+              METAL_2: 0.061874 [0.013541 - 0.075416]
+              METAL_1: 0.062805 [0.013764 - 0.076569]
+              SOURCE_DRAIN: 0.00057557 [0.059026 - 0.059602]
+          Worst case interval: 12
+          IR Report: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/VSS.main.rpt
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/ir_limit.gif
+
+    Net VDD_AO:
+          Voltage: 0.9
+          Threshold: 0.81
+          Minimum, Average, Maximum IR Drop: 0.819V, 0.843V, 0.900V
+            Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+            Range 2(    0.810V  -      0.818V ):         0 (  0.00%)
+            Range 3(    0.818V  -      0.825V ):        54 (  1.19%)
+            Range 4(    0.825V  -      0.832V ):        66 (  1.46%)
+            Range 5(    0.832V  -      0.840V ):       965 ( 21.33%)
+            Range 6(    0.840V  -      0.847V ):      3168 ( 70.03%)
+            Range 7(    0.847V  -      0.855V ):       153 (  3.38%)
+            Range 8(    0.855V  -      0.900V ):       118 (  2.61%)
+        *** Note : 2 disconnected nodes are excluded from the report.
+        *** Note : 2090 powergate instance nodes are excluded from the report.
+            Layer with maximum IR Drop:  METAL_1
+              METAL_6: 0.060574 [0.83926 - 0.89984]
+              METAL_5: 0.060767 [0.83923 - 0.9]
+              METAL_4: 0.057341 [0.83368 - 0.89102]
+              METAL_3: 0.056185 [0.83298 - 0.88916]
+              METAL_2: 0.056523 [0.83228 - 0.8888]
+              METAL_1: 1e+06 [0.81866 - 1e+06]
+              SOURCE_DRAIN: 0.00062907 [0.84467 - 0.8453]
+          Worst case interval: 0
+          IR Report: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/VDD_AO.main.rpt
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/ir_limit.gif
+
+    Net VDD_external:
+          Voltage: 0.9
+          Threshold: 0.81
+          Minimum, Average, Maximum IR Drop: 0.872V, 0.886V, 0.900V
+            Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+            Range 2(    0.810V  -      0.818V ):         0 (  0.00%)
+            Range 3(    0.818V  -      0.825V ):         0 (  0.00%)
+            Range 4(    0.825V  -      0.832V ):         0 (  0.00%)
+            Range 5(    0.832V  -      0.840V ):         0 (  0.00%)
+            Range 6(    0.840V  -      0.847V ):         0 (  0.00%)
+            Range 7(    0.847V  -      0.855V ):         0 (  0.00%)
+            Range 8(    0.855V  -      0.900V ):       789 (100.00%)
+            Layer with maximum IR Drop:  METAL_1
+              METAL_6: 0.015496 [0.88431 - 0.8998]
+              METAL_5: 0.016012 [0.88399 - 0.9]
+              METAL_4: 0.0085459 [0.88367 - 0.89222]
+              METAL_3: 0.0088018 [0.88335 - 0.89215]
+              METAL_2: 0.0090576 [0.88303 - 0.89209]
+              METAL_1: 0.020422 [0.87161 - 0.89203]
+          Worst case interval: 317
+          IR Report: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external/VDD_external.main.rpt
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external/ir_limit.gif
+Ended IR Drop (Limit) Report Generation
+
+************************************************************************************
+
+Begin Tap Current Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Tap Current: -1.423mA, -33.743uA, 0.000A
+          Total Current: -0.121A
+            Range 1(  -1.000GA  -    -1.000mA ):        10 (  0.28%)
+            Range 2(  -1.000mA  -  -100.000uA ):        62 (  1.73%)
+            Range 3(-100.000uA  -   -10.000uA ):      2284 ( 63.76%)
+            Range 4( -10.000uA  -    -1.000uA ):       949 ( 26.49%)
+            Range 5(  -1.000uA  -  -100.000nA ):       273 (  7.62%)
+            Range 6(-100.000nA  -   -10.000nA ):         0 (  0.00%)
+            Range 7( -10.000nA  -    -1.000nA ):         0 (  0.00%)
+            Range 8(  -1.000nA  -      0.000A ):         4 (  0.11%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/tc.gif
+
+    Net VDD_AO:
+          Minimum, Average, Maximum Tap Current: 0.000A, 20.817uA, 1.611mA
+          Total Current: 75.296mA
+            Range 1(   1.000mA  -     1.000GA ):         3 (  0.08%)
+            Range 2( 100.000uA  -     1.000mA ):        51 (  1.41%)
+            Range 3(  10.000uA  -   100.000uA ):      1544 ( 42.69%)
+            Range 4(   1.000uA  -    10.000uA ):       135 (  3.73%)
+            Range 5( 100.000nA  -     1.000uA ):         3 (  0.08%)
+            Range 6(  10.000nA  -   100.000nA ):         0 (  0.00%)
+            Range 7(   1.000nA  -    10.000nA ):        38 (  1.05%)
+            Range 8(    0.000A  -     1.000nA ):      1843 ( 50.95%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/tc.gif
+
+    Net VDD_external:
+          Minimum, Average, Maximum Tap Current: 3.486uA, 51.376uA, 1.012mA
+          Total Current: 24.301mA
+            Range 1(   1.000mA  -     1.000GA ):         1 (  0.21%)
+            Range 2( 100.000uA  -     1.000mA ):        10 (  2.11%)
+            Range 3(  10.000uA  -   100.000uA ):       444 ( 93.87%)
+            Range 4(   1.000uA  -    10.000uA ):        18 (  3.81%)
+            Range 5( 100.000nA  -     1.000uA ):         0 (  0.00%)
+            Range 6(  10.000nA  -   100.000nA ):         0 (  0.00%)
+            Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+            Range 8(    0.000A  -     1.000nA ):         0 (  0.00%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external/tc.gif
+Ended Tap Current Report Generation
+
+************************************************************************************
+
+Begin Instance Based IR Drop Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Instance Based IR Drop: 18.924mV, 61.964mV, 76.569mV
+            Range 1(  90.000mV  -    90.009mV ):         0 (  0.00%)
+            Range 2(  82.500mV  -    90.000mV ):         0 (  0.00%)
+            Range 3(  75.000mV  -    82.500mV ):       216 (  6.03%)
+            Range 4(  67.500mV  -    75.000mV ):       664 ( 18.54%)
+            Range 5(  60.000mV  -    67.500mV ):      1996 ( 55.72%)
+            Range 6(  52.500mV  -    60.000mV ):       220 (  6.14%)
+            Range 7(  45.000mV  -    52.500mV ):        19 (  0.53%)
+            Range 8(  -1.000uV  -    45.000mV ):       467 ( 13.04%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/iv.gif
+
+    Net VDD_AO:
+          Minimum, Average, Maximum Instance Based IR Drop: 80.462mV, 0.711V, 0.854V
+            Range 1(  80.454mV  -      0.810V ):       623 ( 17.22%)
+            Range 2(    0.810V  -      0.817V ):         0 (  0.00%)
+            Range 3(    0.817V  -      0.825V ):        51 (  1.41%)
+            Range 4(    0.825V  -      0.832V ):        62 (  1.71%)
+            Range 5(    0.832V  -      0.840V ):       564 ( 15.59%)
+            Range 6(    0.840V  -      0.847V ):      2217 ( 61.29%)
+            Range 7(    0.847V  -      0.855V ):       100 (  2.76%)
+            Range 8(    0.855V  -      0.900V ):         0 (  0.00%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/iv.gif
+
+    Net VDD_external:
+          Minimum, Average, Maximum Instance Based IR Drop: 0.872V, 0.885V, 0.892V
+            Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+            Range 2(    0.810V  -      0.817V ):         0 (  0.00%)
+            Range 3(    0.817V  -      0.825V ):         0 (  0.00%)
+            Range 4(    0.825V  -      0.832V ):         0 (  0.00%)
+            Range 5(    0.832V  -      0.840V ):         0 (  0.00%)
+            Range 6(    0.840V  -      0.847V ):         0 (  0.00%)
+            Range 7(    0.847V  -      0.855V ):         0 (  0.00%)
+            Range 8(    0.855V  -      0.900V ):       473 (100.00%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external/iv.gif
+Ended Instance Based IR Drop Report Generation
+
+************************************************************************************
+
+Begin Effective Instance Voltage Report Generation
+    Net VSS:
+
+    Net VDD_AO:
+        
+         Worst EIV:
+          Minimum, Average, Maximum Effective Instance Voltage: 0.762V, 0.781V, 0.895V
+            Range 1(  15.813mV  -      0.126V ):         0 (  0.00%)
+            Range 2(    0.126V  -      0.236V ):         0 (  0.00%)
+            Range 3(    0.236V  -      0.346V ):         0 (  0.00%)
+            Range 4(    0.346V  -      0.456V ):         0 (  0.00%)
+            Range 5(    0.456V  -      0.566V ):         0 (  0.00%)
+            Range 6(    0.566V  -      0.675V ):         0 (  0.00%)
+            Range 7(    0.675V  -      0.785V ):      1424 ( 79.46%)
+            Range 8(    0.785V  -      0.895V ):       368 ( 20.54%)
+          *** Note: 4 instance(s) don't have valid window-based EIV results and they are excluded from histogram and gif file. For more details, please check the EIV report.
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO_VSS.worst_eiv.gif
+          GIF Limit plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO_VSS.worst_limit_eiv.gif
+          **** Note: Histogram and gif file are generated based on window-based EIV results.
+
+    Net VDD_external:
+        
+         Worst EIV:
+          Minimum, Average, Maximum Effective Instance Voltage: 0.851V, 0.859V, 0.876V
+            Range 1(    0.851V  -      0.854V ):        81 ( 16.88%)
+            Range 2(    0.854V  -      0.857V ):       135 ( 28.12%)
+            Range 3(    0.857V  -      0.860V ):        98 ( 20.42%)
+            Range 4(    0.860V  -      0.864V ):        90 ( 18.75%)
+            Range 5(    0.864V  -      0.867V ):        40 (  8.33%)
+            Range 6(    0.867V  -      0.870V ):        21 (  4.38%)
+            Range 7(    0.870V  -      0.873V ):        11 (  2.29%)
+            Range 8(    0.873V  -      0.876V ):         4 (  0.83%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external_VSS.worst_eiv.gif
+          GIF Limit plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external_VSS.worst_limit_eiv.gif
+          **** Note: Histogram and gif file are generated based on window-based EIV results.
+Ended Effective Instance Voltage Report Generation
+
+************************************************************************************
+
+Begin Voltage Source Current Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Voltage Source Current: 26.642mA, 26.642mA, 26.642mA
+          Total Current: 26.642mA
+            Range 1(  26.642mA  -    26.644mA ):         1 (100.00%)
+            Range 2(  26.642mA  -    26.642mA ):         0 (  0.00%)
+            Range 3(  26.642mA  -    26.642mA ):         0 (  0.00%)
+            Range 4(  26.642mA  -    26.642mA ):         0 (  0.00%)
+            Range 5(  26.642mA  -    26.642mA ):         0 (  0.00%)
+            Range 6(  26.642mA  -    26.642mA ):         0 (  0.00%)
+            Range 7(  26.642mA  -    26.642mA ):         0 (  0.00%)
+            Range 8(  26.639mA  -    26.642mA ):         0 (  0.00%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/vc.gif
+
+    Net VDD_AO:
+          Minimum, Average, Maximum Voltage Source Current: -18.943mA, -18.943mA, -18.943mA
+          Total Current: -18.943mA
+            Range 1( -18.943mA  -   -18.941mA ):         1 (100.00%)
+            Range 2( -18.943mA  -   -18.943mA ):         0 (  0.00%)
+            Range 3( -18.943mA  -   -18.943mA ):         0 (  0.00%)
+            Range 4( -18.943mA  -   -18.943mA ):         0 (  0.00%)
+            Range 5( -18.943mA  -   -18.943mA ):         0 (  0.00%)
+            Range 6( -18.943mA  -   -18.943mA ):         0 (  0.00%)
+            Range 7( -18.943mA  -   -18.943mA ):         0 (  0.00%)
+            Range 8( -18.944mA  -   -18.943mA ):         0 (  0.00%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/vc.gif
+
+    Net VDD_external:
+          Minimum, Average, Maximum Voltage Source Current: -9.985mA, -9.985mA, -9.985mA
+          Total Current: -9.985mA
+            Range 1(  -9.985mA  -    -9.984mA ):         1 (100.00%)
+            Range 2(  -9.985mA  -    -9.985mA ):         0 (  0.00%)
+            Range 3(  -9.985mA  -    -9.985mA ):         0 (  0.00%)
+            Range 4(  -9.985mA  -    -9.985mA ):         0 (  0.00%)
+            Range 5(  -9.985mA  -    -9.985mA ):         0 (  0.00%)
+            Range 6(  -9.985mA  -    -9.985mA ):         0 (  0.00%)
+            Range 7(  -9.985mA  -    -9.985mA ):         0 (  0.00%)
+            Range 8(  -9.986mA  -    -9.985mA ):         0 (  0.00%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external/vc.gif
+Ended Voltage Source Current Report Generation
+
+************************************************************************************
+
+Begin Power Gate I/Idsat Report Generation
+    Net VSS:
+          No data found
+
+    Net VDD_AO:
+          Minimum, Average, Maximum Power Gate I/Idsat: 0.301m, 42.732m, 0.777
+            Range 1(    1.000  -      1.000 ):         0 (  0.00%)
+            Range 2(    0.666  -      0.777 ):         7 (  3.07%)
+            Range 3(    0.555  -      0.666 ):         0 (  0.00%)
+            Range 4(    0.444  -      0.555 ):         1 (  0.44%)
+            Range 5(    0.333  -      0.444 ):         0 (  0.00%)
+            Range 6(    0.222  -      0.333 ):         1 (  0.44%)
+            Range 7(    0.111  -      0.222 ):         5 (  2.19%)
+            Range 8(   0.301m  -      0.111 ):       214 ( 93.86%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/pi.gif
+
+    Net VDD_external:
+          No data found
+Ended Power Gate I/Idsat Report Generation
+
+************************************************************************************
+
+Begin Power Gate Voltage Report Generation
+    Net VSS:
+          No data found.
+
+    Net VDD_AO:
+          Minimum, Average, Maximum Power Gate Voltage: 60.531uV, 8.583mV, 0.156V
+            Range 1(    0.137V  -      0.156V ):         7 (  3.07%)
+            Range 2(    0.117V  -      0.137V ):         0 (  0.00%)
+            Range 3(  97.540mV  -      0.117V ):         1 (  0.44%)
+            Range 4(  78.044mV  -    97.540mV ):         0 (  0.00%)
+            Range 5(  58.548mV  -    78.044mV ):         0 (  0.00%)
+            Range 6(  39.052mV  -    58.548mV ):         1 (  0.44%)
+            Range 7(  19.556mV  -    39.052mV ):         5 (  2.19%)
+            Range 8(  60.525uV  -    19.556mV ):       214 ( 93.86%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/pv.gif
+
+    Net VDD_external:
+          No data found.
+Ended Power Gate Voltage Report Generation
+
+************************************************************************************
+
+Begin Decoupling Cap Density Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Decoupling Cap Density: 0.000F/um^2, 335.589aF/um^2, 810.796aF/um^2
+            Range 1( 709.446aF/um^2  -   810.877aF/um^2 ):        58 (  0.91%)
+            Range 2( 608.097aF/um^2  -   709.446aF/um^2 ):       242 (  3.79%)
+            Range 3( 506.747aF/um^2  -   608.097aF/um^2 ):       711 ( 11.13%)
+            Range 4( 405.398aF/um^2  -   506.747aF/um^2 ):      1158 ( 18.12%)
+            Range 5( 304.048aF/um^2  -   405.398aF/um^2 ):      1586 ( 24.82%)
+            Range 6( 202.699aF/um^2  -   304.048aF/um^2 ):      1056 ( 16.53%)
+            Range 7( 101.349aF/um^2  -   202.699aF/um^2 ):      1110 ( 17.37%)
+            Range 8(    0.000F/um^2  -   101.349aF/um^2 ):       468 (  7.33%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/dd.gif
+
+    Net VDD_AO:
+          Minimum, Average, Maximum Decoupling Cap Density: 0.000F/um^2, 308.358aF/um^2, 717.639aF/um^2
+            Range 1( 627.934aF/um^2  -   717.711aF/um^2 ):       137 (  1.85%)
+            Range 2( 538.229aF/um^2  -   627.934aF/um^2 ):       406 (  5.48%)
+            Range 3( 448.524aF/um^2  -   538.229aF/um^2 ):       860 ( 11.60%)
+            Range 4( 358.820aF/um^2  -   448.524aF/um^2 ):      1514 ( 20.43%)
+            Range 5( 269.115aF/um^2  -   358.820aF/um^2 ):      1262 ( 17.03%)
+            Range 6( 179.410aF/um^2  -   269.115aF/um^2 ):      1622 ( 21.88%)
+            Range 7(  89.705aF/um^2  -   179.410aF/um^2 ):       713 (  9.62%)
+            Range 8(    0.000F/um^2  -    89.705aF/um^2 ):       898 ( 12.12%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/dd.gif
+
+    Net VDD_external:
+          Minimum, Average, Maximum Decoupling Cap Density: 0.000F/um^2, 354.759aF/um^2, 693.692aF/um^2
+            Range 1( 606.981aF/um^2  -   693.762aF/um^2 ):        80 ( 10.14%)
+            Range 2( 520.269aF/um^2  -   606.981aF/um^2 ):        46 (  5.83%)
+            Range 3( 433.558aF/um^2  -   520.269aF/um^2 ):       141 ( 17.87%)
+            Range 4( 346.846aF/um^2  -   433.558aF/um^2 ):       171 ( 21.67%)
+            Range 5( 260.135aF/um^2  -   346.846aF/um^2 ):        84 ( 10.65%)
+            Range 6( 173.423aF/um^2  -   260.135aF/um^2 ):       102 ( 12.93%)
+            Range 7(  86.712aF/um^2  -   173.423aF/um^2 ):       137 ( 17.36%)
+            Range 8(    0.000F/um^2  -    86.712aF/um^2 ):        28 (  3.55%)
+          GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_external/dd.gif
+Ended Decoupling Cap Density Report Generation
+
+************************************************************************************
+
+Begin Capacitance Report Generation
+    Net VSS:
+        	Type                  disconnected          connected             used                
+        	Intrinsic-decap/filler  0.000F                0.000F                0.000F              
+        	Intrinsic-standard    0.000F                28.642pF              28.642pF            
+        	Intrinsic-macro       0.000F                87.581fF              87.581fF            
+        	Load Cap              0.000F                18.381pF              18.381pF            
+        	Grid Cap              0.000F                2.072pF               2.072pF             
+        	Total Cap             0.000F                49.182pF              49.182pF            
+
+    Net VDD_AO:
+        	Type                  disconnected          connected             used                
+        	Intrinsic-decap/filler  0.000F                0.000F                0.000F              
+        	Intrinsic-standard    0.000F                23.250pF              23.250pF            
+        	Intrinsic-macro       0.000F                87.581fF              87.581fF            
+        	Load Cap              0.000F                14.807pF              14.807pF            
+        	Grid Cap              0.000F                2.004pF               2.004pF             
+        	Total Cap             0.000F                40.148pF              40.148pF            
+
+    Net VDD_external:
+        	Type                  disconnected          connected             used                
+        	Intrinsic-decap/filler  0.000F                0.000F                0.000F              
+        	Intrinsic-standard    0.000F                5.452pF               5.452pF             
+        	Intrinsic-macro       0.000F                0.000F                0.000F              
+        	Load Cap              0.000F                3.574pF               3.574pF             
+        	Grid Cap              0.000F                0.464pF               0.464pF             
+        	Total Cap             0.000F                9.491pF               9.491pF             
+Ended Capacitance Report Generation
+
+************************************************************************************
+
+Begin Voltage Across Vias and Contacts Report Generation
+    Net VSS:
+
+    Net VDD_AO:
+
+    Net VDD_external:
+Ended Voltage Across Vias and Contacts Report Generation
+
+************************************************************************************
+
+Begin Weak Grid Connectivity Report
+    Net VSS:
+
+    Net VDD_AO:
+
+    Net VDD_external:
+Ended Weak Grid Connectivity Report
+
+************************************************************************************
+
+Begin Grid Integrity Report Generation
+    Net VSS:
+          # Missing Cell Power-Grid Views: 0
+          # Physically Disconnected Instances: 0
+          # Instances with Floating Power Pins: 0
+          # Disconnected Wire Segments: 2
+          # Weakly Connected Metal Segments: 9
+          # Dropped Voltage Sources: 0
+
+    Net VDD_AO:
+          # Missing Cell Power-Grid Views: 0
+          # Physically Disconnected Instances: 0
+          # Instances with Floating Power Pins: 0
+          # Disconnected Wire Segments: 2
+          # Weakly Connected Metal Segments: 55
+          # Dropped Voltage Sources: 0
+
+    Net VDD_external:
+          # Missing Cell Power-Grid Views: 0
+          # Physically Disconnected Instances: 0
+          # Instances with Floating Power Pins: 0
+          # Disconnected Wire Segments: 0
+          # Weakly Connected Metal Segments: 5
+          # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation
+
+************************************************************************************
+

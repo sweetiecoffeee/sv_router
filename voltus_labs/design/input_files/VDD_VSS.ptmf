@@ -1,0 +1,43 @@
+O400  pin 	vsrc_vdd_1
+O400 pin 	 vsrc_vdd_2
+O400 pin 	 vsrc_vdd_3
+O400 pin 	 vsrc_vdd_4
+O400 pin 	 vsrc_vdd_5
+O400 pin 	 vsrc_vdd_6
+O400 pin 	 vsrc_vdd_7
+O400 pin 	vsrc_vdd_8
+O400 pin 	 vsrc_vdd_9
+O400 pin 	vsrc_vdd_10
+O400 pin 	vsrc_vdd_11
+O400 pin 	 vsrc_vdd_12
+O400 pin 	 vsrc_vdd_13
+O400 pin 	 vsrc_vdd_14
+O400 pin 	 vsrc_vdd_15
+O400 pin 	 vsrc_vdd_16
+O400 pin 	vsrc_vdd_17
+O400 pin 	 vsrc_vdd_18
+O400 pin 	 vsrc_vdd_19
+O400 pin 	 vsrc_vdd_20
+I400  power_pin
+
+O399 pin vsrc_vss_1
+O399 pin 	vsrc_vss_2
+O399 pin 	vsrc_vss_3
+O399 pin 	vsrc_vss_4
+O399 pin 	vsrc_vss_5
+O399 pin vsrc_vss_6
+O399 pin vsrc_vss_7
+O399 pin vsrc_vss_8
+O399 pin vsrc_vss_9
+O399 pin vsrc_vss_10
+O399 pin vsrc_vss_11
+O399 pin vsrc_vss_12
+O399 pin vsrc_vss_13
+O399 pin vsrc_vss_14
+O399 pin vsrc_vss_15
+O399 pin vsrc_vss_16
+O399 pin vsrc_vss_17
+O399 pin vsrc_vss_18
+O399 pin vsrc_vss_19
+O399 pin vsrc_vss_20
+I399 ground_pin 

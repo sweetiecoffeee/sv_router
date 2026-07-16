@@ -1,0 +1,34 @@
+                     Cell Name |     Power-Grid View |      Number of Instances
+-------------------------------------------------------------------------------
+                        ADDFXL |             StdCell |                      160
+                        ADDHXL |             StdCell |                       24
+                        AND2X8 |             StdCell |                       21
+                        AND2XL |             StdCell |                       56
+                      AOI222XL |             StdCell |                        8
+                       AOI22XL |             StdCell |                        8
+                        BUFX16 |             StdCell |                        7
+                         BUFX6 |             StdCell |                        1
+                      CLKBUFX2 |             StdCell |                        5
+                     CLKBUFX20 |             StdCell |                       12
+                      CLKBUFX3 |             StdCell |                       14
+                     CLKINVX20 |             StdCell |                        1
+                      CLKMX2X3 |             StdCell |                        1
+                 HEADER_SWITCH |               Early |                       76
+                         INVXL |             StdCell |                       63
+                         MX2X1 |             StdCell |                       32
+                      NAND2BXL |             StdCell |                       16
+                       NAND2XL |             StdCell |                       56
+                      NAND3BXL |             StdCell |                        8
+                       NOR2BXL |             StdCell |                       18
+                        NOR2XL |             StdCell |                       18
+                        OA21XL |             StdCell |                        8
+                         OR2XL |             StdCell |                        8
+                RING_CORNER_UL |                Tech |                        4
+                   RING_SWITCH |               Early |                      152
+                       SDFFQXL |             StdCell |                       64
+                     SDFFRHQX1 |             StdCell |                      352
+                  TLATNTSCAX12 |             StdCell |                        1
+                   TLATNTSCAX6 |             StdCell |                        1
+                       XNOR2XL |             StdCell |                       16
+                        XOR2XL |             StdCell |                       32
+                           pll |                  IR |                        1

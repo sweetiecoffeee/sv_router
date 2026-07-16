@@ -1,0 +1,9 @@
+CMD: /tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail -nhbPort 38177 -procInfoHost train15:39639 -temp_directory_name /tmp/ssv_tmpdir_14384_EGrhzK -eps -clienttimeout 3600 -machine train15 -port 44893 -hbPort -1 -id 1 
+CWD: /home/idec/voltus_labs/res_analysis
+PID: 15430
+Host: train15
+Number of CPU(s): 20
+System total memory: 31654MB
+date_time max RSS memory(MB) RSS memory(MB) virtual memory(MB) shared memory(MB)
+2026-7-16 15:51:35 55 55 712 41
+end

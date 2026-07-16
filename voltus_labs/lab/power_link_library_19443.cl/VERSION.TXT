@@ -1,0 +1,11 @@
+* The organization, structure, and layout of this file are copyrights
+* and confidential and proprietary trade secrets of Cadence Design Systems,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc.
+Library Name             : power_link_library_19443
+Library Major Version    : 7
+Application Name         : voltus_power
+Application Version      : v14.1
+Date Created             : 2026-Jul-16 16:23:38 (2026-Jul-16 07:23:38 GMT)
+Date Modified            : 2026-Jul-16 16:23:38 (2026-Jul-16 07:23:38 GMT)
+Custom Label             : 

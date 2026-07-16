@@ -1,0 +1,67 @@
+* The organization, structure, and layout of this file are copyrights and
+* confidential and proprietary trade secrets of Cadence Design Systems, Inc.,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc. This file and its information
+* may not be disclosed, sold, or otherwise transferred to any third party
+* without the express written consent of Cadence Design Systems, Inc. Export
+* of any or all of this file in violation of any statute or regulation is
+* strictly prohibited.
+* 
+
+FORMAT: 11.0
+PROJECT: super_filter
+NET: VDD_external 
+CREATOR: smg
+
+CREATED: 2026-Jul-16 15:26:15 (2026-Jul-16 06:26:15 GMT)
+
+LAYOUT_XMIN: 0
+LAYOUT_YMIN: 0
+LAYOUT_XMAX: 710000
+LAYOUT_YMAX: 760000
+
+NODES: 1089
+NODE_FILE: VDD_external.mnode
+RESISTORS: 1269
+INDUCTORS: 0
+
+LAYERS: 22
+LAYER: METAL_9 M 0 VDD_external.ml00
+LAYER: VIA_8 V 0 VDD_external.ml01
+LAYER: METAL_8 M 0 VDD_external.ml02
+LAYER: VIA_7 V 0 VDD_external.ml03
+LAYER: METAL_7 M 0 VDD_external.ml04
+LAYER: VIA_6 V 0 VDD_external.ml05
+LAYER: METAL_6 M 169 VDD_external.ml06
+LAYER: VIA_5 V 116 VDD_external.ml07
+LAYER: METAL_5 M 112 VDD_external.ml08
+LAYER: VIA_4 V 60 VDD_external.ml09
+LAYER: METAL_4 M 30 VDD_external.ml10
+LAYER: VIA_3 V 60 VDD_external.ml11
+LAYER: METAL_3 M 30 VDD_external.ml12
+LAYER: VIA_2 V 60 VDD_external.ml13
+LAYER: METAL_2 M 60 VDD_external.ml14
+LAYER: VIA_1 V 30 VDD_external.ml15
+LAYER: METAL_1 M 542 VDD_external.ml16
+LAYER: CONT V 0 VDD_external.ml17
+LAYER: POLYCIDE P 0 VDD_external.ml18
+LAYER: SOURCE_DRAIN D 0 VDD_external.ml19
+LAYER: CSUBSTRATE M 0 VDD_external.ml20
+LAYER: REDUCED V 0 VDD_external.ml21
+
+CUT_LAYER: none
+GRID_CAP: false
+DIFF_CAP: false
+NUM_PINS: 480
+PINS: VDD_external.bmpin
+NUM_INSTANCE_TAPS: 480
+INSTANCES: VDD_external.bminst
+NUM_INSTANCES: 480
+I_LOADS:
+NODE_MAP:
+RESISTOR_MAP:
+OUTPUT_WLT: drawn
+LAYOUT_SCALE_FACTOR: 1
+TEMPERATURE: 125
+BINARY_INST: true
+MICRON_UNITS: 2000

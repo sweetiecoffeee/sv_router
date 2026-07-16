@@ -1,0 +1,13 @@
+#! /bin/csh
+## setup for code
+# Voltus
+setenv VOLTUS_HOME /cds/SSV201 
+
+# Innovus 
+setenv INNOVUS_HOME /cds/INNOVUS201
+
+set current=`pwd` 
+set path=($VOLTUS_HOME/bin $VOLTUS_HOME/tools.lnx86/bin $INNOVUS_HOME/bin $INNOVUS_HOME/tools.lnx86/bin $path)
+
+
+setenv TMPDIR /tmp

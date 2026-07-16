@@ -1,0 +1,256 @@
+INFO (PRL-725): EDP: start server on train15:47401
+
+INFO (PRL-756): Thu Jul 16 14:51:10 2026: Successfully connected to the master.
+
+INFO (PRL-760): sending server data to client train15 47401 1 11380 
+
+Invoking: "/tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd ./static_rail/ALL_125C_avg_1/voltus_rail_smg.VDD_external.cmd -l ./static_rail/ALL_125C_avg_1/voltus_rail_smg.VDD_external.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VDD_external:
+- NODE
+  Total node: 1088
+    Top Level grid node: 1088
+      Top level interface node: 480
+    Missing interface node: 0
+    Cell internal node: 0
+- ELEM
+  Total element: 1269
+    Top Level grid element: 1269
+    Cell internal element: 0
+- INST
+  Instance logically connected: 480
+    Tech: 0
+    StdCell: 480
+    Macro:
+      Early: 0
+      IR: 0
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 480
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=38.45MB/7787.16MB/3031.76MB)
+
+Analysis_Output_Directory is ./static_rail/ALL_125C_avg_1//VDD_external
+Analysis_Power_Domain is ALL
+
+
+
+Begin Report Generation
+
+
+Net VDD_external:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     METAL_6                      174         169          0          0
+1     VIA_5                          0         116          0          0
+2     METAL_5                      147         112          0          1
+3     VIA_4                          0          60          0          0
+4     METAL_4                       60          30          0          0
+5     VIA_3                          0          60          0          0
+6     METAL_3                       60          30          0          0
+7     VIA_2                          0          60          0          0
+8     METAL_2                       90          60          0          0
+9     VIA_1                          0          30          0          0
+10    METAL_1                      557         542        473          0
+                            ----------  ----------  ---------  ---------
+11    Circuit total               1089        1269        473          1
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=346.16MB/14779.24MB/3353.18MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=346.16MB/14779.24MB/3355.18MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0.9
+  Threshold: 0.81
+  Minimum, Average, Maximum IR Drop: 0.899V, 0.899V, 0.900V
+    Range 1(    0.899V  -      0.899V ):        30 (  2.76%)
+    Range 2(    0.899V  -      0.899V ):       345 ( 31.71%)
+    Range 3(    0.899V  -      0.899V ):       389 ( 35.75%)
+    Range 4(    0.899V  -      0.900V ):       233 ( 21.42%)
+    Range 5(    0.900V  -      0.900V ):        41 (  3.77%)
+    Range 6(    0.900V  -      0.900V ):        12 (  1.10%)
+    Range 7(    0.900V  -      0.900V ):        24 (  2.21%)
+    Range 8(    0.900V  -      0.900V ):        14 (  1.29%)
+    Layer with maximum IR Drop:  METAL_5
+      METAL_6: 0.00069493 [0.89929 - 0.89999]
+      METAL_5: 0.00070912 [0.89929 - 0.9]
+      METAL_4: 0.00032318 [0.89929 - 0.89961]
+      METAL_3: 0.00032264 [0.89928 - 0.89961]
+      METAL_2: 0.00032461 [0.89928 - 0.8996]
+      METAL_1: 0.00053918 [0.89906 - 0.8996]
+  IR Report: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/VDD_external.main.rpt
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=390.16MB/14779.24MB/3489.62MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0.9
+  Threshold: 0.81
+  Minimum, Average, Maximum IR Drop: 0.899V, 0.899V, 0.900V
+    Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+    Range 2(    0.810V  -      0.818V ):         0 (  0.00%)
+    Range 3(    0.818V  -      0.825V ):         0 (  0.00%)
+    Range 4(    0.825V  -      0.832V ):         0 (  0.00%)
+    Range 5(    0.832V  -      0.840V ):         0 (  0.00%)
+    Range 6(    0.840V  -      0.847V ):         0 (  0.00%)
+    Range 7(    0.847V  -      0.855V ):         0 (  0.00%)
+    Range 8(    0.855V  -      0.900V ):      1088 (100.00%)
+    Layer with maximum IR Drop:  METAL_5
+      METAL_6: 0.00069493 [0.89929 - 0.89999]
+      METAL_5: 0.00070912 [0.89929 - 0.9]
+      METAL_4: 0.00032318 [0.89929 - 0.89961]
+      METAL_3: 0.00032264 [0.89928 - 0.89961]
+      METAL_2: 0.00032461 [0.89928 - 0.8996]
+      METAL_1: 0.00053918 [0.89906 - 0.8996]
+  IR Report: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/VDD_external.main.rpt
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=392.16MB/14779.24MB/3497.62MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: 43.680nA, 1.042uA, 7.941uA
+  Total Current: 0.493mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):         0 (  0.00%)
+    Range 3(  10.000uA  -   100.000uA ):         0 (  0.00%)
+    Range 4(   1.000uA  -    10.000uA ):       199 ( 42.07%)
+    Range 5( 100.000nA  -     1.000uA ):       205 ( 43.34%)
+    Range 6(  10.000nA  -   100.000nA ):        69 ( 14.59%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):         0 (  0.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=392.93MB/14779.24MB/3498.39MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 0.899V, 0.899V, 0.900V
+    Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+    Range 2(    0.810V  -      0.817V ):         0 (  0.00%)
+    Range 3(    0.817V  -      0.825V ):         0 (  0.00%)
+    Range 4(    0.825V  -      0.832V ):         0 (  0.00%)
+    Range 5(    0.832V  -      0.840V ):         0 (  0.00%)
+    Range 6(    0.840V  -      0.847V ):         0 (  0.00%)
+    Range 7(    0.847V  -      0.855V ):         0 (  0.00%)
+    Range 8(    0.855V  -      0.900V ):       473 (100.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=392.93MB/14779.24MB/3498.39MB)
+
+
+Begin Effective Instance Voltage Report Generation
+
+ Avg EIV:
+  Minimum, Average, Maximum Effective Instance Voltage: 0.899V, 0.899V, 0.900V
+    Range 1(    0.899V  -      0.899V ):        22 (  4.58%)
+    Range 2(    0.899V  -      0.899V ):         4 (  0.83%)
+    Range 3(    0.899V  -      0.899V ):       152 ( 31.67%)
+    Range 4(    0.899V  -      0.899V ):       127 ( 26.46%)
+    Range 5(    0.899V  -      0.899V ):        99 ( 20.62%)
+    Range 6(    0.899V  -      0.899V ):        54 ( 11.25%)
+    Range 7(    0.899V  -      0.900V ):        16 (  3.33%)
+    Range 8(    0.900V  -      0.900V ):         6 (  1.25%)
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external_VSS.avg_div.gif
+  GIF Limit plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external_VSS.avg_limit_div.gif
+  **** Note: Histogram and gif file are generated based on elapsed EIV results.
+Ended Effective Instance Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=408.93MB/14779.24MB/3614.43MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: -0.493mA, -0.493mA, -0.493mA
+  Total Current: -0.493mA
+    Range 1(  -0.493mA  -    -0.493mA ):         1 (100.00%)
+    Range 2(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 3(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 4(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 5(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 6(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 7(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 8(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=408.93MB/14779.24MB/3616.43MB)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 13.288uA, 0.570mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):        34 (  2.68%)
+    Range 3(  10.000uA  -   100.000uA ):       334 ( 26.32%)
+    Range 4(   1.000uA  -    10.000uA ):       520 ( 40.98%)
+    Range 5(   0.100uA  -     1.000uA ):        63 (  4.96%)
+    Range 6(  10.000nA  -     0.100uA ):         0 (  0.00%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):       318 ( 25.06%)
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=495.72MB/14779.24MB/3803.22MB)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 5.726uV, 0.287mV
+    Range 1(   0.251mV  -     0.287mV ):         2 (  0.16%)
+    Range 2(   0.215mV  -     0.251mV ):         0 (  0.00%)
+    Range 3(   0.179mV  -     0.215mV ):         3 (  0.24%)
+    Range 4(   0.143mV  -     0.179mV ):         0 (  0.00%)
+    Range 5(   0.107mV  -     0.143mV ):         3 (  0.24%)
+    Range 6(  71.660uV  -     0.107mV ):         1 (  0.08%)
+    Range 7(  35.830uV  -    71.660uV ):        17 (  1.34%)
+    Range 8(    0.000V  -    35.830uV ):      1243 ( 97.95%)
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=497.72MB/14779.24MB/3809.22MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=497.72MB/14779.24MB/3809.22MB)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=497.72MB/14779.24MB/3809.22MB)
+
+
+Begin Resistance of the Least Resistive Path Report Generation
+  Minimum, Average, Maximum Resistance of the Least Resistive Path: 4.937Ohm, 14.185Ohm, 21.601Ohm
+    Range 1(   19.518Ohm  -     21.603Ohm ):        46 (  9.58%)
+    Range 2(   17.435Ohm  -     19.518Ohm ):        81 ( 16.88%)
+    Range 3(   15.352Ohm  -     17.435Ohm ):        85 ( 17.71%)
+    Range 4(   13.269Ohm  -     15.352Ohm ):        72 ( 15.00%)
+    Range 5(   11.186Ohm  -     13.269Ohm ):        74 ( 15.42%)
+    Range 6(    9.103Ohm  -     11.186Ohm ):        64 ( 13.33%)
+    Range 7(    7.020Ohm  -      9.103Ohm ):        35 (  7.29%)
+    Range 8(    4.936Ohm  -      7.020Ohm ):        23 (  4.79%)
+  GIF plot: ./static_rail/ALL_125C_avg_1/Reports/VDD_external/rlrp.gif
+Ended Resistance of the Least Resistive Path Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=509.72MB/14779.24MB/3837.22MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=509.72MB/14779.24MB/3837.22MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=509.72MB/14779.24MB/3837.22MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 0
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 0
+  # Weakly Connected Metal Segments: 5
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=509.72MB/14779.24MB/3837.22MB)
+
+Ended Report Generation: (cpu=0:00:03, real=0:00:03, mem(process/total/peak)=509.72MB/14779.24MB/3837.22MB)
+
+INFO (PRL-700): EDP: Close channel handler 14 when receive message in connection server side
+
+INFO (PRL-701): EDP: Close channel handler 14 when meet event 25 in connection server side
+

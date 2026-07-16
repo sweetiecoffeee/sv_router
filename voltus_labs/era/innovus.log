@@ -1,0 +1,1489 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.17-s075_1, built Wed Mar 15 11:17:40 PDT 2023
+Options:	
+Date:		Wed Jul 15 14:55:59 2026
+Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux 8.10 (Green Obsidian)
+
+License:
+		[14:55:59.050153] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+**WARN: (IMPOPT-801):	Genus executable not found in PATH. Install Genus, add the path to the genus executable in the PATH variable and rerun Innovus.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> win
+<CMD> encMessage warning 0
+Suppress "**WARN ..." messages.
+<CMD> encMessage debug 0
+<CMD> restoreDesign ../design/postRouteOpt.design.dat super_filter
+#% Begin load design ... (date=07/15 14:57:22, mem=1001.7M)
+Set Default Input Pin Transition as 0.1 ps.
+**WARN: (IMPSYC-143):	While using the Tcl command "setImportMode",setting the option "-treatUndefinedCellAsBbox" to 1 implicitly changes the value of "-keepEmptyModule" from 1 to 0.
+Minimum char limit for multi-line write sdc support should be at least equal to 100.
+Minimum char limit for multi-line write sdc support should be at least equal to 100.
+**WARN: (GLOBAL-101):	Global 'timing_report_enable_verbose_ssta_mode' will become obsolete. Please use 'timing_report_socv_summary_mean_sigma' instead
+% Begin Load MMMC data ... (date=07/15 14:57:22, mem=1004.7M)
+% End Load MMMC data ... (date=07/15 14:57:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=1005.7M, current mem=1005.7M)
+RC_bc_0 RC_wc_125
+
+Loading LEF file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/gsclib090_tech.lef ...
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+
+Loading LEF file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/gsclib090_macro.lef ...
+Set DBUPerIGU to M2 pitch 580.
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/gsclib090_macro.lef at line 50427.
+
+Loading LEF file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pll.lef ...
+
+Loading LEF file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pso_header.lef ...
+
+Loading LEF file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pso_ring.lef ...
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pso_ring.lef at line 294.
+
+Loading LEF file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/buf_ao.lef ...
+**WARN: (IMPLF-200):	Pin 'A' in macro 'BUFAO' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'BUFAO' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-200):	Pin 'NSLEEPIN' in macro 'HEADER_SWITCH' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-201):	Pin 'NSLEEPOUT' in macro 'HEADER_SWITCH' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-200):	Pin 'reset' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'control1' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'control2' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'ref_clk' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-201):	Pin 'pll_clk' in macro 'pll' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/idec/voltus_labs/design/postRouteOpt.design.dat/viewDefinition.tcl
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/slow.lib_ecsm' ...
+Read 479 cells in library 'slow' 
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/pll.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'pll'. The cell will only be used for analysis. (File /home/idec/voltus_labs/data/libs/pll.lib)
+Read 1 cells in library 'pll' 
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/bufao.lib' ...
+Read 1 cells in library 'bufao' 
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/pso_header.lib' ...
+Read 1 cells in library 'header' 
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/pso_ring.lib' ...
+Read 1 cells in library 'pso_ring_wc' 
+*** End library_loading (cpu=0.01min, real=0.02min, mem=39.0M, fe_cpu=0.27min, fe_real=1.40min, fe_mem=1128.7M) ***
+% Begin Load netlist data ... (date=07/15 14:57:23, mem=1024.8M)
+*** Begin netlist parsing (mem=1128.7M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Pin 'VDD' of cell 'HEADER_SWITCH' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Created 483 new cells from 5 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/idec/voltus_labs/design/postRouteOpt.design.dat/super_filter.v.bin'
+
+*** Memory Usage v#1 (Current mem = 1134.664M, initial mem = 486.906M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1134.7M) ***
+% End Load netlist data ... (date=07/15 14:57:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1034.3M, current mem=1034.3M)
+Set top cell to super_filter.
+Hooked 483 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell super_filter ...
+*** Netlist is unique.
+** info: there are 549 modules.
+** info: there are 2521 stdCell insts.
+** info: there are 153 macros.
+
+*** Memory Usage v#1 (Current mem = 1183.078M, initial mem = 486.906M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Loading preference file /home/idec/voltus_labs/design/postRouteOpt.design.dat/gui.pref.tcl ...
+**WARN: (IMPSYT-3046):	Unknown preference name "displayViaSize".
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Importing multi-corner technology file(s) for preRoute extraction...
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/mmmc/RC_bc_0/gpdk090_9l.tch
+Generating auto layer map file.
+Completed (cpu: 0:00:01.4 real: 0:00:02.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: AV_wc_on
+    RC-Corner Name        : RC_wc_125
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/mmmc/RC_bc_0/gpdk090_9l.tch'
+Initializing multi-corner resistance tables ...
+Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+*Info: initialize multi-corner CTS.
+Total number of combinational cells: 319
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/idec/voltus_labs/design/postRouteOpt.design.dat/super_filter.fp.gz (mem = 1250.9M).
+% Begin Load floorplan data ... (date=07/15 14:57:25, mem=1126.0M)
+*info: reset 3173 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 710000 760000)
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+There is 1 member in group PD_external.
+There is 1 member in group PD_ring.
+There is 1 member in group PD_column.
+There are 36 members in group PD_AO.
+ ... processed partition successfully.
+Reading binary special route file /home/idec/voltus_labs/design/postRouteOpt.design.dat/super_filter.fp.spr.gz (Created by Innovus v17.10-p006_1 on Wed Nov 15 14:51:51 2017, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+154 swires and 570 svias were compressed
+208 swires and 378 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1129.6M, current mem=1129.6M)
+Set (column) in guide {(24.9400000000 , 14.5000000000) (169.9400000000 , 114.5000000000)}
+Set (ring) in guide {(35.0900000000 , 145.0000000000) (160.0900000000 , 225.0000000000)}
+Set (external) in guide {(35.0900000000 , 265.0600000000) (160.0900000000 , 345.0600000000)}
+Set (AO2) in fence {(189.9500000000 , 24.9400000000) (335.2400000000 , 105.8500000000)}
+Set (AO1) in fence {(189.9500000000 , 134.5600000000) (335.2400000000 , 215.4700000000)}
+There are 50 nets with weight being set
+There are 50 nets with bottomPreferredRoutingLayer being set
+There are 50 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+% End Load floorplan data ... (date=07/15 14:57:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1130.0M, current mem=1130.0M)
+% Begin Load SymbolTable ... (date=07/15 14:57:25, mem=1130.0M)
+% End Load SymbolTable ... (date=07/15 14:57:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1130.4M, current mem=1130.4M)
+Loading place ...
+% Begin Load placement data ... (date=07/15 14:57:25, mem=1130.4M)
+Reading placement file - /home/idec/voltus_labs/design/postRouteOpt.design.dat/super_filter.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v17.10-p006_1 on Wed Nov 15 14:51:51 2017, version# 1) ...
+*** Checked 34 GNC rules.
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1251.3M) ***
+Total net length = 7.229e+04 (3.608e+04 3.620e+04) (ext = 8.343e+03)
+% End Load placement data ... (date=07/15 14:57:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1131.6M, current mem=1131.6M)
+*** Checked 34 GNC rules.
+*** Applying global-net connections...
+*** Applied 34 GNC rules (cpu = 0:00:00.0)
+Cell 'RING_SWITCH' has been added to powerDomain PD_ring connection specification.
+Cell 'HEADER_SWITCH' has been added to powerDomain PD_column connection specification.
+Cell 'AND2X8' has been added to powerDomain PD_AO connection specification.
+Restoring CPF database ...
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 1
+Total number of pulse generator cells: 0
+Total number of always on buffers: 1
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Verifying CPF level_shifter rules ...
+Verifying CPF isolation rules ...
+No level shifter cell in libraries.
+restoreCpf: cpu=0:00:00.06 real=0:00:00.00
+% Begin Load routing data ... (date=07/15 14:57:25, mem=1145.4M)
+Reading routing file - /home/idec/voltus_labs/design/postRouteOpt.design.dat/super_filter.route.gz.
+Reading Innovus routing data (Created by Innovus v17.10-p006_1 on Wed Nov 15 14:51:51 2017 Format: 16.2) ...
+Un-suppress "**WARN ..." messages.
+*** Total 3170 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1265.3M) ***
+% End Load routing data ... (date=07/15 14:57:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1147.1M, current mem=1147.1M)
+Reading property file /home/idec/voltus_labs/design/postRouteOpt.design.dat/super_filter.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:01.0 mem=1265.3M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Minimum char limit for multi-line write sdc support should be at least equal to 100.
+Minimum char limit for multi-line write sdc support should be at least equal to 100.
+**WARN: (GLOBAL-101):	Global 'timing_report_enable_verbose_ssta_mode' will become obsolete. Please use 'timing_report_socv_summary_mean_sigma' instead
+Initializing multi-corner resistance tables ...
+% Begin Loading timing constraints ... (date=07/15 14:57:26, mem=1149.8M)
+Reading timing constraints file '/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/mmmc/base.sdc' ...
+Current (total cpu=0:00:18.1, real=0:01:27, peak res=1403.8M, current mem=1403.8M)
+**WARN: (TCLCMD-1142):	Virtual clock 'io_clk' is being created with no source objects. (File /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/mmmc/base.sdc, Line 1).
+
+INFO (CTE): Reading of timing constraints file /home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/mmmc/base.sdc completed, with 1 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1504.0M, current mem=1504.0M)
+Current (total cpu=0:00:18.2, real=0:01:27, peak res=1504.0M, current mem=1504.0M)
+% End Loading timing constraints ... (date=07/15 14:57:26, total cpu=0:00:00.1, real=0:00:00.0, peak res=1524.1M, current mem=1524.1M)
+**WARN: (IMPIMEX-10014):	The current design data being restored: '/home/idec/voltus_labs/design/postRouteOpt.design.dat' has been saved with an older structure. When restoring a subset of views for this database, derate information for inactive delay corners may be inaccesible in the current session. A newer database structure allows more flexibility for change the active view list in-session. To update the current database, you need to restore the design with all views active - and then the next save will update it to the new model.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=07/15 14:57:26, mem=1529.5M)
+% End Load power constraints ... (date=07/15 14:57:26, total cpu=0:00:00.0, real=0:00:00.0, peak res=1529.5M, current mem=1529.1M)
+% Begin load AAE data ... (date=07/15 14:57:26, mem=1529.1M)
+% End load AAE data ... (date=07/15 14:57:26, total cpu=0:00:00.0, real=0:00:00.0, peak res=1529.1M, current mem=1529.1M)
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 1
+Total number of pulse generator cells: 0
+Total number of always on buffers: 1
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version 17.10-p006_1. They will be removed in the next release. 
+timing_report_backward_compatible_max_paths_reporting
+timing_socv_analysis_nsigma_multiplier
+timing_enable_backward_compatible_mt_mode
+#% End load design ... (date=07/15 14:57:26, total cpu=0:00:03.1, real=0:00:04.0, peak res=1531.5M, current mem=1529.2M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200            7  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-201            3  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPSYT-3046          1  Unknown preference name "%s".            
+WARNING   IMPSYC-143           1  While using the Tcl command "%s",setting...
+WARNING   IMPVL-159          968  Pin '%s' of cell '%s' is defined in LEF ...
+WARNING   NRDB-405             9  width for %s %s in %s %s is not defined....
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPIMEX-10014        1  The current design data being restored: ...
+WARNING   GLOBAL-101           2  Global '%s' will become obsolete. Please...
+WARNING   TCLCMD-1142          1  Virtual clock '%s' is being created with...
+WARNING   TECHLIB-302          1  No function defined for cell '%s'. The c...
+*** Message Summary: 1001 warning(s), 0 error(s)
+
+<CMD> setDrawView fplan
+<CMD> encMessage warning 1
+<CMD> encMessage debug 0
+<CMD> gui_select -rect {-19.11700 392.35550 378.94950 -15.98000}
+<CMD> deselectAll
+<CMD> gui_select -rect {-13.68100 389.33550 371.09650 -11.75150}
+<CMD> ::uiSetTool defineArea ::UiEps::SetRail::currentRegion:setArea
+**WARN: (VOLTUS_ERA-3056):	Left x coordinate is outside design box. Changing left x to 0.0.
+**WARN: (VOLTUS_ERA-3056):	Right x coordinate is outside design box. Changing right x to 355.0.
+**WARN: (VOLTUS_ERA-3056):	Lower y coordinate is outside design box. Changing lower y to 0.0.
+**WARN: (VOLTUS_ERA-3056):	Upper y coordinate is outside design box. Changing upper y to 380.0.
+<CMD> uiSetTool select
+**WARNING: no current region is specified.
+<CMD> set_rail_analysis_mode -method era_static -power_switch_eco false -generate_movies false -save_voltage_waveforms false -accuracy xd -analysis_view AV_wc_on -process_techgen_em_rules false -enable_rlrp_analysis false -extraction_tech_file ../data/qrc/gpdk090_9l.tch -vsrc_search_distance 50 -ignore_shorts false -enable_manufacturing_effects false -report_via_current_direction false -temperature 125 -era_current_region_file VSS.curRegion
+AV_bc_off AV_bc_on AV_wc_off AV_wc_on
+**WARN: (VOLTUS-1179):	Settings of all PG nets have been reset to default due to change in the analysis view using set_rail_analysis_mode. Re-run set_pg_nets to set threshold values based on design requirements.
+#set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+#set_pg_nets -net VSS -voltage 0.0 -threshold 0.09
+#set_rail_analysis_domain -name PD_external -pwrnets VDD_external  -gndnets VSS -threshold 0.10
+#set_pg_nets -net VDD_ring -voltage 0.9 -threshold 0.81
+#set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+#set_rail_analysis_domain -name PD_ring -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+#set_pg_nets -net VDD_column -voltage 0.9 -threshold 0.81
+#set_rail_analysis_domain -name PD_column -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+#set_rail_analysis_domain -name PD_AO -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+#set_rail_analysis_domain -name ALL -pwrnets {VDD_external VDD_AO}  -gndnets VSS -threshold 0.10
+<CMD> deselectAll
+<CMD> set_pg_nets -net VSS -voltage 0 -threshold 0.05
+<CMD> set_power_data -reset
+<CMD> set_power_data -format ascii -scale 1 -bias_voltage 0.05 VSS.curRegion
+<CMD> set_power_pads -reset
+<CMD> set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+<CMD> set_package -reset
+<CMD> set_package -spice {} -mapping {}
+<CMD> set_net_group -reset
+<CMD> set_advanced_rail_options -reset
+<CMD> analyze_rail -type net -results_directory ./era_vss VSS
+Started PGV Library Generator at 15:13:33 07/15/2026
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: TECH 
+	Capacitance: area_cap 
+	Current Distribution: estimation 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: LEF pin 
+	Power Gate: no
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/gsclib090_tech.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/gsclib090_macro.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pll.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pso_header.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pso_ring.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/buf_ao.lef
+
+** INFO:  (VOLTUS_LGEN-3611): No lef leyarmap specified. Tool has
+internally generated the mapping between technology layers and lef layers
+using information in technology file and technology lef. To specify your
+own layer mapping, use set_pg_library_mode -lef_layermap.
+
+  TECH-LAYER    LEF-LAYER
+  METAL_1    Metal1
+  VIA_1    Via1
+  METAL_2    Metal2
+  VIA_2    Via2
+  METAL_3    Metal3
+  VIA_3    Via3
+  METAL_4    Metal4
+  VIA_4    Via4
+  METAL_5    Metal5
+  VIA_5    Via5
+  METAL_6    Metal6
+  VIA_6    Via6
+  METAL_7    Metal7
+  VIA_7    Via7
+  METAL_8    Metal8
+  VIA_8    Via8
+  METAL_9    Metal9
+
+
+** INFO:  (VOLTUS_LGEN-3606): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 496 
+        # TECH view created: 496 (100%)
+Finished PGV Library Generator at 15:13:41 07/15/2026 (cpu=0:00:01, real=0:00:08, peak mem=1662.47MB)
+Current Innovus resource usage: (total cpu=0:01:37, real=0:17:43, mem=1662.47MB)
+
+Begin ERA Data Preparation
+All Virtual Vias and Virtual followpins have been skipped. No incremental def would be generated.
+Ended ERA Data Preparation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1608.66MB/3269.50MB/1662.47MB)
+
+* voltus_rail
+*	Version v21.17-s068_1 (03/14/2023 11:15:55)
+*	Copyright 2007 - 2017 Cadence Design Systems, Inc.
+*
+*	Run by idec on Wed Jul 15 15:13:42 2026
+
+*	Executing 64 bit version on host: train15
+*
+
+
+Started Rail Analysis at 15:13:39 07/15/2026
+
+
+Multi-CPU Configuration:
+	#CPU: 1
+	Mode: local
+	Host: train15
+
+Analyze Rail Settings:
+	Temp directory: /tmp/innovus_temp_13069_train15_idec_vt27cD
+	Output directory: ./era_vss
+	Run directory: ./era_vss/VSS_125C_avg_1
+
+
+
+Running R  extraction for /tmp/innovus_temp_13069_train15_idec_vt27cD/eps_out_13069.def.gz ...
+
+Invoking: "/tools/CADENCE/INNOVUS/211/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler   -nt 1   -usecellid  -session_file ./work/sfe.session    -cmd ./work/voltus_scheduler.cmd" ...
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Preparing Data for Parasitic Extraction
+Extracting following DFM effects:
+MetalFill        : n/a
+WEE Effects      : n/a
+Erosion Effects  : n/a
+T/B Enlargements : n/a
+R(w) Effects     : n/a
+R(w,s) Effects   : n/a
+R(sw,st) Effects : n/a
+TC(w) Effects    : n/a
+Some effects indicate n/a because of non-availability of relevant input data (or) requested to be off.
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=31.85MB/4569.33MB/2244.41MB)
+
+Invoking: "/tools/CADENCE/INNOVUS/211/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler -skip_prep -nt 1 -usecellid -session_file ./work/sfe.session -cmd ./work/voltus_scheduler.cmd -zx /tools/CADENCE/INNOVUS/211/tools.lnx86/ssvtools/bin/64bit/voltus_extractor" ...
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Parasitic Extraction
+Extracting Progress:
+    0% at 15:13:43 07/15/2026
+  100% at 15:13:49 07/15/2026
+Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:05, mem(process/total/peak)=16.97MB/3771.91MB/2244.41MB)
+
+Invoking: "/tools/CADENCE/INNOVUS/211/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd ./era_vss/voltus_rail_smg.VSS.cmd -l ./era_vss/voltus_rail_smg.VSS.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VSS:
+- NODE
+  Total node: 8969
+    Top Level grid node: 8969
+      Top level interface node: 8890
+    Missing interface node: 0
+    Cell internal node: 0
+- ELEM
+  Total element: 9046
+    Top Level grid element: 9046
+    Cell internal element: 0
+- INST
+  Instance logically connected: 8654
+    Tech: 8653
+    StdCell: 0
+    Macro:
+      Early: 0
+      IR: 0
+      EM: 0
+    Current Region:  1
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 8890
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=549.45MB/4607.07MB/2244.41MB)
+
+Begin Preparing Data for Rail Analysis
+  Power Pin Location File: /home/idec/voltus_labs/era/../design/super_filter_VSS.pp
+  # Voltage Source Added/Total (%): 1/1 (100.00%)
+Ended Preparing Data for Rail Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=105.65MB/4480.12MB/2244.41MB)
+
+
+Begin PowerGrid Integrity Analysis
+Ended PowerGrid Integrity Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=105.65MB/4480.12MB/2244.41MB)
+
+
+Begin Steady-State Analysis
+
+Net VSS:
+  Power Database: VSS.curRegion
+  # Current Instances Matched/Total (%): 0/0 (-nan%)
+  # Instances Matched: 0
+Ended Steady-State Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=114.82MB/4614.68MB/2244.41MB)
+
+
+Begin Report Generation
+
+
+Net VSS:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     METAL_7                        2           1          0          0
+1     VIA_6                          0           2          0          0
+2     METAL_6                       51          43          2          0
+3     VIA_5                          0          48          0          0
+4     METAL_5                       63          25          0          1
+5     VIA_4                          0          45          0          0
+6     METAL_4                      236         199        236          0
+7     VIA_3                          0         215          0          0
+8     METAL_3                      216           1          0          0
+9     VIA_2                          0         215          0          0
+10    METAL_2                      220           3          0          0
+11    VIA_1                          0         218          0          0
+12    METAL_1                     8181        8031       7697          0
+                            ----------  ----------  ---------  ---------
+13    Circuit total               8970        9046       7935          1
+
+Note: 288 current sources are disconnected.
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=387.43MB/4871.89MB/2244.41MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=387.43MB/4871.89MB/2244.41MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0
+  Threshold: 0.05
+  Minimum, Average, Maximum IR Drop: 0.000V, 0.223V, 0.285V
+    Range 1(    0.250V  -      0.285V ):      3801 ( 43.79%)
+    Range 2(    0.214V  -      0.250V ):      1776 ( 20.46%)
+    Range 3(    0.178V  -      0.214V ):      1479 ( 17.04%)
+    Range 4(    0.143V  -      0.178V ):       114 (  1.31%)
+    Range 5(    0.107V  -      0.143V ):       831 (  9.57%)
+    Range 6(  71.289mV  -      0.107V ):       640 (  7.37%)
+    Range 7(  35.644mV  -    71.289mV ):        37 (  0.43%)
+    Range 8(    0.000V  -    35.644mV ):         3 (  0.03%)
+*** Note : 288 disconnected nodes are excluded from the report.
+    Layer with maximum IR Drop:  METAL_5
+      METAL_7: 0.00085472 [0.10802 - 0.10887]
+      METAL_6: 0.2675 [0.0018395 - 0.26934]
+      METAL_5: 0.26934 [0 - 0.26934]
+      METAL_4: 0.24424 [0.040919 - 0.28516]
+      METAL_3: 0.23468 [0.050432 - 0.28511]
+      METAL_2: 0.2338 [0.051268 - 0.28507]
+      METAL_1: 0.23292 [0.052104 - 0.28503]
+  IR Report: ./era_vss/VSS_125C_avg_1/Reports/VSS/VSS.main.rpt
+  GIF plot: ./era_vss/VSS_125C_avg_1/Reports/VSS/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=433.96MB/4871.89MB/2244.41MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0
+  Threshold: 0.05
+  Minimum, Average, Maximum IR Drop: 0.000V, 0.223V, 0.285V
+    Range 1(  50.000mV  -      0.285V ):      8670 ( 99.87%)
+    Range 2(  45.833mV  -    50.000mV ):         1 (  0.01%)
+    Range 3(  41.667mV  -    45.833mV ):         2 (  0.02%)
+    Range 4(  37.500mV  -    41.667mV ):         5 (  0.06%)
+    Range 5(  33.333mV  -    37.500mV ):         0 (  0.00%)
+    Range 6(  29.167mV  -    33.333mV ):         0 (  0.00%)
+    Range 7(  25.000mV  -    29.167mV ):         0 (  0.00%)
+    Range 8(  -1.000uV  -    25.000mV ):         3 (  0.03%)
+*** Note : 288 disconnected nodes are excluded from the report.
+    Layer with maximum IR Drop:  METAL_5
+      METAL_7: 0.00085472 [0.10802 - 0.10887]
+      METAL_6: 0.2675 [0.0018395 - 0.26934]
+      METAL_5: 0.26934 [0 - 0.26934]
+      METAL_4: 0.24424 [0.040919 - 0.28516]
+      METAL_3: 0.23468 [0.050432 - 0.28511]
+      METAL_2: 0.2338 [0.051268 - 0.28507]
+      METAL_1: 0.23292 [0.052104 - 0.28503]
+  IR Report: ./era_vss/VSS_125C_avg_1/Reports/VSS/VSS.main.rpt
+  GIF plot: ./era_vss/VSS_125C_avg_1/Reports/VSS/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=435.96MB/4871.89MB/2244.41MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: -0.424mA, -13.077uA, 0.000A
+  Total Current: -100.000mA
+    Range 1(  -1.000GA  -    -1.000mA ):         0 (  0.00%)
+    Range 2(  -1.000mA  -  -100.000uA ):       236 (  3.09%)
+    Range 3(-100.000uA  -   -10.000uA ):         0 (  0.00%)
+    Range 4( -10.000uA  -    -1.000uA ):         0 (  0.00%)
+    Range 5(  -1.000uA  -  -100.000nA ):         0 (  0.00%)
+    Range 6(-100.000nA  -   -10.000nA ):         0 (  0.00%)
+    Range 7( -10.000nA  -    -1.000nA ):         0 (  0.00%)
+    Range 8(  -1.000nA  -      0.000A ):      7411 ( 96.91%)
+*** Note: 288 disconnected taps (0.000A) are excluded from the report.
+  GIF plot: ./era_vss/VSS_125C_avg_1/Reports/VSS/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=435.96MB/4871.89MB/2244.41MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 40.919mV, 0.225V, 0.285V
+    Range 1(  50.000mV  -      0.285V ):      7644 ( 99.96%)
+    Range 2(  45.833mV  -    50.000mV ):         1 (  0.01%)
+    Range 3(  41.667mV  -    45.833mV ):         0 (  0.00%)
+    Range 4(  37.500mV  -    41.667mV ):         2 (  0.03%)
+    Range 5(  33.333mV  -    37.500mV ):         0 (  0.00%)
+    Range 6(  29.167mV  -    33.333mV ):         0 (  0.00%)
+    Range 7(  25.000mV  -    29.167mV ):         0 (  0.00%)
+    Range 8(  -1.000uV  -    25.000mV ):         0 (  0.00%)
+*** Note : 288 disconnected nodes are excluded from the report.
+  GIF plot: ./era_vss/VSS_125C_avg_1/Reports/VSS/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=435.96MB/4871.89MB/2244.41MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: 0.100A, 0.100A, 0.100A
+  Total Current: 0.100A
+    Range 1(    0.100A  -      0.100A ):         1 (100.00%)
+    Range 2(    0.100A  -      0.100A ):         0 (  0.00%)
+    Range 3(    0.100A  -      0.100A ):         0 (  0.00%)
+    Range 4(    0.100A  -      0.100A ):         0 (  0.00%)
+    Range 5(    0.100A  -      0.100A ):         0 (  0.00%)
+    Range 6(    0.100A  -      0.100A ):         0 (  0.00%)
+    Range 7(    0.100A  -      0.100A ):         0 (  0.00%)
+    Range 8(  99.990mA  -      0.100A ):         0 (  0.00%)
+  GIF plot: ./era_vss/VSS_125C_avg_1/Reports/VSS/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=437.96MB/4871.89MB/2244.41MB)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 0.557mA, 52.700mA
+    Range 1(   1.000mA  -     1.000GA ):       853 (  9.66%)
+    Range 2( 100.000uA  -     1.000mA ):      3995 ( 45.23%)
+    Range 3(  10.000uA  -   100.000uA ):      1245 ( 14.10%)
+    Range 4(   1.000uA  -    10.000uA ):         2 (  0.02%)
+    Range 5(   0.100uA  -     1.000uA ):        51 (  0.58%)
+    Range 6(  10.000nA  -     0.100uA ):         0 (  0.00%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):      2686 ( 30.41%)
+*** Note : 214 disconnected resistors are excluded from the report.
+  GIF plot: ./era_vss/VSS_125C_avg_1/Reports/VSS/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=536.96MB/4871.89MB/2244.41MB)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 0.315mV, 0.110V
+    Range 1(  96.205mV  -      0.110V ):         1 (  0.01%)
+    Range 2(  82.461mV  -    96.205mV ):         0 (  0.00%)
+    Range 3(  68.718mV  -    82.461mV ):         1 (  0.01%)
+    Range 4(  54.974mV  -    68.718mV ):         1 (  0.01%)
+    Range 5(  41.231mV  -    54.974mV ):         4 (  0.05%)
+    Range 6(  27.487mV  -    41.231mV ):         3 (  0.03%)
+    Range 7(  13.744mV  -    27.487mV ):         9 (  0.10%)
+    Range 8(    0.000V  -    13.744mV ):      8813 ( 99.78%)
+*** Note : 214 disconnected resistors are excluded from the report.
+  GIF plot: ./era_vss/VSS_125C_avg_1/Reports/VSS/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=538.96MB/4871.89MB/2244.41MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=538.96MB/4871.89MB/2244.41MB)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=538.96MB/4871.89MB/2244.41MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=538.96MB/4871.89MB/2244.41MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=538.96MB/4871.89MB/2244.41MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 576
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 74
+  # Weakly Connected Metal Segments: 83
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=538.96MB/4871.89MB/2244.41MB)
+
+Ended Report Generation: (cpu=0:00:02, real=0:00:02, mem(process/total/peak)=538.96MB/4871.89MB/2244.41MB)
+
+
+Rail Analysis Statistics:
+Warning messages:      0
+Error messages:        0
+
+Rail Analysis completed successfully.
+
+Finished Rail Analysis at 15:13:53 07/15/2026 (cpu=0:00:05, real=0:00:14, peak mem=2244.41MB)
+Current Innovus resource usage: (total cpu=0:01:41, real=0:17:55, mem=2149.18MB)
+<CMD> man power_integrity_config
+<CMD> man verify_PG_short
+<CMD> setLayerPreference powerNet -color {#0000FF #0010DE #0020BD #00319C #00417B #00525A #006239 #007318 #088300 #299400 #4AA400 #6AB400 #8BC500 #ACD500 #CDE600 #EEF600 #FFF900 #FFED00 #FFE200 #FFD600 #FFCB00 #FFBF00 #FFB400 #FFA800 #FF9500 #FF8000 #FF6A00 #FF5500 #FF4000 #FF2A00 #FF1500 #FF0000}
+<CMD> set_power_rail_display -plot none
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -enable_voltage_sources 0
+<CMD> set_power_rail_display -enable_percentage_range 0
+<CMD> fit
+<CMD> ::read_power_rail_results -rail_directory era_vss/VSS_125C_avg_1 -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+avg best bestslidingavg worst worstavg worstslidingavg 
+timing whole 
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin Initializing Design.
+
+No Nets are Specified, will Load All the Nets Automatically.
+Nets Number: 1.
+Icf Flow Enabled   :  0
+Loading CellIdMap Sucessfully.
+is multi-die design:  0
+start creating net:VSS  die: 
+
+Ended Initializing Design.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2152.11MB/4054.61MB/2244.41MB)
+
+
+Begin Building Rail DB.
+
+Load instances in Voltus::Netlist::Net for Net: VSS
+load parasitics in mThreadPool for net: VSS
+
+8970 Nodes Loaded for VSS.
+9046 Elements Loaded for VSS.
+
+
+Total Nodes Number: 8970.
+Total Elements Number: 9046.
+
+
+Ended Building Rail DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2156.98MB/4054.61MB/2244.41MB)
+
+
+Begin Building Instance DB
+
+Loading Instances from PGDB.
+
+8654 Instances Loaded for VSS.
+
+
+Total Instances Number: 8654.
+
+Begin Building Pin Map.
+
+Pin Name List: 6 Pins Loaded.
+
+
+End Building Pin Map.
+
+Ended Building Instance DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.11MB/4054.61MB/2244.41MB)
+
+
+Begin Loading Plots in Multi-Thread Mode
+
+Begin Initializing ir Plot
+Ended Initializing ir Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.11MB/4054.61MB/2244.41MB)
+Ended Initializing ir Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Initializing rc Plot
+Ended Initializing rc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.52MB/4054.61MB/2244.41MB)
+Ended Initializing rc Plot: (cpu=00:00:00:000, real=00:00:00:001, pid=13069, tid=14703)
+
+Begin Initializing tc Plot
+Ended Initializing tc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.52MB/4054.61MB/2244.41MB)
+Ended Initializing tc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Initializing cap Plot
+Ended Initializing cap Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.52MB/4054.61MB/2244.41MB)
+Ended Initializing cap Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Initializing Voltage Source Vu and Vc Plots
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.52MB/4054.61MB/2244.41MB)
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Initializing unc Plot
+Ended Initializing unc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.52MB/4054.61MB/2244.41MB)
+Ended Initializing unc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Initializing ivdn Plot.
+
+Begin Initializing ivdd Plot.
+
+Begin Initializing ipc Plot.
+
+Begin Initializing ipceiv Plot.
+
+Begin Initializing thermal Plot.
+
+Begin Loading ir Plot for VSS.
+8970 Nodes of ir Loaded for VSS
+Ended Loading ir Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.89MB/4054.61MB/2244.41MB)Ended Loading ir Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Loading rc Plot for VSS.
+0 Elements of rc Loaded for VSS
+Ended Loading rc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.89MB/4054.61MB/2244.41MB)Ended Loading rc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Loading tc Plot for VSS.
+7648 Nodes of tc Loaded for VSS
+Ended Loading tc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.89MB/4054.61MB/2244.41MB)Ended Loading tc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Loading cap Plot for VSS.
+8970 Nodes of cap Loaded for VSS
+Ended Loading cap Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.89MB/4054.61MB/2244.41MB)Ended Loading cap Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Loading Voltage Source, Vu and Vc for All Nets.
+1 Nodes of vsrcs Loaded for VSS
+1 Nodes of vc Loaded for VSS
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.89MB/4054.61MB/2244.41MB)
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Loading unc for All Nets.
+288 Nodes of unc Loaded for VSS
+Ended Loading unc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.89MB/4054.61MB/2244.41MB)
+
+Ended Loading unc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+bestslidingavg is not valid method type 
+worstslidingavg is not valid method type 
+bestslidingavg is not valid method type 
+worstslidingavg is not valid method type 
+bestslidingavg is not valid method type 
+worstslidingavg is not valid method type 
+bestslidingavg is not valid method type 
+worstslidingavg is not valid method type 
+
+Begin Initializing InstPeak DB.
+
+0 Instances Loaded by Names without CellIDMap for Instance Peak Current.
+
+Ended Initializing InstPeak DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+Ended Initializing InstPeak DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Begin Initializing IVDN DB.
+
+0 Instances Loaded by Names without CellIDMap for IVDN.
+
+Ended Initializing IVDN DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2157.89MB/4054.61MB/2244.41MB)
+
+Ended Initializing IVDN DB.: (cpu=00:00:00:000, real=00:00:00:002, pid=13069, tid=14703)
+8654 Instance Based Instances Voltage Net Loaded for VSS (Avg, timing)
+8654 Instance Based Instances Voltage Net Loaded for VSS (Worst, timing)
+8654 Instance Based Instances Voltage Net Loaded for VSS (Avg, whole)
+8654 Instance Based Instances Voltage Net Loaded for VSS (Worst, whole)
+
+
+
+
+Begin Initializing IVDD DB.
+
+0 Instances Loaded by Names without CellIDMap for IVDD.
+
+Ended Initializing IVDD DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+Ended Initializing IVDD DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+Ended Loading ivdd and ivdn for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+Ended Loading ivdd and ivdn for All Nets.: (cpu=00:00:00:002, real=00:00:00:004, pid=13069, tid=14703)
+
+[Warning] Can not get instance peak current and instance switch data under path: era_vss/VSS_125C_avg_1/Reports/ResultDB/info.json
+[Error] No IVDD Nets Pairs for creating Mcyc.
+Begin Loading EIV Window instance switch and peak current for All Nets.
+Begin Initializing McycDB.
+
+
+
+
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+Thermal file not found, so no thermal data
+Ended Loading ir Plot percentage data.: (cpu=00:00:00:000, real=00:00:00:000, pid=13069, tid=14703)
+
+
+Ended Loading Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Begin Initializing Node Based Data Query
+
+
+Ended Initializing Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Build Node Based Data Query
+
+
+Ended Build Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Set Query for ir
+
+
+Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Initializing Element Based Data Query
+
+
+Ended Initializing Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Build Element Based Data Query
+
+
+Ended Build Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Set Query for rc
+
+
+Ended Set Query for rc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Initializing Sparse Node Based Data Query
+
+
+Begin Set Query for vc
+
+
+Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Set Query for tc
+
+
+Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Set Query for unc
+
+
+Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Set Query for cap
+
+
+Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2158.41MB/4054.61MB/2244.41MB)
+
+
+Begin Preparing Data for Renders
+
+Instances Number: 8654.
+
+Begin Generating Image cache for plots
+
+
+Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2171.93MB/4054.61MB/2244.41MB)
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2171.93MB/4054.61MB/2244.41MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2171.93MB/4054.61MB/2244.41MB)
+
+<CMD> set_power_rail_display -plot none
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot ir
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot tc
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot rc
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot ir
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> pan -131.07800 38.17200
+<CMD> zoomBox -53.36400 120.14150 253.75450 338.34050
+<CMD> zoomBox 4.14750 176.68500 164.46550 290.58650
+<CMD> zoomBox -6.91950 165.82150 181.69050 299.82350
+<CMD> zoomBox -34.14100 127.47800 226.91100 312.94800
+<CMD> zoomBox -73.56800 82.61150 287.75000 339.31800
+<CMD> zoomBox -98.64100 54.20000 326.43900 356.20750
+<CMD> pan 39.71450 148.47650
+<CMD> zoomBox -169.22350 -44.26550 419.12250 373.73800
+<CMD> pan -21.14200 143.07950
+<CMD> zoomBox -133.87600 66.88750 291.20400 368.89500
+<CMD> zoomBox -111.81450 103.22000 249.50350 359.92650
+<CMD> zoomBox -93.06250 134.10250 214.05800 352.30300
+<CMD> zoomBox -118.71450 113.79200 242.60350 370.49850
+<CMD> zoomBox -148.89400 89.89750 276.18650 391.90550
+<CMD> set_power_rail_display -plot none
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot rc
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> pan 118.70850 189.91150
+<CMD> set_power_rail_display -plot ir
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> zoomBox -63.07200 12.90650 437.02300 368.21000
+<CMD> pan -34.40050 67.25000
+<CMD> pan 3.08050 82.13950
+<CMD> set_power_rail_display -plot rc
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> uiSetTool defineArea ps::measure_region
+<CMD> zoomBox -153.64950 -37.98500 434.69750 380.01900
+<CMD> zoomBox -125.28950 -9.44350 374.80550 345.86000
+<CMD> zoomBox -153.64950 -37.98500 434.69750 380.01900
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+<CMD> set_power_rail_display -plot ir
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+<CMD> setDrawView place
+<CMD> create_power_pads -net VSS -auto_fetch -snap_distance 100 -layer Metal6
+<CMD> setDrawView place
+<CMD> create_power_pads -net VSS -vsrc_file era_vss/super_filter.pp
+Saving DC sources to file era_vss/super_filter.pp.
+**ERROR: (VOLTUS-1042):	At least one net is required in power pad setting.
+<CMD> set_pg_nets -net VSS -voltage 0 -threshold 0.05
+<CMD> set_power_data -reset
+<CMD> set_power_data -format ascii -scale 1 -bias_voltage 0.05 VSS.curRegion
+<CMD> set_power_pads -reset
+<CMD> set_power_pads -net VSS -format xy -file era_vss/super_filter.pp
+<CMD> set_package -reset
+<CMD> set_package -spice {} -mapping {}
+<CMD> set_net_group -reset
+<CMD> set_advanced_rail_options -reset
+<CMD> analyze_rail -type net -results_directory ./era_vss VSS
+Started PGV Library Generator at 15:38:52 07/15/2026
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: TECH 
+	Capacitance: area_cap 
+	Current Distribution: estimation 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: LEF pin 
+	Power Gate: no
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/gsclib090_tech.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/gsclib090_macro.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pll.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pso_header.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/pso_ring.lef
+/home/idec/voltus_labs/design/postRouteOpt.design.dat/libs/lef/buf_ao.lef
+
+** INFO:  (VOLTUS_LGEN-3611): No lef leyarmap specified. Tool has
+internally generated the mapping between technology layers and lef layers
+using information in technology file and technology lef. To specify your
+own layer mapping, use set_pg_library_mode -lef_layermap.
+
+  TECH-LAYER    LEF-LAYER
+  METAL_1    Metal1
+  VIA_1    Via1
+  METAL_2    Metal2
+  VIA_2    Via2
+  METAL_3    Metal3
+  VIA_3    Via3
+  METAL_4    Metal4
+  VIA_4    Via4
+  METAL_5    Metal5
+  VIA_5    Via5
+  METAL_6    Metal6
+  VIA_6    Via6
+  METAL_7    Metal7
+  VIA_7    Via7
+  METAL_8    Metal8
+  VIA_8    Via8
+  METAL_9    Metal9
+
+
+** INFO:  (VOLTUS_LGEN-3606): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 496 
+        # TECH view created: 496 (100%)
+Finished PGV Library Generator at 15:38:58 07/15/2026 (cpu=0:00:01, real=0:00:06, peak mem=2293.49MB)
+Current Innovus resource usage: (total cpu=0:03:18, real=0:43:00, mem=2293.49MB)
+
+Begin ERA Data Preparation
+All Virtual Vias and Virtual followpins have been skipped. No incremental def would be generated.
+Ended ERA Data Preparation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2237.08MB/4221.01MB/2293.49MB)
+
+* voltus_rail
+*	Version v21.17-s068_1 (03/14/2023 11:15:55)
+*	Copyright 2007 - 2017 Cadence Design Systems, Inc.
+*
+*	Run by idec on Wed Jul 15 15:38:59 2026
+
+*	Executing 64 bit version on host: train15
+*
+
+
+Started Rail Analysis at 15:38:58 07/15/2026
+
+
+Multi-CPU Configuration:
+	#CPU: 1
+	Mode: local
+	Host: train15
+
+Analyze Rail Settings:
+	Temp directory: /tmp/innovus_temp_13069_train15_idec_vt27cD
+	Output directory: ./era_vss
+	Run directory: ./era_vss/VSS_125C_avg_2
+
+
+
+Running R  extraction for /tmp/innovus_temp_13069_train15_idec_vt27cD/eps_out_13069.def.gz ...
+
+Invoking: "/tools/CADENCE/INNOVUS/211/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler   -nt 1   -usecellid  -session_file ./work/sfe.session  -prev_session_file ./work/sfe.session.prev  -cmd ./work/voltus_scheduler.cmd" ...
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Preparing Data for Parasitic Extraction
+Extracting following DFM effects:
+MetalFill        : n/a
+WEE Effects      : n/a
+Erosion Effects  : n/a
+T/B Enlargements : n/a
+R(w) Effects     : n/a
+R(w,s) Effects   : n/a
+R(sw,st) Effects : n/a
+TC(w) Effects    : n/a
+Some effects indicate n/a because of non-availability of relevant input data (or) requested to be off.
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=34.07MB/5520.84MB/2867.93MB)
+
+Invoking: "/tools/CADENCE/INNOVUS/211/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler -skip_prep -nt 1 -usecellid -session_file ./work/sfe.session -prev_session_file ./work/sfe.session.prev -cmd ./work/voltus_scheduler.cmd -zx /tools/CADENCE/INNOVUS/211/tools.lnx86/ssvtools/bin/64bit/voltus_extractor" ...
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Parasitic Extraction
+Extracting Progress:
+    0% at 15:38:59 07/15/2026
+  100% at 15:39:05 07/15/2026
+Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:05, mem(process/total/peak)=19.95MB/4723.41MB/2867.93MB)
+
+Invoking: "/tools/CADENCE/INNOVUS/211/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd ./era_vss/voltus_rail_smg.VSS.cmd -l ./era_vss/voltus_rail_smg.VSS.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VSS:
+- NODE
+  Total node: 8978
+    Top Level grid node: 8978
+      Top level interface node: 8897
+    Missing interface node: 0
+    Cell internal node: 0
+- ELEM
+  Total element: 9055
+    Top Level grid element: 9055
+    Cell internal element: 0
+- INST
+  Instance logically connected: 8654
+    Tech: 8653
+    StdCell: 0
+    Macro:
+      Early: 0
+      IR: 0
+      EM: 0
+    Current Region:  1
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 8897
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=549.68MB/5558.57MB/2867.93MB)
+
+Begin Preparing Data for Rail Analysis
+  Power Pin Location File: /home/idec/voltus_labs/era/era_vss/super_filter.pp
+  # Voltage Source Added/Total (%): 10/10 (100.00%)
+Ended Preparing Data for Rail Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=99.25MB/5431.62MB/2867.93MB)
+
+
+Begin PowerGrid Integrity Analysis
+Ended PowerGrid Integrity Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=99.25MB/5431.62MB/2867.93MB)
+
+
+Begin Steady-State Analysis
+
+Net VSS:
+  Power Database: VSS.curRegion
+  # Current Instances Matched/Total (%): 0/0 (-nan%)
+  # Instances Matched: 0
+Ended Steady-State Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=110.80MB/5566.19MB/2867.93MB)
+
+
+Begin Report Generation
+
+
+Net VSS:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     METAL_7                        2           1          0          0
+1     VIA_6                          0           2          0          0
+2     METAL_6                       51          43          2          0
+3     VIA_5                          0          48          0          0
+4     METAL_5                       65          27          0          2
+5     VIA_4                          0          45          0          0
+6     METAL_4                      243         206        243          8
+7     VIA_3                          0         215          0          0
+8     METAL_3                      216           1          0          0
+9     VIA_2                          0         215          0          0
+10    METAL_2                      220           3          0          0
+11    VIA_1                          0         218          0          0
+12    METAL_1                     8181        8031       7697          0
+                            ----------  ----------  ---------  ---------
+13    Circuit total               8979        9055       7942         10
+
+Note: 288 current sources are disconnected.
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=381.07MB/5823.40MB/2867.93MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=381.07MB/5823.40MB/2867.93MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0
+  Threshold: 0.05
+  Minimum, Average, Maximum IR Drop: 0.000V, 43.226mV, 73.108mV
+    Range 1(  63.969mV  -    73.115mV ):      1831 ( 21.07%)
+    Range 2(  54.831mV  -    63.969mV ):       398 (  4.58%)
+    Range 3(  45.692mV  -    54.831mV ):      1961 ( 22.57%)
+    Range 4(  36.554mV  -    45.692mV ):      1112 ( 12.80%)
+    Range 5(  27.415mV  -    36.554mV ):      1213 ( 13.96%)
+    Range 6(  18.277mV  -    27.415mV ):      1473 ( 16.95%)
+    Range 7(   9.138mV  -    18.277mV ):       572 (  6.58%)
+    Range 8(    0.000V  -     9.138mV ):       130 (  1.50%)
+*** Note : 288 disconnected nodes are excluded from the report.
+    Layer with maximum IR Drop:  METAL_5
+      METAL_7: 0.00047725 [0.023513 - 0.02399]
+      METAL_6: 0.072748 [0.0003602 - 0.073108]
+      METAL_5: 0.073108 [0 - 0.073108]
+      METAL_4: 0.073108 [0 - 0.073108]
+      METAL_3: 0.067011 [0.0058701 - 0.072881]
+      METAL_2: 0.066843 [0.0059194 - 0.072763]
+      METAL_1: 0.066676 [0.0059687 - 0.072644]
+  IR Report: ./era_vss/VSS_125C_avg_2/Reports/VSS/VSS.main.rpt
+  GIF plot: ./era_vss/VSS_125C_avg_2/Reports/VSS/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=427.07MB/5823.40MB/2867.93MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0
+  Threshold: 0.05
+  Minimum, Average, Maximum IR Drop: 0.000V, 43.226mV, 73.108mV
+    Range 1(  50.000mV  -    73.115mV ):      3248 ( 37.38%)
+    Range 2(  45.833mV  -    50.000mV ):       937 ( 10.78%)
+    Range 3(  41.667mV  -    45.833mV ):       471 (  5.42%)
+    Range 4(  37.500mV  -    41.667mV ):       554 (  6.38%)
+    Range 5(  33.333mV  -    37.500mV ):       389 (  4.48%)
+    Range 6(  29.167mV  -    33.333mV ):       474 (  5.45%)
+    Range 7(  25.000mV  -    29.167mV ):       949 ( 10.92%)
+    Range 8(  -1.000uV  -    25.000mV ):      1668 ( 19.19%)
+*** Note : 288 disconnected nodes are excluded from the report.
+    Layer with maximum IR Drop:  METAL_5
+      METAL_7: 0.00047725 [0.023513 - 0.02399]
+      METAL_6: 0.072748 [0.0003602 - 0.073108]
+      METAL_5: 0.073108 [0 - 0.073108]
+      METAL_4: 0.073108 [0 - 0.073108]
+      METAL_3: 0.067011 [0.0058701 - 0.072881]
+      METAL_2: 0.066843 [0.0059194 - 0.072763]
+      METAL_1: 0.066676 [0.0059687 - 0.072644]
+  IR Report: ./era_vss/VSS_125C_avg_2/Reports/VSS/VSS.main.rpt
+  GIF plot: ./era_vss/VSS_125C_avg_2/Reports/VSS/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=429.07MB/5823.40MB/2867.93MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: -0.412mA, -13.065uA, 0.000A
+  Total Current: -100.000mA
+    Range 1(  -1.000GA  -    -1.000mA ):         0 (  0.00%)
+    Range 2(  -1.000mA  -  -100.000uA ):       243 (  3.17%)
+    Range 3(-100.000uA  -   -10.000uA ):         0 (  0.00%)
+    Range 4( -10.000uA  -    -1.000uA ):         0 (  0.00%)
+    Range 5(  -1.000uA  -  -100.000nA ):         0 (  0.00%)
+    Range 6(-100.000nA  -   -10.000nA ):         0 (  0.00%)
+    Range 7( -10.000nA  -    -1.000nA ):         0 (  0.00%)
+    Range 8(  -1.000nA  -      0.000A ):      7411 ( 96.83%)
+*** Note: 288 disconnected taps (0.000A) are excluded from the report.
+  GIF plot: ./era_vss/VSS_125C_avg_2/Reports/VSS/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=429.84MB/5823.40MB/2867.93MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 46.593pV, 43.749mV, 73.108mV
+    Range 1(  50.000mV  -    73.115mV ):      2905 ( 37.95%)
+    Range 2(  45.833mV  -    50.000mV ):       847 ( 11.07%)
+    Range 3(  41.667mV  -    45.833mV ):       426 (  5.57%)
+    Range 4(  37.500mV  -    41.667mV ):       496 (  6.48%)
+    Range 5(  33.333mV  -    37.500mV ):       352 (  4.60%)
+    Range 6(  29.167mV  -    33.333mV ):       414 (  5.41%)
+    Range 7(  25.000mV  -    29.167mV ):       839 ( 10.96%)
+    Range 8(  -1.000uV  -    25.000mV ):      1375 ( 17.96%)
+*** Note : 288 disconnected nodes are excluded from the report.
+  GIF plot: ./era_vss/VSS_125C_avg_2/Reports/VSS/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=429.84MB/5823.40MB/2867.93MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: 3.796mA, 10.000mA, 14.518mA
+  Total Current: 0.100A
+    Range 1(  13.178mA  -    14.520mA ):         3 ( 30.00%)
+    Range 2(  11.838mA  -    13.178mA ):         0 (  0.00%)
+    Range 3(  10.497mA  -    11.838mA ):         2 ( 20.00%)
+    Range 4(   9.157mA  -    10.497mA ):         2 ( 20.00%)
+    Range 5(   7.817mA  -     9.157mA ):         0 (  0.00%)
+    Range 6(   6.477mA  -     7.817mA ):         1 ( 10.00%)
+    Range 7(   5.136mA  -     6.477mA ):         0 (  0.00%)
+    Range 8(   3.796mA  -     5.136mA ):         2 ( 20.00%)
+  GIF plot: ./era_vss/VSS_125C_avg_2/Reports/VSS/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=429.84MB/5823.40MB/2867.93MB)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 0.239mA, 13.695mA
+    Range 1(   1.000mA  -     1.000GA ):       247 (  2.79%)
+    Range 2( 100.000uA  -     1.000mA ):      2202 ( 24.91%)
+    Range 3(  10.000uA  -   100.000uA ):      3034 ( 34.32%)
+    Range 4(   1.000uA  -    10.000uA ):       673 (  7.61%)
+    Range 5(   0.100uA  -     1.000uA ):         0 (  0.00%)
+    Range 6(  10.000nA  -     0.100uA ):         0 (  0.00%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):      2685 ( 30.37%)
+*** Note : 214 disconnected resistors are excluded from the report.
+  GIF plot: ./era_vss/VSS_125C_avg_2/Reports/VSS/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=527.84MB/5823.40MB/2867.93MB)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 0.107mV, 19.579mV
+    Range 1(  17.131mV  -    19.581mV ):         2 (  0.02%)
+    Range 2(  14.684mV  -    17.131mV ):         1 (  0.01%)
+    Range 3(  12.237mV  -    14.684mV ):         2 (  0.02%)
+    Range 4(   9.789mV  -    12.237mV ):         1 (  0.01%)
+    Range 5(   7.342mV  -     9.789mV ):         4 (  0.05%)
+    Range 6(   4.895mV  -     7.342mV ):         5 (  0.06%)
+    Range 7(   2.447mV  -     4.895mV ):        60 (  0.68%)
+    Range 8(    0.000V  -     2.447mV ):      8766 ( 99.15%)
+*** Note : 214 disconnected resistors are excluded from the report.
+  GIF plot: ./era_vss/VSS_125C_avg_2/Reports/VSS/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=529.84MB/5823.40MB/2867.93MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=529.84MB/5823.40MB/2867.93MB)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=529.84MB/5823.40MB/2867.93MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=529.84MB/5823.40MB/2867.93MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=529.84MB/5823.40MB/2867.93MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 576
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 74
+  # Weakly Connected Metal Segments: 83
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=529.84MB/5823.40MB/2867.93MB)
+
+Ended Report Generation: (cpu=0:00:02, real=0:00:02, mem(process/total/peak)=529.84MB/5823.40MB/2867.93MB)
+
+
+Rail Analysis Statistics:
+Warning messages:      0
+Error messages:        0
+
+Rail Analysis completed successfully.
+
+Finished Rail Analysis at 15:39:08 07/15/2026 (cpu=0:00:05, real=0:00:10, peak mem=2867.93MB)
+Current Innovus resource usage: (total cpu=0:03:20, real=0:43:10, mem=2767.96MB)
+<CMD> ::read_power_rail_results -rail_directory era_vss/VSS_125C_avg_1 -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+
+--------------------------------------------------------------------------------
+Exiting Innovus on Wed Jul 15 15:40:29 2026
+  Total CPU time:     0:03:27
+  Total real time:    0:44:31
+  Peak memory (main): 2867.93MB
+
+
+*** Memory Usage v#1 (Current mem = 2673.430M, initial mem = 486.906M) ***
+*** Message Summary: 1008 warning(s), 4 error(s)
+
+--- Ending "Innovus" (totcpu=0:03:36, real=0:44:30, mem=2673.4M) ---

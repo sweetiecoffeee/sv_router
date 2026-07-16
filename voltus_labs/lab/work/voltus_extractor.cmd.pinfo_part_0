@@ -1,0 +1,48 @@
+
+Begin Preparing Data for Parasitic Extraction
+.
+Dump of cell mapping and ignore
+Cell FILL64 is ignored.
+Cell FILL4 is ignored.
+Cell FILL32 is ignored.
+Cell FILL16 is ignored.
+Cell FILL1 is ignored.
+Cell FILL2 is ignored.
+Cell FILL8 is ignored.
+
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:01, mem(process/total/peak)=203.84MB/7910.15MB/3017.92MB)
+
+Begin Parasitic Extraction
+
+Nets to Extract:
+VDD_AO
+VDD_column
+VDD_ring
+VSS
+VDD_external
+
+** INFO:  (VOLTUS_EXTR-1054): Extracting following DFM effects:
+ MetalFill        : OFF 
+ WEE Effects      : n/a 
+ Erosion Effects  : n/a 
+ T/B Enlargements : n/a 
+ R(w) Effects     : n/a 
+ R(w,s) Effects   : n/a 
+ R(sw,st) Effects : n/a 
+ TC(w) Effects    : n/a 
+Some effects indicate n/a because of non-availability of relevant input
+data (or) requested to be off.
+
+   0% at 16:33:11 07/16/2026 
+
+ 100% at 16:33:11 07/16/2026 
+
+Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=207.81MB/7933.74MB/3017.92MB)
+
+Hostname train15
+
+Wall clock 5.377779
+
+CPU time 0.352968
+
+Peak memory (process): 296955904

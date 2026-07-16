@@ -1,0 +1,31 @@
+run_status {
+  sfe_preparation: SUCCESS
+  sfe_zx: SUCCESS
+}
+extraction_config {
+  zx_config {
+    cluster_via_size: 25
+    cluster_via1_maximum: true
+    enable_binary_inst_pgdb: true
+    pgdb_name: "VSS"
+    load_optimized_views: true
+    extr_temperature: "25"
+    eqpotential_region_width: "0"
+    eqpotential_region_length: "0"
+    gray_data: "NONE"
+  }
+  layout_file_md5: "13631538423971632531979417221287141253248"
+  extracted_nets_md5: "752335241204108173212245882502435119461"
+  library_name: "./era_vss/era_work/incremental_output1/pgv/techonly.cl"
+  use_cellid: true
+  label_ports_md5: "151243021012891081401521743237111152104"
+  hierachy_char: "/"
+  enable_metal_fill_effects: true
+  tech_file_md5: "fe28e1ed2fb76de4e79c1ca06fa6ce94"
+  extraction_mode: "early"
+  inst_id_type_size: 8
+  use_gds_label: "NONE"
+  enable_def_hier_report: true
+  via_rule_check: true
+  treat_unconnected_power_as_signal: true
+}

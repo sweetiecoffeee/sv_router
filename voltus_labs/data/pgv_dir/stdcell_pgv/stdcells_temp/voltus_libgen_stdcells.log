@@ -1,0 +1,64 @@
+
+*** Command file: /tmp/ssv_tmpdir_4179_0cBdPY/voltus_libgen_4179.cmd ***
+input_type pr_lef
+setvar running_stdcell_flow true
+setvar output_directory_path ./stdcells_pgv
+setvar generate_port_powerview true
+setvar library_name stdcells
+setvar tech_file /servers/esd_noida/sakshin/voltus_labs/data/qrc/gpdk090_9l.tch
+include /servers/esd_noida/sakshin/voltus_labs/data/voltus/lefdef.layermap
+generic_power_names 0.9 {VDD}
+generic_power_names 0.9 {TVDD}
+generic_ground_names 0.0 {VSS}
+spice_model_file /servers/esd_noida/sakshin/voltus_labs/data/netlists/spectre_load.sp {}
+detailed_power_gate cell RING_SWITCH supply TVDD switched VDD
+detailed_power_gate cell HEADER_SWITCH supply TVDD switched VDD
+netlist_file_list {/servers/esd_noida/sakshin/voltus_labs/data/netlists/gsclib090.sp}
+netlist_file_list {/servers/esd_noida/sakshin/voltus_labs/data/netlists/pso_ring.spi}
+netlist_file_list {/servers/esd_noida/sakshin/voltus_labs/data/netlists/pso_header.spi}
+filler_cell_list	{ \
+	FILL*\
+}
+decap_cell_list	{ \
+	DECAP*\
+}
+cell_list_file /servers/esd_noida/sakshin/voltus_labs/data/voltus/cell.list
+detailed_powerview_cell_list_file {/servers/esd_noida/sakshin/voltus_labs/data/voltus/cell.list}
+setvar default_frequency 200e+06
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_tech.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_macro.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pll.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/decap.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_header.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_ring.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/buf_ao.lef}
+
+***End of command file.***
+Started PGV Library Generator at 11:49:33 03/19/2019
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: allcells 
+	Capacitance: simulation_based 
+	Current Distribution: estimation 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: LEF pin 
+	Power Gate: yes
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_tech.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_macro.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pll.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/decap.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_header.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_ring.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/buf_ao.lef
+
+** INFO:  (VOLTUS_LGEN-3265): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 488 
+        # EARLY view created: 488 (100%)
+        # IR view created: 488 (100%)
+        # EM view created: 488 (100%)
+
+Finished PGV Library Generator at 12:03:40 03/19/2019 (cpu=0:04:26, real=0:14:07, peak mem=693.54MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:02:07, real=0:39:44, mem=555.78MB)

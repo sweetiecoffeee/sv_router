@@ -1,0 +1,12 @@
+total_added_cap 0.000000e+00
+total_grid_cap 2.004026e-12
+what_if_scale_capacitance_cmd -1.0
+original_total_inst_cap 2.333717e-11
+original_total_loading_cap 1.480659e-11
+original_total_grid_cap 0.000000e+00
+original_total_decap 0.000000e+00
+original_total_stdcell_inst_cap 2.217257e-11
+original_total_macro_inst_cap 8.758100e-14
+total_decap 0.000000e+00
+total_stdcell_inst_cap 2.217257e-11
+total_macro_inst_cap 8.758100e-14

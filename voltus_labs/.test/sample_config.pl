@@ -1,0 +1,22 @@
+$courseName = "RTL Compiler"; 
+$courseVersion = "5.2";
+$softwareVersion = "5.2";
+$releaseDate = "May 22 2006";
+$tempDir = "./.test";
+$reportFile = "./.test/testReport";
+$hostName = "ANY";
+$osName = "Linux,SunOS"; 
+$osVersion = "ANY"; 
+$cpuArch = "ANY";
+$machType = "ANY";
+$physMem = "ANY";
+$totalSwap = "ANY";
+$freeDisk = "100";
+$licenseFile = "";
+%toolExeAndLicenses = ('rc' => 'RTL_Compiler,RTL_Compiler_Ultra,RTL_Compiler_L', 'verilog' => 'Verilog_XL');
+%toolExeAndNumLicenses = ('rc' => '1', 'verilog' => '1');
+%toolExeAndVersion = ('rc' => '5.2', 'verilog' => '05.70');
+%toolExeAndExpr = ('rc' => '-version', 'verilog' => 'verilog -s .test/script1.tcl -l .test/verilog.log');
+%toolExeAndLogfile = ('rc' => '', 'verilog' => '.test/verilog.log');
+$additionalLogTestString = "";
+$comment = ""

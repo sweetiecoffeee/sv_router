@@ -1,0 +1,172 @@
+
+Results for ir (linear filters):
+================================
+
+*
+* Data filtering results for IR drop:
+	Minimum, Average, Maximum IR Drop: 0.891346V, 0.892604V, 0.9V
+	Range 1(0.891257V  - 0.892428V ):     3823 (50.44%)
+	Range 2(0.892428V  -  0.89351V ):     3248 (42.85%)
+	Range 3( 0.89351V  - 0.894591V ):      391 (5.16%)
+	Range 4(0.894591V  - 0.895673V ):       32 (0.42%)
+	Range 5(0.895673V  - 0.896755V ):       36 (0.47%)
+	Range 6(0.896755V  - 0.897837V ):       18 (0.24%)
+	Range 7(0.897837V  - 0.898918V ):       15 (0.20%)
+	Range 8(0.898918V  -  0.90009V ):       17 (0.22%)
+
+
+
+Results for ir (limit filters):
+===============================
+
+*
+* Data filtering results for IR drop:
+	Minimum, Average, Maximum IR Drop: 0.891346V, 0.892604V, 0.9V
+	Range 1(0.809919V  -     0.81V ):        0 (0.00%)
+	Range 2(    0.81V  -   0.8175V ):        0 (0.00%)
+	Range 3(  0.8175V  -    0.825V ):        0 (0.00%)
+	Range 4(   0.825V  -   0.8325V ):        0 (0.00%)
+	Range 5(  0.8325V  -     0.84V ):        0 (0.00%)
+	Range 6(    0.84V  -   0.8475V ):        0 (0.00%)
+	Range 7(  0.8475V  -    0.855V ):        0 (0.00%)
+	Range 8(   0.855V  - 0.900091V ):     7580 (100.00%)
+
+======> FAILED ! (unconnected section(s) with 2 nodes)
+
+
+Results for tc:
+===============
+
+*
+* Data filtering results for tap current:
+	Minimum, Average, Maximum Tap Current: 0A, 6.60516e-07A, 2.18769e-05A
+	Range 1(   0.001A  - 1.0001e+09A ):        0 (0.00%)
+	Range 2(  0.0001A  -    0.001A ):        0 (0.00%)
+	Range 3(   1e-05A  -   0.0001A ):        6 (0.17%)
+	Range 4(   1e-06A  -    1e-05A ):      963 (26.62%)
+	Range 5(   1e-07A  -    1e-06A ):      894 (24.72%)
+	Range 6(   1e-08A  -    1e-07A ):      340 (9.40%)
+	Range 7(   1e-09A  -    1e-08A ):        0 (0.00%)
+	Range 8(       0A  -    1e-09A ):     1414 (39.09%)
+
+
+
+Results for iv:
+===============
+
+*
+* Data filtering results for instance based IR drop:
+	Minimum, Average, Maximum Instance Based IR Drop: 0.891346V, 0.892499V, 0.894318V
+	Range 1(0.809919V  -     0.81V ):        0 (0.00%)
+	Range 2(    0.81V  -   0.8175V ):        0 (0.00%)
+	Range 3(  0.8175V  -    0.825V ):        0 (0.00%)
+	Range 4(   0.825V  -   0.8325V ):        0 (0.00%)
+	Range 5(  0.8325V  -     0.84V ):        0 (0.00%)
+	Range 6(    0.84V  -   0.8475V ):        0 (0.00%)
+	Range 7(  0.8475V  -    0.855V ):        0 (0.00%)
+	Range 8(   0.855V  -  0.90009V ):     3617 (100.00%)
+
+
+
+Results for vc:
+===============
+
+*
+* Data filtering results for voltage source current:
+	Minimum, Average, Maximum Voltage Source Current: -0.0023891A, -0.0023891A, -0.0023891A
+*	Total current: -0.0023891A
+	Range 1(-0.0023891A  - -0.00238886A ):        1 (100.00%)
+	Range 2(-0.0023891A  - -0.0023891A ):        0 (0.00%)
+	Range 3(-0.0023891A  - -0.0023891A ):        0 (0.00%)
+	Range 4(-0.0023891A  - -0.0023891A ):        0 (0.00%)
+	Range 5(-0.0023891A  - -0.0023891A ):        0 (0.00%)
+	Range 6(-0.0023891A  - -0.0023891A ):        0 (0.00%)
+	Range 7(-0.0023891A  - -0.0023891A ):        0 (0.00%)
+	Range 8(-0.00238934A  - -0.0023891A ):        0 (0.00%)
+
+
+
+Results for rc:
+===============
+
+*
+* Data filtering results for resistor current:
+	Minimum, Average, Maximum Resistor Current: 0A, 1.22811e-05A, 0.00186709A
+	Range 1(   0.001A  - 1.0001e+09A ):        7 (0.07%)
+	Range 2(  0.0001A  -    0.001A ):      258 (2.74%)
+	Range 3(   1e-05A  -   0.0001A ):     1361 (14.47%)
+	Range 4(   1e-06A  -    1e-05A ):     2652 (28.19%)
+	Range 5(   1e-07A  -    1e-06A ):     1047 (11.13%)
+	Range 6(   1e-08A  -    1e-07A ):       98 (1.04%)
+	Range 7(   1e-09A  -    1e-08A ):       32 (0.34%)
+	Range 8(       0A  -    1e-09A ):     3951 (42.01%)
+
+
+
+Results for rv:
+===============
+
+*
+* Data filtering results for resistor voltage:
+	Minimum, Average, Maximum Resistor Voltage: 0V, 1.56907e-05V, 0.00565225V
+	Range 1(0.00494572V  - 0.00565281V ):        1 (0.01%)
+	Range 2(0.00423919V  - 0.00494572V ):        0 (0.00%)
+	Range 3(0.00353266V  - 0.00423919V ):        0 (0.00%)
+	Range 4(0.00282612V  - 0.00353266V ):        1 (0.01%)
+	Range 5(0.00211959V  - 0.00282612V ):        1 (0.01%)
+	Range 6(0.00141306V  - 0.00211959V ):        2 (0.02%)
+	Range 7(0.000706531V  - 0.00141306V ):       25 (0.27%)
+	Range 8(       0V  - 0.000706531V ):     9376 (99.68%)
+
+
+
+Results for pi:
+===============
+
+*
+* Data filtering results for power gate I/Idsat:
+	Minimum, Average, Maximum Power Gate I/Idsat: 1.33443e-07, 0.0015563, 0.00649336
+	Range 1(       1   -   1.0001  ):        0 (0.00%)
+	Range 2(0.00556576   - 0.00649336  ):        4 (1.75%)
+	Range 3(0.00463815   - 0.00556576  ):        0 (0.00%)
+	Range 4(0.00371055   - 0.00463815  ):        2 (0.88%)
+	Range 5(0.00278294   - 0.00371055  ):       13 (5.70%)
+	Range 6(0.00185534   - 0.00278294  ):       68 (29.82%)
+	Range 7(0.000927737   - 0.00185534  ):       60 (26.32%)
+	Range 8(1.3343e-07   - 0.000927737  ):       81 (35.53%)
+
+
+
+Results for pv:
+===============
+
+*
+* Data filtering results for power gate voltage:
+	Minimum, Average, Maximum Power Gate Voltage: 2.68022e-08V, 0.000312585V, 0.0013042V
+	Range 1(0.00114118V  - 0.00130433V ):        4 (1.75%)
+	Range 2(0.000978158V  - 0.00114118V ):        0 (0.00%)
+	Range 3(0.000815136V  - 0.000978158V ):        0 (0.00%)
+	Range 4(0.000652115V  - 0.000815136V ):        2 (0.88%)
+	Range 5(0.000489093V  - 0.000652115V ):       44 (19.30%)
+	Range 6(0.000326071V  - 0.000489093V ):       70 (30.70%)
+	Range 7(0.000163049V  - 0.000326071V ):       32 (14.04%)
+	Range 8(2.67996e-08V  - 0.000163049V ):       76 (33.33%)
+
+
+
+Results for rlrp:
+=================
+
+*
+* Data filtering results for resistance of the least resistive path:
+	Minimum, Average, Maximum Resistance of the Least Resistive Path: 13.2316Ohm, 63.6103Ohm, 109.886Ohm
+	Range 1(  97.804Ohm -  109.897Ohm):      587 (26.71%)
+	Range 2( 85.7222Ohm -   97.804Ohm):      582 (26.48%)
+	Range 3( 73.6404Ohm -  85.7222Ohm):       17 (0.77%)
+	Range 4( 61.5587Ohm -  73.6404Ohm):        0 (0.00%)
+	Range 5( 49.4769Ohm -  61.5587Ohm):        0 (0.00%)
+	Range 6( 37.3951Ohm -  49.4769Ohm):        0 (0.00%)
+	Range 7( 25.3134Ohm -  37.3951Ohm):      330 (15.01%)
+	Range 8( 13.2303Ohm -  25.3134Ohm):      682 (31.03%)
+
+

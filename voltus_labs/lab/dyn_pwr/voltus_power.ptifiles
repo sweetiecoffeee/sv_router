@@ -1,0 +1,5 @@
+VSS	./dyn_pwr/dynamic_VSS.ptiavg
+VDD_AO	./dyn_pwr/dynamic_VDD_AO.ptiavg
+VDD_column	./dyn_pwr/dynamic_VDD_column.ptiavg
+VDD_ring	./dyn_pwr/dynamic_VDD_ring.ptiavg
+VDD_external	./dyn_pwr/dynamic_VDD_external.ptiavg

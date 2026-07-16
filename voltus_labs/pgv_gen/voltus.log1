@@ -1,0 +1,93 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+Options:	
+Date:		Wed Jul 15 15:45:23 2026
+Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux release 8.10 (Green Obsidian)
+
+License:
+		[15:45:23.050081] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_16112_EayLYE'.
+Turn off visibility of signal net in Voltus by default.
+<CMD> setLayerPreference net -isVisible 0
+<CMD> setLayerPreference clock -isVisible 0
+<CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+<CMD> set_pg_library_mode -cell_decap_file ../data/voltus/decap.cmd
+
+Usage: set_pg_library_mode [-help] [-add_ploc_cells <string>] [-bulk_ground_pins <string>]
+                           [-bulk_power_pins <string>] [-calculate_metal_layer_density {true false}]
+                           [-cell_decap_file <string>] [-cell_ploc_details <string>]
+                           -celltype {stdcells macros techonly} [-current_distribution <string>]
+                           [-custom_label <string>] [-decap_cells <string>] [-default_area_cap <string>]
+                           [-default_power_voltage <string>] [-design_qrc_layermap <string>]
+                           [-enable_distributed_processing {true false}]
+                           [-enable_multi_voltage_cap_generation {true false}]
+                           -extraction_tech_file <string> [-filler_cells <string>]
+                           [-fine_grain_memory_cell {true false}] [-gds_files <string>]
+                           [-gds_layermap <string>] [-generate_port_using_gds <string>]
+                           [-ground_pins <string>] [-ignore_gds_cells <string>]
+                           [-internal_ground_pins <string>] [-internal_power_pins <string>]
+                           [-layer_tap_node_distance <string>]
+                           [-layers_to_be_ignored_during_tap_creation <string>]
+                           [-layers_to_have_ports_created <string>] [-lef_layermap <string>]
+                           [-liberty_files <string>] [-max_metal_density_tile_dimension <string>]
+                           [-pin_shape_current_distribution <string>] [-power_pins <string>]
+                           [-powergate_finegrain_simulation {true false}]
+                           [-powergate_parameters <string>] [-powergate_parameters_file <string>]
+                           [-spice_corners <string>] [-spice_netlist_list_file <string>]
+                           [-spice_subckts <string>] [-spice_subckts_xyscaling <float>]
+                           [-stop@via <string>] [-tap_node_distance_file <string>]
+                           [-tech_gds_layermap <string>] [-temperature <string>]
+                           [-use_powergate_data_from_lib {true false}]
+                           [-cell_list_file <string> | -macros_config_file <string> | -exclude_cell_list_file <string>]
+                           [-spice_models <string> | -enable_device_size_current_distribution {true false}]
+
+**ERROR: (IMPTCM-46):	Argument "" is required for command "set_pg_library_mode", either this option is not specified or an option prior to it is not specified correctly.
+  
+<CMD> set_pg_library_mode -celltype techonly -default_area_cap 0.01 -filler_cells FILL* -decap_cells DECAP* -extraction_tech_file ../data/qrc/gpdk090_9l.tch -lef_layermap ../data/voltus/lefdef.layermap -power_pins {VDD 0.9 VDDG 0.9 TVDD 0.9} -ground_pins VSS -powergate_parameters {{HEADER_SWITCH TVDD VDD 750 0.5 4.0e-8} {RING_SWITCH TVDD VDD 750 0.5 4.0e-8}}
+<CMD> generate_pg_library -output ./techonly_pgv
+Started PGV Library Generator at 15:53:24 07/15/2026
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: TECH 
+	Capacitance: area_cap 
+	Current Distribution: estimation 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: LEF pin 
+	Power Gate: yes
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/home/idec/voltus_labs/data/lef/gsclib090_tech.lef
+/home/idec/voltus_labs/data/lef/gsclib090_macro.lef
+/home/idec/voltus_labs/data/lef/decap.lef
+/home/idec/voltus_labs/data/lef/pll.lef
+/home/idec/voltus_labs/data/lef/pso_header.lef
+/home/idec/voltus_labs/data/lef/pso_ring.lef
+/home/idec/voltus_labs/data/lef/buf_ao.lef
+
+** WARN:  (VOLTUS_LGEN-3577): Voltage for node GVDD has not been specified
+using "set_pg_library_mode -power_pins -ground_pins".  Using 1.2 as default
+voltage value.
+
+** INFO:  (VOLTUS_LGEN-3606): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 503 
+        # TECH view created: 503 (100%)
+Finished PGV Library Generator at 15:53:32 07/15/2026 (cpu=0:00:01, real=0:00:08, peak mem=1342.62MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:44, real=0:08:10, mem=1342.62MB)
+**INFO (INTERRUPT): One more Ctrl-C to exit Voltus IC Power Integrity Solution ...
+Voltus IC Power Integrity Solution terminated by user interrupt.
+
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Wed Jul 15 16:06:40 2026
+  Total CPU time:     0:01:26
+  Total real time:    0:21:18
+  Peak memory (main): 1342.62MB
+

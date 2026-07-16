@@ -1,0 +1,30 @@
+{
+    "created_on": "2026-Jul-15 15:39:05",
+    "creator": "voltus_rail",
+    "nominal_voltage": "0",
+    "is_power_net": "false",
+    "is_dynamic_analysis": "false",
+    "results": [
+        {
+            "type": "average",
+            "num_voltages": "8979",
+            "min_node_voltage": "0",
+            "max_node_voltage": "0.0731077716",
+            "num_currents": "8979",
+            "min_tap_current": "-0.000411522633",
+            "max_tap_current": "-0",
+            "min_voltage_source_current": "0.0037960782647132874",
+            "max_voltage_source_current": "0.014518165960907936",
+            "min_voltage_source_voltage": "3.7960783821899824e-11",
+            "max_voltage_source_voltage": "1.4518165836197028e-10",
+            "num_peak_currents": "9055",
+            "peak_current_file": ".\/era_vss\/VSS_125C_avg_2\/voltus_rail.iavg",
+            "min_peak_current": "-0.012994220480322838",
+            "max_peak_current": "0.013695120811462402"
+        }
+    ],
+    "VC_SUM_Peak": "-0.100000001",
+    "TC_SUM_Peak": "-0.100000001",
+    "VC_SUM_Avg": "-0.100000001",
+    "TC_SUM_Avg": "-0.100000001"
+}

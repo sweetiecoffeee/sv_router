@@ -1,0 +1,67 @@
+* The organization, structure, and layout of this file are copyrights and
+* confidential and proprietary trade secrets of Cadence Design Systems, Inc.,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc. This file and its information
+* may not be disclosed, sold, or otherwise transferred to any third party
+* without the express written consent of Cadence Design Systems, Inc. Export
+* of any or all of this file in violation of any statute or regulation is
+* strictly prohibited.
+* 
+
+FORMAT: 11.0
+PROJECT: super_filter
+NET: VSS 
+CREATOR: smg
+
+CREATED: 2026-Jul-16 15:51:38 (2026-Jul-16 06:51:38 GMT)
+
+LAYOUT_XMIN: 0
+LAYOUT_YMIN: 0
+LAYOUT_XMAX: 710000
+LAYOUT_YMAX: 760000
+
+NODES: 6204
+NODE_FILE: VSS.mnode
+RESISTORS: 6354
+INDUCTORS: 0
+
+LAYERS: 22
+LAYER: METAL_9 M 0 VSS.ml00
+LAYER: VIA_8 V 0 VSS.ml01
+LAYER: METAL_8 M 0 VSS.ml02
+LAYER: VIA_7 V 0 VSS.ml03
+LAYER: METAL_7 M 1 VSS.ml04
+LAYER: VIA_6 V 2 VSS.ml05
+LAYER: METAL_6 M 43 VSS.ml06
+LAYER: VIA_5 V 48 VSS.ml07
+LAYER: METAL_5 M 25 VSS.ml08
+LAYER: VIA_4 V 45 VSS.ml09
+LAYER: METAL_4 M 199 VSS.ml10
+LAYER: VIA_3 V 215 VSS.ml11
+LAYER: METAL_3 M 1 VSS.ml12
+LAYER: VIA_2 V 215 VSS.ml13
+LAYER: METAL_2 M 3 VSS.ml14
+LAYER: VIA_1 V 218 VSS.ml15
+LAYER: METAL_1 M 5339 VSS.ml16
+LAYER: CONT V 0 VSS.ml17
+LAYER: POLYCIDE P 0 VSS.ml18
+LAYER: SOURCE_DRAIN D 0 VSS.ml19
+LAYER: CSUBSTRATE M 0 VSS.ml20
+LAYER: REDUCED V 0 VSS.ml21
+
+CUT_LAYER: none
+GRID_CAP: false
+DIFF_CAP: false
+NUM_PINS: 3667
+PINS: VSS.bmpin
+NUM_INSTANCE_TAPS: 3667
+INSTANCES: VSS.bminst
+NUM_INSTANCES: 2678
+I_LOADS:
+NODE_MAP:
+RESISTOR_MAP:
+OUTPUT_WLT: drawn
+LAYOUT_SCALE_FACTOR: 1
+TEMPERATURE: 125
+BINARY_INST: true
+MICRON_UNITS: 2000

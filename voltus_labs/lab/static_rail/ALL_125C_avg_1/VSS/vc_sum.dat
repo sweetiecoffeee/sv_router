@@ -1,0 +1,6 @@
+#INFO# Design: /home/idec/voltus_labs/lab/../design/super_filter.def.gz | Library: ./static_rail/ALL_125C_avg_1/lib_merged.cl
+#RAILVERSION# v22.10-p001_1
+#TITLE# VC_SUM
+#XLABEL# Time (ns)
+#YLABEL# Current (Amp)
+0 0

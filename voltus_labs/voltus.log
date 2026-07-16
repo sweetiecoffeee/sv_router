@@ -1,0 +1,98 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+Options:	
+Date:		Thu Jul 16 10:26:04 2026
+Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux release 8.10 (Green Obsidian)
+
+License:
+		[10:26:04.050025] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_3360_Jhs50c'.
+Turn off visibility of signal net in Voltus by default.
+<CMD> setLayerPreference net -isVisible 0
+<CMD> setLayerPreference clock -isVisible 0
+<CMD> set_power -help
+
+Usage: set_power [-help] [<value>] [-ascii_power_file <string>] [-cell <string>] [-clock <string>]
+                 [-custom_macro_pwl <string>] [-default_dynamic_pgv_mode <string>]
+                 [-dynamic_async_mode <string>] [-dynamic_switch_pattern <string>]
+                 [-exclude_clock <string>] [-exclude_ddv_modes <string>] [-force]
+                 [-include_ddv_modes <string>] [-instance <string>] [-internal] [-leakage]
+                 [-no_propagation] [-pg_net <string>] [-pg_pin <string>] [-pin <string>] [-pwl]
+                 [-region <string>] [-repeat] [-reset] [-scale_factor <string>] [-static_mode <string>]
+                 [-sticky] [-switching] [-trigger_time_adjustment <string>]
+
+-help                                # Prints out the command usage
+<value>                              # Specifies power in milliwatts during static power calculation or
+                                     # piecewise linear ( -pwl ) current waveform in ns and mA, during
+                                     # dynamic power calculation for cell or instance. (string, optional)
+-ascii_power_file <string>           # Specifies the name of an instance list file. This file contains
+                                     # the list of instances in the format: 'instance_name power_value <
+                                     # pin_name >'. (string, optional)
+-cell <string>                       # Specifies the cell name. If the cell or instance name is not
+                                     # specified, the power will be distributed to all rails.
+                                     # (string, optional)
+-clock <string>                      # Specifies the power value for clock networks. list of clocks|all
+                                     # (string, optional)
+-custom_macro_pwl <string>           # Specifies to use a custom trigger file to apply instance or cell
+                                     # PWL waveforms. (string, optional)
+-default_dynamic_pgv_mode <string>   # default ddv mode (string, optional)
+-dynamic_async_mode <string>         # Specifies instance or cell asynchronous mode. (string, optional)
+-dynamic_switch_pattern <string>     # Specifies stimulus pattern on the pins of an instance and cell.
+                                     # (string, optional)
+-exclude_clock <string>              # Excludes clock networks when specifying a scale factor or power
+                                     # specification for the whole design. clocks to exclude|all
+                                     # (string, optional)
+-exclude_ddv_modes <string>          # DDV modes excluded (string, optional)
+-force                               # Specifies to apply the set_power command even if there are
+                                     # Verilog mismatches. (bool, optional)
+-include_ddv_modes <string>          # DDV modes included (string, optional)
+-instance <string>                   # Specifies the instance name. If the cell or instance name is not
+                                     # specified, the power will be distributed to all rails.
+                                     # (string, optional)
+-internal                            # Specifies the target internal power of the design, cell, or
+                                     # instance. (bool, optional)
+-leakage                             # Specifies the target leakage power of the design, cell, instance,
+                                     # or power net. (bool, optional)
+-no_propagation                      # Support post state-propagation user-defined dynamic switch
+                                     # pattern (bool, optional)
+-pg_net <string>                     # The specified power or pwl for the cell, instance or design is
+                                     # applied to the specified rail. (string, optional)
+-pg_pin <string>                     # Specifies switch pattern to a specific pg pin on instance.
+                                     # (string, optional)
+-pin <string>                        # Specifies pin-wise power numbers for a specific instance.
+                                     # (string, optional)
+-pwl                                 # Specifies that power argument ( power | pwl ) is a waveform
+                                     # rather than a power number. (bool, optional)
+-region <string>                     # Specifies region for power target. (string, optional)
+-repeat                              # Repeats dynamic switch pattern of all the clock cycles in the
+                                     # simulation period. (bool, optional)
+-reset                               # Resets all specified options back to default values.
+                                     # (bool, optional)
+-scale_factor <string>               # Scales the power value by the specified scale factor.
+                                     # (string, optional)
+-static_mode <string>                # static MvMf mode (string, optional)
+-sticky                              # Applies the simulation based PWL waveform as is, to the specified
+                                     # cell/instance for dynamic power analysis. (bool, optional)
+-switching                           # Specifies the target switching power of the design, cell, or
+                                     # instance. (bool, optional)
+-trigger_time_adjustment <string>    # Specified trigger_time_adjustment will be used to shift tool
+                                     # calculated trigger time of a memory/macro (string, optional)
+
+
+**INFO (INTERRUPT): One more Ctrl-C to exit Voltus IC Power Integrity Solution ...
+Voltus IC Power Integrity Solution terminated by user interrupt.
+
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Thu Jul 16 14:07:06 2026
+  Total CPU time:     0:11:39
+  Total real time:    3:41:17
+  Peak memory (main): 1291.87MB
+

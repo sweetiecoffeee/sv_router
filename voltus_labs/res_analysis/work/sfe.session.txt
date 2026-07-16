@@ -1,0 +1,32 @@
+run_status {
+  sfe_preparation: SUCCESS
+  sfe_zx: SUCCESS
+}
+extraction_config {
+  zx_config {
+    zx_multinet_extraction: true
+    cluster_via_size: 25
+    cluster_via1_maximum: true
+    enable_binary_inst_pgdb: true
+    pgdb_name: "TopLevelPGDB"
+    load_optimized_views: true
+    extr_temperature: "25"
+    eqpotential_region_width: "0"
+    eqpotential_region_length: "0"
+    gray_data: "NONE"
+  }
+  layout_file_md5: "11172228142187502272423845189207122425540"
+  extracted_nets_md5: "2191336131138212572222286783153191717152"
+  library_name: "./work/lib_merged"
+  cell_ignore_md5: "1707713219115183668918432778610111915216"
+  use_cellid: true
+  label_ports_md5: "8171183191135491741191041631121174921457149"
+  hierachy_char: "/"
+  enable_metal_fill_effects: true
+  extraction_mode: "early"
+  inst_id_type_size: 8
+  use_gds_label: "NONE"
+  enable_def_hier_report: true
+  via_rule_check: true
+  treat_unconnected_power_as_signal: true
+}

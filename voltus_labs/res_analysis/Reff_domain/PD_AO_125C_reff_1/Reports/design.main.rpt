@@ -1,0 +1,25 @@
+RAIL ANALYSIS REPORT
+Generated Date: Thu Jul 16 15:51:39 2026
+Host Name: train15
+
+
+==============================
+
+==============================
+User: idec 
+Hostname: train15 
+Peak Memory: 0 Mbytes 
+Total CPU time: 00:00:06 
+Total Wall Clock time: 00:00:14 
+Exit status: Successful 
+State Directory: Reff_domain/PD_AO_125C_reff_1 
+Units: Volt, Amp, Ohm, fF 
+
+
+==============================
+POWER NETS
+==============================
+Net Name: VSS
+Net Name: VDD_AO
+Analysis Method: static 
+

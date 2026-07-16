@@ -1,0 +1,102 @@
+
+#================================================
+# Matrix Solver Manager run time performance profile:
+	Stamp Matrix (320): 0.0822 user, 0.0524 system, 0.0693 real seconds
+	Factorize Matrix (97): 0.3033 user, 0.0266 system, 0.1876 real seconds
+	Solve Matrix (320): 0.0602 user, 0.0269 system, 0.0453 real seconds
+		Direct Solve (320): 0.0001 user, 0.0000 system, 0.0001 real seconds
+
+# Matrix Solver Manager memory performance profile:
+	Before DC Factorization: 2800.9600 peak virtual, 2800.9600 current virtual, 608.9240 peak resident, 175.5360 current resident mbytes
+	After DC Factorization: 2800.9600 peak virtual, 2800.9600 current virtual, 608.9240 peak resident, 176.6320 current resident mbytes
+	Before Transient Factorization: 3059.0240 peak virtual, 3059.0240 current virtual, 608.9240 peak resident, 214.5840 current resident mbytes
+	After Transient Factorization: 3059.0240 peak virtual, 3059.0240 current virtual, 608.9240 peak resident, 216.6320 current resident mbytes
+#================================================
+
+#================================================
+# super_filter_VSS:0 performance profile:
+	Stamping Stimulus:       0.0037 user, 0.0023 system, 0.0028 real seconds
+	Stamping DC:             0.0001 user, 0.0000 system, 0.0001 real seconds
+	Stamping Transient:      0.0001 user, 0.0000 system, 0.0001 real seconds
+	Stamping Transient Step: 0.0205 user, 0.0122 system, 0.0124 real seconds
+	Stamping Matrix Change:  0.0037 user, 0.0022 system, 0.0059 real seconds
+		Resistor             (6550      ,	0.1048    M):  0.0006 user, 0.0003 system, 0.0003 real seconds
+		GroundCap            (5698      ,	0.0912    M):  0.0064 user, 0.0037 system, 0.0033 real seconds
+			Run at 6 jobs:
+			* Job (1 ): range is [0         	--	 950       )
+			* Job (2 ): range is [950       	--	 1900      )
+			* Job (3 ): range is [1900      	--	 2850      )
+			* Job (4 ): range is [2850      	--	 3799      )
+			* Job (5 ): range is [3799      	--	 4748      )
+			* Job (6 ): range is [4748      	--	 5698      )
+		GroundSeriesRC       (3746      ,	0.1199    M):  0.0070 user, 0.0041 system, 0.0035 real seconds
+			Run at 6 jobs:
+			* Job (1 ): range is [0         	--	 624       )
+			* Job (2 ): range is [624       	--	 1248      )
+			* Job (3 ): range is [1248      	--	 1872      )
+			* Job (4 ): range is [1872      	--	 2496      )
+			* Job (5 ): range is [2496      	--	 3121      )
+			* Job (6 ): range is [3121      	--	 3746      )
+		VSource              (1         ,	0.0000    M):  0.0002 user, 0.0001 system, 0.0003 real seconds
+		Node                 (6387      ,	0.0766    M):  0.0002 user, 0.0001 system, 0.0002 real seconds
+	Equation Solver:        tesla
+	Factorization Time:     0.0136 user, 0.0000 system, 0.0278 real seconds
+	Forward Solve Time:     0.0061 user, 0.0024 system, 0.0083 real seconds
+	Backward Solve Time:    0.0063 user, 0.0028 system, 0.0089 real seconds
+#================================================
+
+#================================================
+# super_filter_VDD_AO:0 performance profile:
+	Stamping Stimulus:       0.0036 user, 0.0023 system, 0.0029 real seconds
+	Stamping DC:             0.0001 user, 0.0000 system, 0.0001 real seconds
+	Stamping Transient:      0.0001 user, 0.0000 system, 0.0001 real seconds
+	Stamping Transient Step: 0.0199 user, 0.0137 system, 0.0129 real seconds
+	Stamping Matrix Change:  0.0042 user, 0.0027 system, 0.0069 real seconds
+		Resistor             (8880      ,	0.1421    M):  0.0006 user, 0.0003 system, 0.0003 real seconds
+		GroundCap            (6301      ,	0.1008    M):  0.0061 user, 0.0042 system, 0.0034 real seconds
+			Run at 6 jobs:
+			* Job (1 ): range is [0         	--	 1050      )
+			* Job (2 ): range is [1050      	--	 2100      )
+			* Job (3 ): range is [2100      	--	 3150      )
+			* Job (4 ): range is [3150      	--	 4200      )
+			* Job (5 ): range is [4200      	--	 5251      )
+			* Job (6 ): range is [5251      	--	 6301      )
+		GroundSeriesRC       (3748      ,	0.1199    M):  0.0068 user, 0.0046 system, 0.0036 real seconds
+			Run at 6 jobs:
+			* Job (1 ): range is [0         	--	 624       )
+			* Job (2 ): range is [624       	--	 1248      )
+			* Job (3 ): range is [1248      	--	 1873      )
+			* Job (4 ): range is [1873      	--	 2498      )
+			* Job (5 ): range is [2498      	--	 3123      )
+			* Job (6 ): range is [3123      	--	 3748      )
+		VSource              (1         ,	0.0000    M):  0.0001 user, 0.0001 system, 0.0002 real seconds
+		Node                 (7410      ,	0.0889    M):  0.0001 user, 0.0001 system, 0.0003 real seconds
+		PowerGateRes         (152       ,	0.0085    M):  0.0007 user, 0.0005 system, 0.0012 real seconds
+		PwlIleak             (152       ,	0.0134    M):  0.0003 user, 0.0002 system, 0.0005 real seconds
+	Equation Solver:        tesla
+	Factorization Time:     0.2816 user, 0.0263 system, 0.1573 real seconds
+	Forward Solve Time:     0.0083 user, 0.0038 system, 0.0118 real seconds
+	Backward Solve Time:    0.0079 user, 0.0036 system, 0.0112 real seconds
+#================================================
+
+#================================================
+# super_filter_VDD_external:0 performance profile:
+	Stamping Stimulus:       0.0006 user, 0.0005 system, 0.0010 real seconds
+	Stamping DC:             0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Transient:      0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Transient Step: 0.0070 user, 0.0048 system, 0.0088 real seconds
+	Stamping Matrix Change:  0.0035 user, 0.0023 system, 0.0059 real seconds
+		Resistor             (808       ,	0.0129    M):  0.0001 user, 0.0001 system, 0.0002 real seconds
+		GroundCap            (698       ,	0.0112    M):  0.0009 user, 0.0006 system, 0.0015 real seconds
+			Run at 1 jobs:
+			* Job (1 ): range is [0         	--	 698       )
+		GroundSeriesRC       (480       ,	0.0154    M):  0.0011 user, 0.0007 system, 0.0018 real seconds
+			Run at 1 jobs:
+			* Job (1 ): range is [0         	--	 480       )
+		VSource              (1         ,	0.0000    M):  0.0001 user, 0.0001 system, 0.0003 real seconds
+		Node                 (789       ,	0.0095    M):  0.0001 user, 0.0001 system, 0.0002 real seconds
+	Equation Solver:        tesla
+	Factorization Time:     0.0009 user, 0.0000 system, 0.0005 real seconds
+	Forward Solve Time:     0.0015 user, 0.0007 system, 0.0020 real seconds
+	Backward Solve Time:    0.0014 user, 0.0006 system, 0.0018 real seconds
+#================================================

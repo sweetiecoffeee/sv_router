@@ -1,0 +1,8 @@
+temperature -1
+spice_subckts /home/idec/voltus_labs/data/netlists/gsclib090.sp /home/idec/voltus_labs/data/netlists/pso_header.spi /home/idec/voltus_labs/data/netlists/pso_ring.spi 
+spice_models /home/idec/voltus_labs/data/netlists/spectre_load.sp 
+extraction_tech_file /home/idec/voltus_labs/data/qrc/gpdk090_9l.tch
+spice_subckts_xyscaling 1000
+use_powergate_data_from_lib 0
+default_frequency 2e+08
+decap_frequency 1e+08

@@ -1,0 +1,101 @@
+POWER NET REPORT 
+Generated Date: Thu Jul 16 16:33:16 2026
+Host Name: train15
+
+
+==============================
+POWER NET 
+==============================
+Power Net: VDD_AO
+Voltage: 0.900
+Threshold: 0.810
+
+
+==============================
+POWER-GRID VIEW
+==============================
+Power-Grid Views Used: 35
+
+
+==============================
+POWER-GRID ATTRIBUTES
+==============================
+Total Resistor Elements: 9032
+    Please refer to ../VDD_AO/grid.gif for more details
+Top-level Resistor Elements:6898
+Cell Library Resistor Elements: 2134
+Total Number of Current Taps: 3748
+    Please refer to ../VDD_AO/tc.gif for more details
+
+
+==============================
+IR DROP ANALYSIS
+==============================
+Layer based IR Drop Report: See Report
+Minimum, Average, Maximum IR drop: 0.819V 0.843V 0.900V
+    Please refer to ../VDD_AO/ir_linear.gif for more details
+Dynamic Worst Case Interval:0 (0.000s) 
+Peak Dynamic Current Specified: 0.000A
+Peak Dynamic Current Loaded: 0.000A
+Number of Violations: 0
+    Please refer to ../VDD_AO/ir_limit.gif for more details
+
+
+==============================
+EFFECTIVE RESISTANCE ANALYSIS
+==============================
+Minimum, Average, Maximum Reff: NA, NA, NA
+
+
+==============================
+CURRENT DENSITY ANALYSIS
+==============================
+Minimum, Average, Maximum J/Jmax:
+Number of Violations: 0
+    Please refer to ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/rj.gif for more details
+
+
+==============================
+POWER SWITCH ANALYSIS
+==============================
+PowerGate Current I/Idsat violations: 
+    Please refer to ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/pi.gif for more details
+Minimum, Average, Maximum I/Idsat (pi): 0.00030137065074138035, 0.04273186018424445, 0.77682989898359878
+Minimum, Average, Maximum IRdrop Across PowerGate (pv): 6.0530811557737291e-05, 0.0085827673330531127, 0.15602761619990702
+Power Switch ECO file for Soc Encounter: 
+
+
+==============================
+PACKAGE ANALYSIS
+==============================
+Voltage Drop Across Package (vu): NA, NA, NA
+
+
+==============================
+CAPACITANCE ANALYSIS
+==============================
+Decap Optimization method: area  
+Total Coupling Capacitance: 40.148pF
+    Please refer to ../VDD_AO/dd.gif for more details
+Grid Coupling Capacitance: 2.004pF
+Gate Coupling Capacitance (internal): 23.337pF
+Loading Coupling Capacitance: 14.807pF
+Capacitance Offered by Placed Decaps: 0.000F
+Additional Capacitance Required: 0.000F
+    Please refer to ../VDD_AO/dr.gif for more details
+Total Feasible Capacitance: 0.000F
+Total Leakage Current of Placed Decaps: 0.000A
+Total Leakage Current of ECO Decaps: 0.000A
+What-if ECO File:   
+SoC Encounter ECO File: ./dynamic_rail/ALL_125C_dynamic_1//VDD_AO/vs2fe_eco.tcl 
+
+
+==============================
+ADDITIONAL FILES
+==============================
+Instance Voltage File: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO/VDD_AO.iv
+Dynamic IR drop Waveform File (dynamic): ./dynamic_rail/ALL_125C_dynamic_1//VDD_AO/VDD_AO.ptiavg 
+Effective Instance Voltage File (dynamic): ./dynamic_rail/ALL_125C_dynamic_1/Reports/VDD_AO_VSS.iv 
+Summary: ./dynamic_rail/ALL_125C_dynamic_1//VDD_AO/results 
+
+

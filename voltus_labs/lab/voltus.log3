@@ -1,0 +1,3110 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+Options:	
+Date:		Thu Jul 16 15:25:51 2026
+Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux release 8.10 (Green Obsidian)
+
+License:
+		[15:25:51.050073] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_13448_EG8vGl'.
+Turn off visibility of signal net in Voltus by default.
+<CMD> setLayerPreference net -isVisible 0
+<CMD> setLayerPreference clock -isVisible 0
+<CMD> read_lib -lef {../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef}
+<CMD> read_view_definition ../design/viewDefinition.tcl
+<CMD> read_verilog ../design/postRouteOpt.design.dat/super_filter.v.gz
+<CMD> set_top_module super_filter -ignore_undefined_cell
+#% Begin Load MMMC data ... (date=07/16 15:26:12, mem=1235.0M)
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=07/16 15:26:12, total cpu=0:00:00.0, real=0:00:00.0, peak res=1236.7M, current mem=1236.7M)
+RC_bc_0 RC_wc_125
+
+Loading LEF file ../data/lef/gsclib090_tech.lef ...
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+
+Loading LEF file ../data/lef/gsclib090_macro.lef ...
+Set DBUPerIGU to M2 pitch 580.
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file ../data/lef/gsclib090_macro.lef at line 50427.
+
+Loading LEF file ../data/lef/decap.lef ...
+
+Loading LEF file ../data/lef/pll.lef ...
+
+Loading LEF file ../data/lef/pso_header.lef ...
+
+Loading LEF file ../data/lef/pso_ring.lef ...
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file ../data/lef/pso_ring.lef at line 294.
+
+Loading LEF file ../data/lef/buf_ao.lef ...
+**WARN: (IMPLF-200):	Pin 'A' in macro 'BUFAO' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'BUFAO' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'NSLEEPIN' in macro 'HEADER_SWITCH' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'NSLEEPOUT' in macro 'HEADER_SWITCH' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'reset' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'control1' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'control2' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'ref_clk' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'pll_clk' in macro 'pll' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from ../design/viewDefinition.tcl
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/slow.lib_ecsm' ...
+Read 479 cells in library 'slow' 
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/pll.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'pll'. The cell will only be used for analysis. (File /home/idec/voltus_labs/data/libs/pll.lib)
+Read 1 cells in library 'pll' 
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/bufao.lib' ...
+Read 1 cells in library 'bufao' 
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/pso_header.lib' ...
+Read 1 cells in library 'header' 
+Reading LS_wc timing library '/home/idec/voltus_labs/data/libs/pso_ring.lib' ...
+Read 1 cells in library 'pso_ring_wc' 
+*** End library_loading (cpu=0.01min, real=0.02min, mem=58.0M, fe_cpu=0.17min, fe_real=0.37min, fe_mem=1343.8M) ***
+#% Begin Load netlist data ... (date=07/16 15:26:13, mem=1309.4M)
+*** Begin netlist parsing (mem=1343.8M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Pin 'VDD' of cell 'HEADER_SWITCH' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Reading verilog netlist '../design/postRouteOpt.design.dat/super_filter.v.gz'
+
+*** Memory Usage v#1 (Current mem = 1491.824M, initial mem = 529.957M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1491.8M) ***
+#% End Load netlist data ... (date=07/16 15:26:13, total cpu=0:00:00.2, real=0:00:00.0, peak res=1411.3M, current mem=1401.7M)
+Set top cell to super_filter.
+Building hierarchical netlist for Cell super_filter ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 556 modules.
+** info: there are 2521 stdCell insts.
+** info: there are 153 macros.
+
+*** Memory Usage v#1 (Current mem = 1840.270M, initial mem = 529.957M) ***
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+../design/base.sdc
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: AV_wc_on
+    RC-Corner Name        : RC_wc_125
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '../data/qrc/gpdk090_9l.tch'
+Initializing multi-corner resistance tables ...
+Reading timing constraints file '../design/base.sdc' ...
+Current (total cpu=0:00:11.1, real=0:00:22.0, peak res=2015.4M, current mem=2015.4M)
+**WARN: (TCLCMD-1142):	Virtual clock 'io_clk' is being created with no source objects. (File ../design/base.sdc, Line 1).
+
+INFO (CTE): Reading of timing constraints file ../design/base.sdc completed, with 1 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2033.5M, current mem=2033.5M)
+Current (total cpu=0:00:11.1, real=0:00:22.0, peak res=2033.5M, current mem=2033.5M)
+Total number of combinational cells: 319
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% Begin Load MMMC data post ... (date=07/16 15:26:13, mem=2056.1M)
+#% End Load MMMC data post ... (date=07/16 15:26:13, total cpu=0:00:00.0, real=0:00:00.0, peak res=2056.1M, current mem=2056.1M)
+<CMD> read_def ../design/super_filter.def.gz
+Reading DEF file '../design/super_filter.def.gz', current time is Thu Jul 16 15:26:14 2026 ...
+--- DIVIDERCHAR '/'
+--- UnitsPerDBU = 1.0000
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+--- DIEAREA (0 0) (710000 760000)
+defIn read 10000 lines...
+defIn read 20000 lines...
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via1' in via instance 'VIA1X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'M4_M3v_1x2_HV_N' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'M4_M3v_1x2_HV_N' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via1' in via instance 'VIA1X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**WARN: (EMS-62):	Message <IMPDF-360> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+defIn read 30000 lines...
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Extracting macro/IO cell pins and blockage ...... 
+Pin and blockage extraction finished
+defIn read 40000 lines...
+defIn read 50000 lines...
+defIn read 60000 lines...
+defIn read 70000 lines...
+defIn read 80000 lines...
+DEF file '../design/super_filter.def.gz' is parsed, current time is Thu Jul 16 15:26:14 2026.
+Updating the floorplan ...
+<CMD> read_power_domain -cpf ../design/super_filter.cpf
+Loading CPF file ../design/super_filter.cpf ...
+INFO: processed 31 CPF commands in 111 lines from file ../design/super_filter.cpf, with 0 errors
+Checking CPF file ...
+CPF_RUNTIME: freeTimingGraph: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: clean_up_msv: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: commit_pg_nets: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: switchable_pg_nets: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: virtual_ports: cpu=0:00:00.00 real=0:00:00.00
+Total 0 new pin(s) connected to net 'VDD_AO'
+Total 0 new pin(s) connected to net 'VSS'
+INFO: restore power domain PD_external fence = 35.09 265.06 160.09 345.06
+INFO: restore power domain PD_ring fence = 35.09 145.0 160.09 225.0
+INFO: restore power domain PD_column fence = 24.94 14.5 169.94 114.5
+DC_wc DC_bc
+CPF_RUNTIME: commit_power_domain: cpu=0:00:00.01 real=0:00:00.00
+CPF_RUNTIME: assignSNetVoltages: cpu=0:00:00.01 real=0:00:00.00
+CPF_RUNTIME: define_low_power_cells: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: buildTimingGraph: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: applyDefaultGncRules: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: commit_global_connect: cpu=0:00:00.01 real=0:00:00.00
+Checking existing shifter/isolation cell for global net connection ...
+CPF_RUNTIME: GNC_connect_existing_iso_shifter: cpu=0:00:00.01 real=0:00:00.00
+CPF_RUNTIME: build_shifter_table: cpu=0:00:00.01 real=0:00:00.00
+CPF_RUNTIME: add_shifter_table: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: connectAlwaysOnBuf: cpu=0:00:00.00 real=0:00:00.00
+CPF_RUNTIME: commitEnbConn: cpu=0:00:00.00 real=0:00:00.00
+Cell 'RING_SWITCH' has been added to powerDomain PD_ring connection specification.
+Cell 'HEADER_SWITCH' has been added to powerDomain PD_column connection specification.
+CPF_RUNTIME: commit_pso -pgconn: cpu=0:00:00.01 real=0:00:00.00
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 1
+Total number of pulse generator cells: 0
+Total number of always on buffers: 1
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+No level shifter cell in libraries.
+<CMD> read_spef -rc_corner RC_wc_125 -decoupled ../design/postRouteOpt_RC_wc_125.spef.gz
+
+SPEF files for RC Corner RC_wc_125:
+Top-level spef file '../design/postRouteOpt_RC_wc_125.spef.gz'.
+Start spef parsing (MEM=2307.1).
+SPEF file ../design/postRouteOpt_RC_wc_125.spef.gz.
+Number of Resistors     : 43922
+Number of Ground Caps   : 33214
+Number of Coupling Caps : 0
+
+End spef parsing (MEM=2315.1 CPU=0:00:00.2 REAL=0:00:00.0).
+5 nets are missing in SPEF file. The names of these nets are saved in ./RC_wc_125.missing_nets.rpt.
+<CMD> set_rail_analysis_mode -method static -accuracy hd -analysis_view AV_wc_on -power_grid_library {  ../pgv_gen/techonly_pgv/techonly.cl  ../pgv_gen/stdcells_pgv/stdcells.cl  ../pgv_gen/macro_pgv/macros_pll.cl  } -enable_rlrp_analysis true -verbosity true -temperature 125
+AV_bc_off AV_bc_on AV_wc_off AV_wc_on
+**WARN: (VOLTUS-1007):	The distributed processing (DP) mode will be made obsolete in a future release and it is recommended to use the Extensively Parallel (XP) mode. The obsolete DP mode still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your scripts to use the set_rail_analysis_mode -enable_xp true..
+AV_bc_off AV_bc_on AV_wc_off AV_wc_on
+**WARN: (VOLTUS-1179):	Settings of all PG nets have been reset to default due to change in the analysis view using set_rail_analysis_mode. Re-run set_pg_nets to set threshold values based on design requirements.
+#set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+#set_pg_nets -net VSS -voltage 0.0 -threshold 0.09
+#set_rail_analysis_domain -name PD_external -pwrnets VDD_external  -gndnets VSS -threshold 0.10
+#set_pg_nets -net VDD_ring -voltage 0.9 -threshold 0.81
+#set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+#set_rail_analysis_domain -name PD_ring -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+#set_pg_nets -net VDD_column -voltage 0.9 -threshold 0.81
+#set_rail_analysis_domain -name PD_column -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+#set_rail_analysis_domain -name PD_AO -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+#set_rail_analysis_domain -name ALL -pwrnets {VDD_external VDD_AO}  -gndnets VSS -threshold 0.10
+<CMD> set_power_pads -reset
+<CMD> set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+<CMD> set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+<CMD> set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+<CMD> set_power_data -reset
+<CMD> set_power_data -format current {  static_power/static_VDD_AO.ptiavg  static_power/static_VDD_column.ptiavg  static_power/static_VDD_ring.ptiavg  static_power/static_VDD_external.ptiavg  static_power/static_VSS.ptiavg  }
+<CMD> analyze_rail -output ./static_rail -type domain ALL
+Both domain threshold and net threshold of associated nets have been specified for domain ALL. Net threshold will be used.
+
+
+Started Rail Analysis at 15:26:13 07/16/2026
+
+
+Multi-CPU Configuration:
+	#CPU: 1
+	Mode: local
+	Host: train15
+
+
+
+Running OCI  extraction for /home/idec/voltus_labs/lab/../design/super_filter.def.gz ...
+
+INFO: Ignoring filler cells during extraction.
+
+INFO: Ignoring decap cells during extraction.
+
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Extraction data found under work directory, data can be reused, skip extraction.
+
+Analyze Rail Settings:
+	Temp directory: /tmp/ssv_tmpdir_13448_EG8vGl
+	Output directory: ./static_rail
+	Run directory: ./static_rail/ALL_125C_avg_3/
+
+
+Invoking: "/tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd ./static_rail/ALL_125C_avg_3/voltus_rail_smg.VSS.cmd -l ./static_rail/ALL_125C_avg_3/voltus_rail_smg.VSS.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VSS:
+- NODE
+  Total node: 6650
+    Top Level grid node: 6610
+      Top level interface node: 3667
+    Missing interface node: 0
+    Cell internal node: 40
+- ELEM
+  Total element: 6993
+    Top Level grid element: 6943
+    Cell internal element: 50
+- INST
+  Instance logically connected: 2678
+    Tech: 4
+    StdCell: 2445
+    Macro:
+      Early: 228
+      IR: 1
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 3746
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=36.81MB/4296.44MB/2222.52MB)
+Invoking: "/tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd ./static_rail/ALL_125C_avg_3/voltus_rail_smg.VDD_external.cmd -l ./static_rail/ALL_125C_avg_3/voltus_rail_smg.VDD_external.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VDD_external:
+- NODE
+  Total node: 1088
+    Top Level grid node: 1088
+      Top level interface node: 480
+    Missing interface node: 0
+    Cell internal node: 0
+- ELEM
+  Total element: 1269
+    Top Level grid element: 1269
+    Cell internal element: 0
+- INST
+  Instance logically connected: 480
+    Tech: 0
+    StdCell: 480
+    Macro:
+      Early: 0
+      IR: 0
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 480
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=38.34MB/4296.44MB/2224.04MB)
+Invoking: "/tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd ./static_rail/ALL_125C_avg_3/voltus_rail_smg.VDD_AO.cmd -l ./static_rail/ALL_125C_avg_3/voltus_rail_smg.VDD_AO.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VDD_AO:
+- NODE
+  Total node: 7582
+    Top Level grid node: 6946
+      Top level interface node: 3647
+    Missing interface node: 0
+    Cell internal node: 636
+- ELEM
+  Total element: 9406
+    Top Level grid element: 7272
+    Cell internal element: 2134
+- INST
+  Instance logically connected: 2198
+    Tech: 4
+    StdCell: 1965
+    Macro:
+      Early: 228
+      IR: 1
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 3748
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=39.64MB/4296.44MB/2225.34MB)
+
+Begin Preparing Data for Rail Analysis
+
+Net VSS
+  Power Pin Location File: /home/idec/voltus_labs/lab/../design/super_filter_VSS.pp
+  # Voltage Source Added/Total (%): 1/1 (100.00%)
+
+  Power Database: static_power/static_VSS.ptiavg
+  # Current Taps Matched/Total (%): 2674/2674 (100.00%)
+  # Instances Matched: 2674
+
+Net VDD_external
+  Power Pin Location File: /home/idec/voltus_labs/lab/../design/super_filter_VDD_external.pp
+  # Voltage Source Added/Total (%): 1/1 (100.00%)
+
+  Power Database: static_power/static_VDD_external.ptiavg
+  # Current Taps Matched/Total (%): 480/480 (100.00%)
+  # Instances Matched: 480
+
+Net VDD_AO
+  Power Pin Location File: /home/idec/voltus_labs/lab/../design/super_filter_VDD_AO.pp
+  # Voltage Source Added/Total (%): 1/1 (100.00%)
+
+  Power Database: static_power/static_VDD_ring.ptiavg
+  # Current Taps Matched/Total (%): 630/630 (100.00%)
+  # Instances Matched: 630
+  Power Database: static_power/static_VDD_column.ptiavg
+  # Current Taps Matched/Total (%): 552/552 (100.00%)
+  # Instances Matched: 552
+  Power Database: static_power/static_VDD_AO.ptiavg
+  # Current Taps Matched/Total (%): 1240/1240 (100.00%)
+  # Instances Matched: 1240
+
+Begin PowerGrid Integrity Analysis
+
+
+Begin Redistribute Disconnected Cap
+Ended Redistribute Disconnected Cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=149.20MB/5707.10MB/2706.25MB)
+
+Ended PowerGrid Integrity Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=151.72MB/5707.10MB/2706.25MB)
+
+Ended Preparing Data for Rail Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=150.70MB/5707.10MB/2706.25MB)
+
+
+Begin Steady-State Analysis
+Ended Steady-State Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=160.65MB/5960.85MB/2706.25MB)
+
+
+Begin Report Generation
+
+
+Net VSS:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     METAL_7                        3           2          0          0
+1     VIA_6                          0           3          0          0
+2     METAL_6                      200         182          0          0
+3     VIA_5                          0         124          0          0
+4     METAL_5                      194         156          0          1
+5     VIA_4                          0          88          0          0
+6     METAL_4                      279         242          0          0
+7     VIA_3                          0         246          0          0
+8     METAL_3                      247          32          0          0
+9     VIA_2                          0         246          0          0
+10    METAL_2                      298          65          0          0
+11    VIA_1                          0         218          0          0
+12    METAL_1                     5426        5339       3579          0
+13    SOURCE_DRAIN                   3           0          3          0
+14    REDUCED                        0          50          0          0
+                            ----------  ----------  ---------  ---------
+15    Circuit total               6651        6993       3582          1
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=618.48MB/6218.06MB/2732.27MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=618.48MB/6218.06MB/2732.27MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0
+  Threshold: 0.09
+  Minimum, Average, Maximum IR Drop: 0.000V, 0.000V, 0.000V
+    Range 1(    0.000V  -      0.000V ):      6648 (100.00%)
+    Range 2(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 3(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 4(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 5(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 6(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 7(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 8(    0.000V  -      0.000V ):         0 (  0.00%)
+*** Note : 2 disconnected nodes are excluded from the report.
+    Layer with maximum IR Drop:  SOURCE_DRAIN
+      METAL_7: 0 [0 - 0]
+      METAL_6: 0 [0 - 0]
+      METAL_5: 0 [0 - 0]
+      METAL_4: 0 [0 - 0]
+      METAL_3: 0 [0 - 0]
+      METAL_2: 0 [0 - 0]
+      METAL_1: 0 [0 - 0]
+      SOURCE_DRAIN: 0 [0 - 0]
+  IR Report: ./static_rail/ALL_125C_avg_3/Reports/VSS/VSS.main.rpt
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VSS/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=660.55MB/6218.06MB/2774.34MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0
+  Threshold: 0.09
+  Minimum, Average, Maximum IR Drop: 0.000V, 0.000V, 0.000V
+    Range 1(  90.000mV  -    90.009mV ):         0 (  0.00%)
+    Range 2(  82.500mV  -    90.000mV ):         0 (  0.00%)
+    Range 3(  75.000mV  -    82.500mV ):         0 (  0.00%)
+    Range 4(  67.500mV  -    75.000mV ):         0 (  0.00%)
+    Range 5(  60.000mV  -    67.500mV ):         0 (  0.00%)
+    Range 6(  52.500mV  -    60.000mV ):         0 (  0.00%)
+    Range 7(  45.000mV  -    52.500mV ):         0 (  0.00%)
+    Range 8(  -1.000uV  -    45.000mV ):      6648 (100.00%)
+*** Note : 2 disconnected nodes are excluded from the report.
+    Layer with maximum IR Drop:  SOURCE_DRAIN
+      METAL_7: 0 [0 - 0]
+      METAL_6: 0 [0 - 0]
+      METAL_5: 0 [0 - 0]
+      METAL_4: 0 [0 - 0]
+      METAL_3: 0 [0 - 0]
+      METAL_2: 0 [0 - 0]
+      METAL_1: 0 [0 - 0]
+      SOURCE_DRAIN: 0 [0 - 0]
+  IR Report: ./static_rail/ALL_125C_avg_3/Reports/VSS/VSS.main.rpt
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VSS/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=662.35MB/6218.06MB/2776.14MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: 0.000A, 0.000A, 0.000A
+  Total Current: 0.000A
+    Range 1(  -1.000GA  -    -1.000mA ):         0 (  0.00%)
+    Range 2(  -1.000mA  -  -100.000uA ):         0 (  0.00%)
+    Range 3(-100.000uA  -   -10.000uA ):         0 (  0.00%)
+    Range 4( -10.000uA  -    -1.000uA ):         0 (  0.00%)
+    Range 5(  -1.000uA  -  -100.000nA ):         0 (  0.00%)
+    Range 6(-100.000nA  -   -10.000nA ):         0 (  0.00%)
+    Range 7( -10.000nA  -    -1.000nA ):         0 (  0.00%)
+    Range 8(  -1.000nA  -      0.000A ):      3582 (100.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VSS/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=662.35MB/6218.06MB/2776.14MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 0.000V, 0.000V, 0.000V
+    Range 1(  90.000mV  -    90.009mV ):         0 (  0.00%)
+    Range 2(  82.500mV  -    90.000mV ):         0 (  0.00%)
+    Range 3(  75.000mV  -    82.500mV ):         0 (  0.00%)
+    Range 4(  67.500mV  -    75.000mV ):         0 (  0.00%)
+    Range 5(  60.000mV  -    67.500mV ):         0 (  0.00%)
+    Range 6(  52.500mV  -    60.000mV ):         0 (  0.00%)
+    Range 7(  45.000mV  -    52.500mV ):         0 (  0.00%)
+    Range 8(  -1.000uV  -    45.000mV ):      3582 (100.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VSS/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=662.35MB/6218.06MB/2776.14MB)
+
+
+Begin Effective Instance Voltage Report Generation
+Ended Effective Instance Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=662.35MB/6218.06MB/2776.14MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: 0.000A, 0.000A, 0.000A
+  Total Current: 0.000A
+    Range 1(    0.000A  -      0.000A ):         1 (100.00%)
+    Range 2(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 3(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 4(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 5(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 6(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 7(    0.000A  -      0.000A ):         0 (  0.00%)
+    Range 8(    0.000A  -      0.000A ):         0 (  0.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VSS/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=664.35MB/6218.06MB/2778.14MB)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 0.000A, 0.000A
+    Range 1(  -1.000GA  -    -1.000mA ):         0 (  0.00%)
+    Range 2(  -1.000mA  -  -100.000uA ):         0 (  0.00%)
+    Range 3(-100.000uA  -   -10.000uA ):         0 (  0.00%)
+    Range 4( -10.000uA  -    -1.000uA ):         0 (  0.00%)
+    Range 5(  -1.000uA  -    -0.100uA ):         0 (  0.00%)
+    Range 6(  -0.100uA  -   -10.000nA ):         0 (  0.00%)
+    Range 7( -10.000nA  -    -1.000nA ):         0 (  0.00%)
+    Range 8(  -1.000nA  -      0.000A ):      6993 (100.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VSS/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=762.55MB/6218.06MB/2876.34MB)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 0.000V, 0.000V
+    Range 1(    0.000V  -      0.000V ):      6993 (100.00%)
+    Range 2(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 3(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 4(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 5(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 6(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 7(    0.000V  -      0.000V ):         0 (  0.00%)
+    Range 8(    0.000V  -      0.000V ):         0 (  0.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VSS/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=766.55MB/6218.06MB/2880.34MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=766.55MB/6218.06MB/2880.34MB)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=766.55MB/6218.06MB/2880.34MB)
+
+
+Begin Resistance of the Least Resistive Path Report Generation
+  Minimum, Average, Maximum Resistance of the Least Resistive Path: 5.489Ohm, 21.484Ohm, 36.556Ohm
+    Range 1(   32.673Ohm  -     36.560Ohm ):        54 (  2.02%)
+    Range 2(   28.789Ohm  -     32.673Ohm ):       280 ( 10.46%)
+    Range 3(   24.906Ohm  -     28.789Ohm ):       575 ( 21.47%)
+    Range 4(   21.022Ohm  -     24.906Ohm ):       648 ( 24.20%)
+    Range 5(   17.139Ohm  -     21.022Ohm ):       430 ( 16.06%)
+    Range 6(   13.256Ohm  -     17.139Ohm ):       284 ( 10.60%)
+    Range 7(    9.372Ohm  -     13.256Ohm ):       299 ( 11.17%)
+    Range 8(    5.488Ohm  -      9.372Ohm ):       108 (  4.03%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VSS/rlrp.gif
+Ended Resistance of the Least Resistive Path Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=778.55MB/6218.06MB/2892.34MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=778.55MB/6218.06MB/2892.34MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=778.55MB/6218.06MB/2892.34MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 0
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 2
+  # Weakly Connected Metal Segments: 9
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=778.55MB/6218.06MB/2892.34MB)
+
+
+
+Net VDD_external:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     METAL_6                      174         169          0          0
+1     VIA_5                          0         116          0          0
+2     METAL_5                      147         112          0          1
+3     VIA_4                          0          60          0          0
+4     METAL_4                       60          30          0          0
+5     VIA_3                          0          60          0          0
+6     METAL_3                       60          30          0          0
+7     VIA_2                          0          60          0          0
+8     METAL_2                       90          60          0          0
+9     VIA_1                          0          30          0          0
+10    METAL_1                      557         542        473          0
+                            ----------  ----------  ---------  ---------
+11    Circuit total               1089        1269        473          1
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=778.55MB/6218.06MB/2892.34MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=778.55MB/6218.06MB/2892.34MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0.9
+  Threshold: 0.81
+  Minimum, Average, Maximum IR Drop: 0.899V, 0.899V, 0.900V
+    Range 1(    0.899V  -      0.899V ):        30 (  2.76%)
+    Range 2(    0.899V  -      0.899V ):       345 ( 31.71%)
+    Range 3(    0.899V  -      0.899V ):       389 ( 35.75%)
+    Range 4(    0.899V  -      0.900V ):       233 ( 21.42%)
+    Range 5(    0.900V  -      0.900V ):        41 (  3.77%)
+    Range 6(    0.900V  -      0.900V ):        12 (  1.10%)
+    Range 7(    0.900V  -      0.900V ):        24 (  2.21%)
+    Range 8(    0.900V  -      0.900V ):        14 (  1.29%)
+    Layer with maximum IR Drop:  METAL_5
+      METAL_6: 0.00069493 [0.89929 - 0.89999]
+      METAL_5: 0.00070912 [0.89929 - 0.9]
+      METAL_4: 0.00032318 [0.89929 - 0.89961]
+      METAL_3: 0.00032264 [0.89928 - 0.89961]
+      METAL_2: 0.00032461 [0.89928 - 0.8996]
+      METAL_1: 0.00053918 [0.89906 - 0.8996]
+  IR Report: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/VDD_external.main.rpt
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=806.55MB/6218.06MB/2920.34MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0.9
+  Threshold: 0.81
+  Minimum, Average, Maximum IR Drop: 0.899V, 0.899V, 0.900V
+    Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+    Range 2(    0.810V  -      0.818V ):         0 (  0.00%)
+    Range 3(    0.818V  -      0.825V ):         0 (  0.00%)
+    Range 4(    0.825V  -      0.832V ):         0 (  0.00%)
+    Range 5(    0.832V  -      0.840V ):         0 (  0.00%)
+    Range 6(    0.840V  -      0.847V ):         0 (  0.00%)
+    Range 7(    0.847V  -      0.855V ):         0 (  0.00%)
+    Range 8(    0.855V  -      0.900V ):      1088 (100.00%)
+    Layer with maximum IR Drop:  METAL_5
+      METAL_6: 0.00069493 [0.89929 - 0.89999]
+      METAL_5: 0.00070912 [0.89929 - 0.9]
+      METAL_4: 0.00032318 [0.89929 - 0.89961]
+      METAL_3: 0.00032264 [0.89928 - 0.89961]
+      METAL_2: 0.00032461 [0.89928 - 0.8996]
+      METAL_1: 0.00053918 [0.89906 - 0.8996]
+  IR Report: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/VDD_external.main.rpt
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=808.55MB/6218.06MB/2922.34MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: 43.680nA, 1.042uA, 7.941uA
+  Total Current: 0.493mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):         0 (  0.00%)
+    Range 3(  10.000uA  -   100.000uA ):         0 (  0.00%)
+    Range 4(   1.000uA  -    10.000uA ):       199 ( 42.07%)
+    Range 5( 100.000nA  -     1.000uA ):       205 ( 43.34%)
+    Range 6(  10.000nA  -   100.000nA ):        69 ( 14.59%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):         0 (  0.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=808.55MB/6218.06MB/2922.34MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 0.899V, 0.899V, 0.900V
+    Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+    Range 2(    0.810V  -      0.817V ):         0 (  0.00%)
+    Range 3(    0.817V  -      0.825V ):         0 (  0.00%)
+    Range 4(    0.825V  -      0.832V ):         0 (  0.00%)
+    Range 5(    0.832V  -      0.840V ):         0 (  0.00%)
+    Range 6(    0.840V  -      0.847V ):         0 (  0.00%)
+    Range 7(    0.847V  -      0.855V ):         0 (  0.00%)
+    Range 8(    0.855V  -      0.900V ):       473 (100.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=808.55MB/6218.06MB/2922.34MB)
+
+
+Begin Effective Instance Voltage Report Generation
+
+ Avg EIV:
+  Minimum, Average, Maximum Effective Instance Voltage: 0.899V, 0.899V, 0.900V
+    Range 1(    0.899V  -      0.899V ):        22 (  4.58%)
+    Range 2(    0.899V  -      0.899V ):         4 (  0.83%)
+    Range 3(    0.899V  -      0.899V ):       152 ( 31.67%)
+    Range 4(    0.899V  -      0.899V ):       127 ( 26.46%)
+    Range 5(    0.899V  -      0.899V ):        99 ( 20.62%)
+    Range 6(    0.899V  -      0.899V ):        54 ( 11.25%)
+    Range 7(    0.899V  -      0.900V ):        16 (  3.33%)
+    Range 8(    0.900V  -      0.900V ):         6 (  1.25%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external_VSS.avg_div.gif
+  GIF Limit plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external_VSS.avg_limit_div.gif
+  **** Note: Histogram and gif file are generated based on elapsed EIV results.
+Ended Effective Instance Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=824.55MB/6218.06MB/2938.34MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: -0.493mA, -0.493mA, -0.493mA
+  Total Current: -0.493mA
+    Range 1(  -0.493mA  -    -0.493mA ):         1 (100.00%)
+    Range 2(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 3(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 4(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 5(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 6(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 7(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+    Range 8(  -0.493mA  -    -0.493mA ):         0 (  0.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=824.55MB/6218.06MB/2938.34MB)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 13.288uA, 0.570mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):        34 (  2.68%)
+    Range 3(  10.000uA  -   100.000uA ):       334 ( 26.32%)
+    Range 4(   1.000uA  -    10.000uA ):       520 ( 40.98%)
+    Range 5(   0.100uA  -     1.000uA ):        63 (  4.96%)
+    Range 6(  10.000nA  -     0.100uA ):         0 (  0.00%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):       318 ( 25.06%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 5.726uV, 0.287mV
+    Range 1(   0.251mV  -     0.287mV ):         2 (  0.16%)
+    Range 2(   0.215mV  -     0.251mV ):         0 (  0.00%)
+    Range 3(   0.179mV  -     0.215mV ):         3 (  0.24%)
+    Range 4(   0.143mV  -     0.179mV ):         0 (  0.00%)
+    Range 5(   0.107mV  -     0.143mV ):         3 (  0.24%)
+    Range 6(  71.660uV  -     0.107mV ):         1 (  0.08%)
+    Range 7(  35.830uV  -    71.660uV ):        17 (  1.34%)
+    Range 8(    0.000V  -    35.830uV ):      1243 ( 97.95%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Resistance of the Least Resistive Path Report Generation
+  Minimum, Average, Maximum Resistance of the Least Resistive Path: 4.937Ohm, 14.185Ohm, 21.601Ohm
+    Range 1(   19.518Ohm  -     21.603Ohm ):        46 (  9.58%)
+    Range 2(   17.435Ohm  -     19.518Ohm ):        81 ( 16.88%)
+    Range 3(   15.352Ohm  -     17.435Ohm ):        85 ( 17.71%)
+    Range 4(   13.269Ohm  -     15.352Ohm ):        72 ( 15.00%)
+    Range 5(   11.186Ohm  -     13.269Ohm ):        74 ( 15.42%)
+    Range 6(    9.103Ohm  -     11.186Ohm ):        64 ( 13.33%)
+    Range 7(    7.020Ohm  -      9.103Ohm ):        35 (  7.29%)
+    Range 8(    4.936Ohm  -      7.020Ohm ):        23 (  4.79%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_external/rlrp.gif
+Ended Resistance of the Least Resistive Path Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 0
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 0
+  # Weakly Connected Metal Segments: 5
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+
+Net VDD_AO:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     METAL_6                      185         171          0          0
+1     VIA_5                          0         116          0          0
+2     METAL_5                      171         126          0          1
+3     VIA_4                          0         108          0          0
+4     METAL_4                      331         282          0          0
+5     VIA_3                          0         295          0          0
+6     METAL_3                      355          72          0          0
+7     VIA_2                          0         355          0          0
+8     METAL_2                      419          90          0          0
+9     VIA_1                          0         314          0          0
+10    METAL_1                     5572        5343       3564          0
+11    SOURCE_DRAIN                  93           0         53          0
+12    REDUCED                      456        2134          0          0
+                            ----------  ----------  ---------  ---------
+13    Circuit total               7583        9406       3617          1
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0.9
+  Threshold: 0.81
+  Minimum, Average, Maximum IR Drop: 0.891V, 0.893V, 0.900V
+    Range 1(    0.891V  -      0.892V ):      3823 ( 50.44%)
+    Range 2(    0.892V  -      0.894V ):      3248 ( 42.85%)
+    Range 3(    0.894V  -      0.895V ):       391 (  5.16%)
+    Range 4(    0.895V  -      0.896V ):        32 (  0.42%)
+    Range 5(    0.896V  -      0.897V ):        36 (  0.47%)
+    Range 6(    0.897V  -      0.898V ):        18 (  0.24%)
+    Range 7(    0.898V  -      0.899V ):        15 (  0.20%)
+    Range 8(    0.899V  -      0.900V ):        17 (  0.22%)
+*** Note : 2 disconnected nodes are excluded from the report.
+    Layer with maximum IR Drop:  METAL_5
+      METAL_6: 0.0080155 [0.89195 - 0.89997]
+      METAL_5: 0.0080515 [0.89195 - 0.9]
+      METAL_4: 0.0069844 [0.8919 - 0.89888]
+      METAL_3: 0.0067711 [0.89189 - 0.89866]
+      METAL_2: 0.0067292 [0.89188 - 0.89861]
+      METAL_1: 0.0072117 [0.89135 - 0.89856]
+      SOURCE_DRAIN: 7.4923e-05 [0.89255 - 0.89263]
+  IR Report: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/VDD_AO.main.rpt
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0.9
+  Threshold: 0.81
+  Minimum, Average, Maximum IR Drop: 0.891V, 0.893V, 0.900V
+    Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+    Range 2(    0.810V  -      0.818V ):         0 (  0.00%)
+    Range 3(    0.818V  -      0.825V ):         0 (  0.00%)
+    Range 4(    0.825V  -      0.832V ):         0 (  0.00%)
+    Range 5(    0.832V  -      0.840V ):         0 (  0.00%)
+    Range 6(    0.840V  -      0.847V ):         0 (  0.00%)
+    Range 7(    0.847V  -      0.855V ):         0 (  0.00%)
+    Range 8(    0.855V  -      0.900V ):      7580 (100.00%)
+*** Note : 2 disconnected nodes are excluded from the report.
+    Layer with maximum IR Drop:  METAL_5
+      METAL_6: 0.0080155 [0.89195 - 0.89997]
+      METAL_5: 0.0080515 [0.89195 - 0.9]
+      METAL_4: 0.0069844 [0.8919 - 0.89888]
+      METAL_3: 0.0067711 [0.89189 - 0.89866]
+      METAL_2: 0.0067292 [0.89188 - 0.89861]
+      METAL_1: 0.0072117 [0.89135 - 0.89856]
+      SOURCE_DRAIN: 7.4923e-05 [0.89255 - 0.89263]
+  IR Report: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/VDD_AO.main.rpt
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: 0.000A, 0.661uA, 21.877uA
+  Total Current: 2.389mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):         0 (  0.00%)
+    Range 3(  10.000uA  -   100.000uA ):         6 (  0.17%)
+    Range 4(   1.000uA  -    10.000uA ):       963 ( 26.62%)
+    Range 5( 100.000nA  -     1.000uA ):       894 ( 24.72%)
+    Range 6(  10.000nA  -   100.000nA ):       340 (  9.40%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):      1414 ( 39.09%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 0.891V, 0.892V, 0.894V
+    Range 1(    0.810V  -      0.810V ):         0 (  0.00%)
+    Range 2(    0.810V  -      0.817V ):         0 (  0.00%)
+    Range 3(    0.817V  -      0.825V ):         0 (  0.00%)
+    Range 4(    0.825V  -      0.832V ):         0 (  0.00%)
+    Range 5(    0.832V  -      0.840V ):         0 (  0.00%)
+    Range 6(    0.840V  -      0.847V ):         0 (  0.00%)
+    Range 7(    0.847V  -      0.855V ):         0 (  0.00%)
+    Range 8(    0.855V  -      0.900V ):      3617 (100.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Effective Instance Voltage Report Generation
+
+ Avg EIV:
+  Minimum, Average, Maximum Effective Instance Voltage: 0.891V, 0.892V, 0.894V
+    Range 1(    0.891V  -      0.892V ):        36 (  1.64%)
+    Range 2(    0.892V  -      0.892V ):       396 ( 18.02%)
+    Range 3(    0.892V  -      0.892V ):       531 ( 24.16%)
+    Range 4(    0.892V  -      0.893V ):       520 ( 23.66%)
+    Range 5(    0.893V  -      0.893V ):        68 (  3.09%)
+    Range 6(    0.893V  -      0.893V ):       345 ( 15.70%)
+    Range 7(    0.893V  -      0.893V ):       250 ( 11.37%)
+    Range 8(    0.893V  -      0.894V ):        52 (  2.37%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO_VSS.avg_div.gif
+  GIF Limit plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO_VSS.avg_limit_div.gif
+  **** Note: Histogram and gif file are generated based on elapsed EIV results.
+Ended Effective Instance Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: -2.389mA, -2.389mA, -2.389mA
+  Total Current: -2.389mA
+    Range 1(  -2.389mA  -    -2.389mA ):         1 (100.00%)
+    Range 2(  -2.389mA  -    -2.389mA ):         0 (  0.00%)
+    Range 3(  -2.389mA  -    -2.389mA ):         0 (  0.00%)
+    Range 4(  -2.389mA  -    -2.389mA ):         0 (  0.00%)
+    Range 5(  -2.389mA  -    -2.389mA ):         0 (  0.00%)
+    Range 6(  -2.389mA  -    -2.389mA ):         0 (  0.00%)
+    Range 7(  -2.389mA  -    -2.389mA ):         0 (  0.00%)
+    Range 8(  -2.389mA  -    -2.389mA ):         0 (  0.00%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=861.40MB/6218.06MB/2975.18MB)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 12.281uA, 1.867mA
+    Range 1(   1.000mA  -     1.000GA ):         7 (  0.07%)
+    Range 2( 100.000uA  -     1.000mA ):       258 (  2.74%)
+    Range 3(  10.000uA  -   100.000uA ):      1361 ( 14.47%)
+    Range 4(   1.000uA  -    10.000uA ):      2652 ( 28.19%)
+    Range 5(   0.100uA  -     1.000uA ):      1047 ( 11.13%)
+    Range 6(  10.000nA  -     0.100uA ):        98 (  1.04%)
+    Range 7(   1.000nA  -    10.000nA ):        32 (  0.34%)
+    Range 8(    0.000A  -     1.000nA ):      3951 ( 42.01%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 15.691uV, 5.652mV
+    Range 1(   4.946mV  -     5.653mV ):         1 (  0.01%)
+    Range 2(   4.239mV  -     4.946mV ):         0 (  0.00%)
+    Range 3(   3.533mV  -     4.239mV ):         0 (  0.00%)
+    Range 4(   2.826mV  -     3.533mV ):         1 (  0.01%)
+    Range 5(   2.120mV  -     2.826mV ):         1 (  0.01%)
+    Range 6(   1.413mV  -     2.120mV ):         2 (  0.02%)
+    Range 7(   0.707mV  -     1.413mV ):        25 (  0.27%)
+    Range 8(    0.000V  -     0.707mV ):      9376 ( 99.68%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  Minimum, Average, Maximum Power Gate I/Idsat: 0.133u, 1.556m, 6.493m
+    Range 1(    1.000  -      1.000 ):         0 (  0.00%)
+    Range 2(   5.566m  -     6.493m ):         4 (  1.75%)
+    Range 3(   4.638m  -     5.566m ):         0 (  0.00%)
+    Range 4(   3.711m  -     4.638m ):         2 (  0.88%)
+    Range 5(   2.783m  -     3.711m ):        13 (  5.70%)
+    Range 6(   1.855m  -     2.783m ):        68 ( 29.82%)
+    Range 7(   0.928m  -     1.855m ):        60 ( 26.32%)
+    Range 8(   0.133u  -     0.928m ):        81 ( 35.53%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/pi.gif
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+
+Begin Power Gate Voltage Report Generation
+  Minimum, Average, Maximum Power Gate Voltage: 26.802nV, 0.313mV, 1.304mV
+    Range 1(   1.141mV  -     1.304mV ):         4 (  1.75%)
+    Range 2(   0.978mV  -     1.141mV ):         0 (  0.00%)
+    Range 3(   0.815mV  -     0.978mV ):         0 (  0.00%)
+    Range 4(   0.652mV  -     0.815mV ):         2 (  0.88%)
+    Range 5(   0.489mV  -     0.652mV ):        44 ( 19.30%)
+    Range 6(   0.326mV  -     0.489mV ):        70 ( 30.70%)
+    Range 7(   0.163mV  -     0.326mV ):        32 ( 14.04%)
+    Range 8(  26.800nV  -     0.163mV ):        76 ( 33.33%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/pv.gif
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+
+Begin Resistance of the Least Resistive Path Report Generation
+  Minimum, Average, Maximum Resistance of the Least Resistive Path: 13.232Ohm, 63.610Ohm, 109.886Ohm
+    Range 1(   97.804Ohm  -    109.897Ohm ):       587 ( 26.71%)
+    Range 2(   85.722Ohm  -     97.804Ohm ):       582 ( 26.48%)
+    Range 3(   73.640Ohm  -     85.722Ohm ):        17 (  0.77%)
+    Range 4(   61.559Ohm  -     73.640Ohm ):         0 (  0.00%)
+    Range 5(   49.477Ohm  -     61.559Ohm ):         0 (  0.00%)
+    Range 6(   37.395Ohm  -     49.477Ohm ):         0 (  0.00%)
+    Range 7(   25.313Ohm  -     37.395Ohm ):       330 ( 15.01%)
+    Range 8(   13.230Ohm  -     25.313Ohm ):       682 ( 31.03%)
+  GIF plot: ./static_rail/ALL_125C_avg_3/Reports/VDD_AO/rlrp.gif
+Ended Resistance of the Least Resistive Path Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 0
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 2
+  # Weakly Connected Metal Segments: 55
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+Ended Report Generation: (cpu=0:00:08, real=0:00:08, mem(process/total/peak)=863.40MB/6218.06MB/2977.18MB)
+
+
+Rail Analysis Statistics:
+Warning messages:      0
+Error messages:        0
+
+Rail Analysis completed successfully.
+
+Finished Rail Analysis at 15:26:24 07/16/2026 (cpu=0:00:10, real=0:00:11, peak mem=2977.18MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:22, real=0:00:35, mem=2977.18MB)
+<CMD> read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin Initializing Design.
+
+No Nets are Specified, will Load All the Nets Automatically.
+Nets Number: 3.
+Icf Flow Enabled   :  0
+Loading CellIdMap Sucessfully.
+is multi-die design:  0
+start creating net:VDD_AO  die: 
+start creating net:VDD_external  die: 
+start creating net:VSS  die: 
+
+Ended Initializing Design.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2636.47MB/5225.19MB/2977.18MB)
+
+
+Begin Building Rail DB.
+
+
+7583 Nodes Loaded for VDD_AO.
+9406 Elements Loaded for VDD_AO.
+
+
+1089 Nodes Loaded for VDD_external.
+1269 Elements Loaded for VDD_external.
+
+
+6651 Nodes Loaded for VSS.
+6993 Elements Loaded for VSS.
+
+
+Total Nodes Number: 15321.
+Total Elements Number: 17668.
+
+
+Ended Building Rail DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2638.77MB/5225.19MB/2977.18MB)
+
+
+Begin Building Instance DB
+
+Loading Instances from PGDB.
+
+2198 Instances Loaded for VDD_AO.
+
+
+480 Instances Loaded for VDD_external.
+
+
+2678 Instances Loaded for VSS.
+
+
+Total Instances Number: 2678.
+
+Begin Building Pin Map.
+
+Pin Name List: 6 Pins Loaded.
+
+
+End Building Pin Map.
+
+Ended Building Instance DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2639.56MB/5225.19MB/2977.18MB)
+
+
+Begin Loading Plots in Multi-Thread Mode
+
+Begin Initializing ir Plot
+Ended Initializing ir Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2639.80MB/5225.19MB/2977.18MB)
+Ended Initializing ir Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Initializing rc Plot
+Ended Initializing rc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2639.80MB/5225.19MB/2977.18MB)
+Ended Initializing rc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Initializing tc Plot
+Ended Initializing tc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2639.80MB/5225.19MB/2977.18MB)
+Ended Initializing tc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Initializing cap Plot
+Ended Initializing cap Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2639.87MB/5225.19MB/2977.18MB)
+Ended Initializing cap Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Initializing Voltage Source Vu and Vc Plots
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2639.87MB/5225.19MB/2977.18MB)
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Initializing unc Plot
+Ended Initializing unc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2639.87MB/5225.19MB/2977.18MB)
+Ended Initializing unc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Initializing ivdn Plot.
+
+Begin Initializing ivdd Plot.
+
+Begin Initializing ipc Plot.
+
+Begin Initializing ipceiv Plot.
+
+Begin Initializing Rlrp Path.
+Ended Initializing Rlrp Path.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2639.87MB/5225.19MB/2977.18MB)
+Ended Initializing Rlrp Path.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Initializing piand pv Plots.
+
+Begin Initializing thermal Plot.
+
+Begin Loading ir Plot for VDD_AO.
+15321 Nodes of ir Loaded for VDD_AO
+Ended Loading ir Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading ir Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading ir Plot for VDD_external.
+15321 Nodes of ir Loaded for VDD_external
+Ended Loading ir Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading ir Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading ir Plot for VSS.
+15321 Nodes of ir Loaded for VSS
+Ended Loading ir Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading ir Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading rc Plot for VDD_AO.
+0 Elements of rc Loaded for VDD_AO
+Ended Loading rc Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading rc Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading rc Plot for VDD_external.
+0 Elements of rc Loaded for VDD_external
+Ended Loading rc Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading rc Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading rc Plot for VSS.
+0 Elements of rc Loaded for VSS
+Ended Loading rc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading rc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading tc Plot for VDD_AO.
+3618 Nodes of tc Loaded for VDD_AO
+Ended Loading tc Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading tc Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading tc Plot for VDD_external.
+474 Nodes of tc Loaded for VDD_external
+Ended Loading tc Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading tc Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading tc Plot for VSS.
+3583 Nodes of tc Loaded for VSS
+Ended Loading tc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading tc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading cap Plot for VDD_AO.
+7583 Nodes of cap Loaded for VDD_AO
+Ended Loading cap Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading cap Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading cap Plot for VDD_external.
+1089 Nodes of cap Loaded for VDD_external
+Ended Loading cap Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading cap Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading cap Plot for VSS.
+6651 Nodes of cap Loaded for VSS
+Ended Loading cap Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)Ended Loading cap Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading Voltage Source, Vu and Vc for All Nets.
+1 Nodes of vsrcs Loaded for VDD_AO
+1 Nodes of vc Loaded for VDD_AO
+1 Nodes of vsrcs Loaded for VDD_external
+1 Nodes of vc Loaded for VDD_external
+1 Nodes of vsrcs Loaded for VSS
+1 Nodes of vc Loaded for VSS
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading unc for All Nets.
+2 Nodes of unc Loaded for VDD_AO
+0 Nodes of unc Loaded for VDD_external
+2 Nodes of unc Loaded for VSS
+Ended Loading unc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)
+
+Ended Loading unc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+
+Begin Initializing InstPeak DB.
+
+0 Instances Loaded by Names without CellIDMap for Instance Peak Current.
+
+Ended Initializing InstPeak DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.75MB/5225.19MB/2977.18MB)
+
+Ended Initializing InstPeak DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Initializing IVDN DB.
+
+0 Instances Loaded by Names without CellIDMap for IVDN.
+
+Ended Initializing IVDN DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.03MB/5225.19MB/2977.18MB)
+
+Ended Initializing IVDN DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+2678 Instance Based Instances Voltage Net Loaded for VSS (Worst, timing)
+2678 Instance Based Instances Voltage Net Loaded for VSS (Avg, timing)
+2678 Instance Based Instances Voltage Net Loaded for VSS (Worst, whole)
+2678 Instance Based Instances Voltage Net Loaded for VSS (Avg, whole)
+480 Instance Based Instances Voltage Net Loaded for VDD_external (Worst, timing)
+480 Instance Based Instances Voltage Net Loaded for VDD_external (Avg, timing)
+480 Instance Based Instances Voltage Net Loaded for VDD_external (Worst, whole)
+480 Instance Based Instances Voltage Net Loaded for VDD_external (Avg, whole)
+2198 Instance Based Instances Voltage Net Loaded for VDD_AO (Worst, timing)
+2198 Instance Based Instances Voltage Net Loaded for VDD_AO (Avg, timing)
+2198 Instance Based Instances Voltage Net Loaded for VDD_AO (Worst, whole)
+2198 Instance Based Instances Voltage Net Loaded for VDD_AO (Avg, whole)
+
+
+
+
+Begin Initializing IVDD DB.
+
+0 Instances Loaded by Names without CellIDMap for IVDD.
+
+Ended Initializing IVDD DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.73MB/5225.19MB/2977.18MB)
+
+Ended Initializing IVDD DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (Worst, timing)
+480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (Avg, timing)
+480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (WorstAvg, timing)
+480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (Worst, whole)
+480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (Avg, whole)
+2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (Worst, timing)
+2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (Avg, timing)
+2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (WorstAvg, timing)
+2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (Worst, whole)
+2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (Avg, whole)
+Ended Loading ivdd and ivdn for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.75MB/5225.19MB/2977.18MB)
+Ended Loading ivdd and ivdn for All Nets.: (cpu=00:00:00:001, real=00:00:00:001, pid=13448, tid=14131)
+
+[Warning] Can not get instance peak current and instance switch data under path: static_rail/ALL_125C_avg_1/Reports/ResultDB/info.json
+[Error] No IVDD Nets Pairs for creating Mcyc.
+Begin Loading EIV Window instance switch and peak current for All Nets.
+Begin Initializing McycDB.
+
+
+
+
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2640.75MB/5225.19MB/2977.18MB)
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+VDD_AO RLRP Binary File Available.
+2198 Instance Based RLRP Instances Loaded for VDD_AO.
+2678 DB Instances Loaded for VDD_AO.
+2198 RLRP Values Loaded from Binary Report for VDD_AO.
+0 RLRP Values Missed from Binary Report for VDD_AO.
+Min: 13.231585 Max: 109.885757 for VDD_AO.
+Ended Loading Instance Rlrp for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.00MB/5225.19MB/2977.18MB)
+Ended Loading Instance Rlrp for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+VDD_external RLRP Binary File Available.
+480 Instance Based RLRP Instances Loaded for VDD_external.
+2678 DB Instances Loaded for VDD_external.
+480 RLRP Values Loaded from Binary Report for VDD_external.
+0 RLRP Values Missed from Binary Report for VDD_external.
+Min: 4.936705 Max: 21.601063 for VDD_external.
+Ended Loading Instance Rlrp for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.07MB/5225.19MB/2977.18MB)
+Ended Loading Instance Rlrp for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+VSS RLRP Binary File Available.
+2678 Instance Based RLRP Instances Loaded for VSS.
+2678 DB Instances Loaded for VSS.
+2678 RLRP Values Loaded from Binary Report for VSS.
+0 RLRP Values Missed from Binary Report for VSS.
+Min: 5.488943 Max: 36.555927 for VSS.
+Ended Loading Instance Rlrp for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.07MB/5225.19MB/2977.18MB)
+Ended Loading Instance Rlrp for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading Rlrp Path for VDD_AO.
+7582 Nodes of Rlrp Path Loaded for VDD_AO.Ended Loading Rlrp Path for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.07MB/5225.19MB/2977.18MB)Ended Loading Rlrp Path for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading Rlrp Path for VDD_external.
+1088 Nodes of Rlrp Path Loaded for VDD_external.Ended Loading Rlrp Path for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.07MB/5225.19MB/2977.18MB)Ended Loading Rlrp Path for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading Rlrp Path for VSS.
+6650 Nodes of Rlrp Path Loaded for VSS.Ended Loading Rlrp Path for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.07MB/5225.19MB/2977.18MB)Ended Loading Rlrp Path for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Begin Loading Instance Pi Pv for All Nets.
+228 PiPv Loaded for VDD_AO.
+Begin Loading Instance Pi Pv for All Nets.
+Ended Loading Instance Pi Pv for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+Thermal file not found, so no thermal data
+Ended Loading ir Plot percentage data.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14131)
+
+
+Ended Loading Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Begin Initializing Node Based Data Query
+
+
+Ended Initializing Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Build Node Based Data Query
+
+
+Ended Build Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Set Query for ir
+
+
+Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Initializing Element Based Data Query
+
+
+Ended Initializing Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Build Element Based Data Query
+
+
+Ended Build Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Set Query for rc
+
+
+Ended Set Query for rc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Set Query for res
+
+
+Ended Set Query for res: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Initializing Sparse Node Based Data Query
+
+
+Begin Set Query for vc
+
+
+Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Set Query for tc
+
+
+Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Set Query for unc
+
+
+Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Set Query for cap
+
+
+Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2641.25MB/5225.19MB/2977.18MB)
+
+
+Begin Preparing Data for Renders
+
+Instances Number: 2678.
+Instances Number: 2678.
+Set InstDB to Path Render
+Set RailDB to Path Render
+Set Rail Data to Path Render
+Set IR Data to Path Render
+
+Begin Generating Image cache for plots
+
+
+Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2757.81MB/5326.19MB/2977.18MB)
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2757.81MB/5326.19MB/2977.18MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2757.81MB/5326.19MB/2977.18MB)
+
+<CMD> set_power_rail_display -plot ir
+<CMD> set_power_rail_display -plot tc
+<CMD> set_power_rail_display -plot pv
+<CMD> set_power_rail_display -plot pi
+<CMD_INTERNAL> fit
+<CMD> set_power_rail_display -plot ir
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+<CMD> ::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1 -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+avg best bestslidingavg worst worstavg worstslidingavg 
+timing whole 
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Begin Set Query for ir
+
+
+Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Begin Set Query for rc
+
+
+Ended Set Query for rc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Begin Set Query for res
+
+
+Ended Set Query for res: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Begin Set Query for vc
+
+
+Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Begin Set Query for tc
+
+
+Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Begin Set Query for unc
+
+
+Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Begin Set Query for cap
+
+
+Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Begin Preparing Data for Renders
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2835.12MB/5405.44MB/2977.18MB)
+
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+<CMD> set_power_rail_display -range_min 0 -range_max 8.653820037839999 -advance_mode false
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -range_min 0 -range_max 8.653820037839999 -advance_mode false
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot ivdn
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets VDD_AO -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+<CMD> set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets {VDD_external VSS} -node_size 1 -vsrc_size 1
+Instances Number: 2678.
+<CMD> set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets VDD_AO -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+<CMD> set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets {VDD_external VSS} -node_size 1 -vsrc_size 1
+<CMD> set_power_rail_display -plot ivdd
+Instances Number: 2678.
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets {VDD_AO VSS} -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+Instances Number: 2678.
+<CMD> set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets VDD_external -node_size 1 -vsrc_size 1
+<CMD> set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets {VDD_AO VSS} -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+<CMD> set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets VDD_external -node_size 1 -vsrc_size 1
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+<CMD_INTERNAL> zoomBox 75.53050 -31.71150 315.34650 294.89500
+<CMD_INTERNAL> zoomBox 97.79900 -20.68000 301.64250 256.93550
+<CMD> selectInst AO2/add_94_37_I2/g692
+<CMD> deselectAll
+<CMD> selectInst AO2/SUM_reg_2_12
+<CMD_INTERNAL> zoomBox 87.11000 -46.30600 326.92600 280.30050
+<CMD_INTERNAL> zoomBox 74.53500 -76.45450 356.67150 307.78850
+<CMD> set_power_rail_display -range_min 0.429213047028 -range_max 10 -advance_mode false
+Instances Number: 2678.
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD_INTERNAL> zoomBox 57.55950 -109.74200 389.48450 342.30850
+<CMD> pan -49.31450 -156.55350
+<CMD> set_power_rail_display -range_min 0.429213047028 -range_max 25.107 -advance_mode false
+Instances Number: 2678.
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -range_min 0.429213047028 -range_max 25.107 -advance_mode false
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD_INTERNAL> zoomBox 39.44550 -69.21550 321.58200 315.02750
+<CMD_INTERNAL> zoomBox 66.04700 -44.06500 305.86300 282.54150
+<CMD_INTERNAL> zoomBox 107.75050 -5.15000 281.01800 230.82350
+<CMD_INTERNAL> zoomBox 124.03750 10.04750 271.31500 210.62550
+<CMD> deselectAll
+<CMD> selectInst AO1/FILLER_PD_AO_impl0_1422
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+<CMD_INTERNAL> zoomBox 175.66200 54.56550 252.54200 159.26850
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+<CMD_INTERNAL> zoomBox 202.61050 77.80350 242.74250 132.45950
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+<CMD> deselectAll
+<CMD> selectWire 228.8850 103.0250 229.0250 108.5300 2 VSS
+<CMD> deselectAll
+<CMD> selectWire 228.8850 103.0250 229.0250 108.5300 2 VSS
+<CMD> deselectAll
+<CMD> selectInst AO1/FILLER_PD_AO_impl0_1422
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+<CMD> deselectAll
+<CMD> selectInst AO1/FILLER_PD_AO_impl0_1422
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+<CMD_INTERNAL> zoomBox 215.28900 91.90700 236.23850 120.43850
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+<CMD_INTERNAL> zoomBox 222.99100 100.47450 232.28700 113.13500
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+AO1/FILLER_PD_AO_impl0_1422 does not constain any power or rail data
+<CMD> deselectAll
+<CMD> selectWire 228.8850 103.0250 229.0250 108.5300 2 VSS
+<CMD_INTERNAL> zoomBox 220.02700 97.53550 232.89350 115.05850
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 213.66050 91.21850 234.61250 119.75300
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 203.50000 81.12550 237.61750 127.59050
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 179.63700 57.32200 244.99650 146.33550
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 204.51150 73.56750 238.62950 120.03300
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 215.01800 80.41300 235.97100 108.94900
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD> deselectAll
+<CMD> selectInst AO2/FILLER_PD_AO_impl0_859
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+<CMD> deselectAll
+<CMD> selectInst AO2/FILLER_PD_AO_impl0_859
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+<CMD_INTERNAL> zoomBox 223.23950 86.13450 234.17800 101.03150
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+<CMD> deselectAll
+<CMD> selectInst AO2/FILLER_PD_AO_impl0_859
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+<CMD> deselectAll
+<CMD> selectInst AO2/FILLER_PD_AO_impl0_859
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+AO2/FILLER_PD_AO_impl0_859 does not constain any power or rail data
+<CMD> deselectAll
+<CMD> selectWire 232.6550 91.1350 232.7950 92.8700 2 VSS
+<CMD_INTERNAL> zoomBox 216.01650 77.18350 236.97150 105.72250
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 202.27150 60.18350 242.41550 114.85600
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 184.35000 38.08200 249.71850 127.10750
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 155.59350 3.10550 262.03600 148.07000
+<CMD_INTERNAL> zoomBox 109.36350 -52.93400 282.68750 183.11700
+<CMD_INTERNAL> zoomBox 92.70050 -78.74350 296.61150 198.96400
+<CMD_INTERNAL> zoomBox 73.16600 -109.10750 313.06150 217.60750
+<CMD> pan -99.15650 -52.50100
+<CMD_INTERNAL> zoomBox -10.78450 66.36150 162.54000 302.41300
+<CMD_INTERNAL> zoomBox -4.79250 84.28800 142.53350 284.93200
+<CMD_INTERNAL> zoomBox 10.32500 123.13800 100.80200 246.35900
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 19.96750 146.34600 75.53200 222.01950
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 25.92950 160.47600 60.05350 206.94950
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 29.89250 168.92800 50.84900 197.46900
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 30.83850 170.94600 48.65150 195.20550
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 32.91950 175.34450 43.85950 190.24400
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 33.83850 177.28700 41.74300 188.05250
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD> deselectAll
+<CMD> selectWire 35.7450 180.1650 35.8850 186.8300 2 VSS
+<CMD_INTERNAL> zoomBox 32.09500 173.44950 44.96650 190.97900
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 29.26000 167.24050 50.21950 195.78550
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 24.64400 157.13100 58.77350 203.61200
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 13.75000 133.19950 79.13250 222.24400
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox -7.00500 87.35600 118.24750 257.93800
+<CMD_INTERNAL> zoomBox -14.66750 70.43100 132.68850 271.11600
+<CMD_INTERNAL> zoomBox -23.68200 50.51950 149.67800 286.61950
+<CMD> pan 41.60650 163.02800
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+Instance Rendering From PGDB.
+<CMD_INTERNAL> zoomBox 5.93200 78.07650 245.87700 404.85850
+<CMD_INTERNAL> zoomBox -33.03300 -235.36200 507.74350 501.12400
+<CMD_INTERNAL> zoomBox -18.66400 -166.91500 440.99600 459.09800
+<CMD> ::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1/VDD_AO -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+<CMD> set_power_rail_display -plot ivdd -reset_color_scale
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot ivdd -reset_color_scale
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> ::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1/VDD_AO -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+<CMD> set_power_rail_display -plot ivdd -reset_color_scale
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -plot ivdd -reset_color_scale
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> ::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1/VDD_AO -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+<CMD> ::read_power_rail_results -reset
+<CMD> ::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1/VDD_AO -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+avg best bestslidingavg worst worstavg worstslidingavg 
+timing whole 
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin Initializing Design.
+
+No Nets are Specified, will Load All the Nets Automatically.
+Nets Number: 1.
+Icf Flow Enabled   :  0
+Loading CellIdMap Sucessfully.
+is multi-die design:  0
+start creating net:VDD_AO  die: 
+
+Ended Initializing Design.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2729.56MB/5403.84MB/2977.18MB)
+
+
+Begin Building Rail DB.
+
+
+7583 Nodes Loaded for VDD_AO.
+9406 Elements Loaded for VDD_AO.
+
+
+Total Nodes Number: 7583.
+Total Elements Number: 9406.
+
+
+Ended Building Rail DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.49MB/5403.84MB/2977.18MB)
+
+
+Begin Building Instance DB
+
+Loading Instances from PGDB.
+
+2198 Instances Loaded for VDD_AO.
+
+
+Total Instances Number: 2198.
+
+Begin Building Pin Map.
+
+Pin Name List: 6 Pins Loaded.
+
+
+End Building Pin Map.
+
+Ended Building Instance DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.49MB/5403.84MB/2977.18MB)
+
+
+Begin Loading Plots in Multi-Thread Mode
+
+Begin Initializing ir Plot
+Ended Initializing ir Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.49MB/5403.84MB/2977.18MB)
+Ended Initializing ir Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Initializing rc Plot
+Ended Initializing rc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.49MB/5403.84MB/2977.18MB)
+Ended Initializing rc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Initializing tc Plot
+Ended Initializing tc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.49MB/5403.84MB/2977.18MB)
+Ended Initializing tc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Initializing cap Plot
+Ended Initializing cap Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.49MB/5403.84MB/2977.18MB)
+Ended Initializing cap Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Initializing Voltage Source Vu and Vc Plots
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.49MB/5403.84MB/2977.18MB)
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Initializing unc Plot
+Ended Initializing unc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.49MB/5403.84MB/2977.18MB)
+Ended Initializing unc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Initializing ivd Plot.
+
+Begin Initializing ipceiv Plot.
+
+Begin Initializing Rlrp Path.
+Ended Initializing Rlrp Path.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.68MB/5403.84MB/2977.18MB)
+Ended Initializing Rlrp Path.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Initializing piand pv Plots.
+
+Begin Initializing thermal Plot.
+
+Begin Loading ir Plot for VDD_AO.
+7583 Nodes of ir Loaded for VDD_AO
+Ended Loading ir Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.68MB/5403.84MB/2977.18MB)Ended Loading ir Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Loading rc Plot for VDD_AO.
+0 Elements of rc Loaded for VDD_AO
+Ended Loading rc Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.68MB/5403.84MB/2977.18MB)Ended Loading rc Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Loading tc Plot for VDD_AO.
+3618 Nodes of tc Loaded for VDD_AO
+Ended Loading tc Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.68MB/5403.84MB/2977.18MB)Ended Loading tc Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Loading cap Plot for VDD_AO.
+7583 Nodes of cap Loaded for VDD_AO
+Ended Loading cap Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.68MB/5403.84MB/2977.18MB)Ended Loading cap Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Loading Voltage Source, Vu and Vc for All Nets.
+1 Nodes of vsrcs Loaded for VDD_AO
+1 Nodes of vc Loaded for VDD_AO
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.68MB/5403.84MB/2977.18MB)
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Loading unc for All Nets.
+2 Nodes of unc Loaded for VDD_AO
+Ended Loading unc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.68MB/5403.84MB/2977.18MB)
+
+Ended Loading unc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+2198 Instance Voltage loaded for VDD_AO.
+Begin Loading IV for VDD_AO.
+2198 IV Loaded for VDD_AO.
+Ended Loading IV for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.84MB/5403.84MB/2977.18MB)
+Ended Loading IV for VDD_AO.: (cpu=00:00:00:001, real=00:00:00:001, pid=13448, tid=14266)
+
+[Warning] Can not get instance peak current and instance switch data under path: static_rail/ALL_125C_avg_1/VDD_AO/Reports/ResultDB/info.json
+[Error] No IVDD Nets Pairs for creating Mcyc.
+Begin Loading EIV Window instance switch and peak current for All Nets.
+Begin Initializing McycDB.
+
+
+
+
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.84MB/5403.84MB/2977.18MB)
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+VDD_AO RLRP Binary File Available.
+2198 Instance Based RLRP Instances Loaded for VDD_AO.
+2198 DB Instances Loaded for VDD_AO.
+2198 RLRP Values Loaded from Binary Report for VDD_AO.
+0 RLRP Values Missed from Binary Report for VDD_AO.
+Min: 13.231585 Max: 109.885757 for VDD_AO.
+Ended Loading Instance Rlrp for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.84MB/5403.84MB/2977.18MB)
+Ended Loading Instance Rlrp for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Loading Rlrp Path for VDD_AO.
+7582 Nodes of Rlrp Path Loaded for VDD_AO.Ended Loading Rlrp Path for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.84MB/5403.84MB/2977.18MB)Ended Loading Rlrp Path for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Begin Loading Instance Pi Pv for All Nets.
+228 PiPv Loaded for VDD_AO.
+Begin Loading Instance Pi Pv for All Nets.
+Ended Loading Instance Pi Pv for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+Thermal file not found, so no thermal data
+Ended Loading ir Plot percentage data.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14266)
+
+
+Ended Loading Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Begin Initializing Node Based Data Query
+
+
+Ended Initializing Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Build Node Based Data Query
+
+
+Ended Build Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Set Query for ir
+
+
+Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Initializing Element Based Data Query
+
+
+Ended Initializing Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Build Element Based Data Query
+
+
+Ended Build Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Set Query for rc
+
+
+Ended Set Query for rc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Set Query for res
+
+
+Ended Set Query for res: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Initializing Sparse Node Based Data Query
+
+
+Begin Set Query for vc
+
+
+Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Set Query for tc
+
+
+Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Set Query for unc
+
+
+Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Set Query for cap
+
+
+Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2732.92MB/5403.84MB/2977.18MB)
+
+
+Begin Preparing Data for Renders
+
+Set InstDB to Path Render
+Set RailDB to Path Render
+Set Rail Data to Path Render
+Set IR Data to Path Render
+
+Begin Generating Image cache for plots
+
+
+Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2828.29MB/5403.84MB/2977.18MB)
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2828.29MB/5403.84MB/2977.18MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2828.29MB/5403.84MB/2977.18MB)
+
+<CMD> ::read_power_rail_results -reset
+<CMD> ::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1/VDD_external -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+avg best bestslidingavg worst worstavg worstslidingavg 
+timing whole 
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin Initializing Design.
+
+No Nets are Specified, will Load All the Nets Automatically.
+Nets Number: 1.
+Icf Flow Enabled   :  0
+Loading CellIdMap Sucessfully.
+is multi-die design:  0
+start creating net:VDD_external  die: 
+
+Ended Initializing Design.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2734.88MB/5416.26MB/2977.18MB)
+
+
+Begin Building Rail DB.
+
+
+1089 Nodes Loaded for VDD_external.
+1269 Elements Loaded for VDD_external.
+
+
+Total Nodes Number: 1089.
+Total Elements Number: 1269.
+
+
+Ended Building Rail DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+
+
+Begin Building Instance DB
+
+Loading Instances from PGDB.
+
+480 Instances Loaded for VDD_external.
+
+
+Total Instances Number: 480.
+
+Begin Building Pin Map.
+
+Pin Name List: 6 Pins Loaded.
+
+
+End Building Pin Map.
+
+Ended Building Instance DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+
+
+Begin Loading Plots in Multi-Thread Mode
+
+Begin Initializing ir Plot
+Ended Initializing ir Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+Ended Initializing ir Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Initializing rc Plot
+Ended Initializing rc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+Ended Initializing rc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Initializing tc Plot
+Ended Initializing tc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+Ended Initializing tc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Initializing cap Plot
+Ended Initializing cap Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+Ended Initializing cap Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Initializing Voltage Source Vu and Vc Plots
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Initializing unc Plot
+Ended Initializing unc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+Ended Initializing unc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Initializing ivd Plot.
+
+Begin Initializing ipceiv Plot.
+
+Begin Initializing Rlrp Path.
+Ended Initializing Rlrp Path.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+Ended Initializing Rlrp Path.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Initializing thermal Plot.
+
+Begin Loading ir Plot for VDD_external.
+1089 Nodes of ir Loaded for VDD_external
+Ended Loading ir Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)Ended Loading ir Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Loading rc Plot for VDD_external.
+0 Elements of rc Loaded for VDD_external
+Ended Loading rc Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)Ended Loading rc Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Loading tc Plot for VDD_external.
+474 Nodes of tc Loaded for VDD_external
+Ended Loading tc Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)Ended Loading tc Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Loading cap Plot for VDD_external.
+1089 Nodes of cap Loaded for VDD_external
+Ended Loading cap Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)Ended Loading cap Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Loading Voltage Source, Vu and Vc for All Nets.
+1 Nodes of vsrcs Loaded for VDD_external
+1 Nodes of vc Loaded for VDD_external
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Loading unc for All Nets.
+0 Nodes of unc Loaded for VDD_external
+Ended Loading unc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2736.88MB/5416.26MB/2977.18MB)
+
+Ended Loading unc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+480 Instance Voltage loaded for VDD_external.
+Begin Loading IV for VDD_external.
+480 IV Loaded for VDD_external.
+Ended Loading IV for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+Ended Loading IV for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+[Warning] Can not get instance peak current and instance switch data under path: static_rail/ALL_125C_avg_1/VDD_external/Reports/ResultDB/info.json
+[Error] No IVDD Nets Pairs for creating Mcyc.
+Begin Loading EIV Window instance switch and peak current for All Nets.
+Begin Initializing McycDB.
+
+
+
+
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+VDD_external RLRP Binary File Available.
+480 Instance Based RLRP Instances Loaded for VDD_external.
+480 DB Instances Loaded for VDD_external.
+480 RLRP Values Loaded from Binary Report for VDD_external.
+0 RLRP Values Missed from Binary Report for VDD_external.
+Min: 4.936705 Max: 21.601063 for VDD_external.
+Ended Loading Instance Rlrp for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+Ended Loading Instance Rlrp for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Begin Loading Rlrp Path for VDD_external.
+1088 Nodes of Rlrp Path Loaded for VDD_external.Ended Loading Rlrp Path for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)Ended Loading Rlrp Path for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+Thermal file not found, so no thermal data
+Ended Loading ir Plot percentage data.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14271)
+
+
+Ended Loading Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Begin Initializing Node Based Data Query
+
+
+Ended Initializing Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Build Node Based Data Query
+
+
+Ended Build Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Set Query for ir
+
+
+Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Initializing Element Based Data Query
+
+
+Ended Initializing Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Build Element Based Data Query
+
+
+Ended Build Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Set Query for rc
+
+
+Ended Set Query for rc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Set Query for res
+
+
+Ended Set Query for res: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Initializing Sparse Node Based Data Query
+
+
+Begin Set Query for vc
+
+
+Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Set Query for tc
+
+
+Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Set Query for unc
+
+
+Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Set Query for cap
+
+
+Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2737.05MB/5416.26MB/2977.18MB)
+
+
+Begin Preparing Data for Renders
+
+Set InstDB to Path Render
+Set RailDB to Path Render
+Set Rail Data to Path Render
+Set IR Data to Path Render
+
+Begin Generating Image cache for plots
+
+
+Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2743.48MB/5416.26MB/2977.18MB)
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2743.48MB/5416.26MB/2977.18MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2743.48MB/5416.26MB/2977.18MB)
+
+<CMD> set_power_rail_display -plot ir
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+<CMD> ::read_power_rail_results -reset
+<CMD> ::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1/VSS -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+avg best bestslidingavg worst worstavg worstslidingavg 
+timing whole 
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin Initializing Design.
+
+No Nets are Specified, will Load All the Nets Automatically.
+Nets Number: 1.
+Icf Flow Enabled   :  0
+Loading CellIdMap Sucessfully.
+is multi-die design:  0
+start creating net:VSS  die: 
+
+Ended Initializing Design.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2735.11MB/5409.68MB/2977.18MB)
+
+
+Begin Building Rail DB.
+
+
+6651 Nodes Loaded for VSS.
+6993 Elements Loaded for VSS.
+
+
+Total Nodes Number: 6651.
+Total Elements Number: 6993.
+
+
+Ended Building Rail DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.36MB/5409.68MB/2977.18MB)
+
+
+Begin Building Instance DB
+
+Loading Instances from PGDB.
+
+2678 Instances Loaded for VSS.
+
+
+Total Instances Number: 2678.
+
+Begin Building Pin Map.
+
+Pin Name List: 6 Pins Loaded.
+
+
+End Building Pin Map.
+
+Ended Building Instance DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.36MB/5409.68MB/2977.18MB)
+
+
+Begin Loading Plots in Multi-Thread Mode
+
+Begin Initializing ir Plot
+Ended Initializing ir Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.36MB/5409.68MB/2977.18MB)
+Ended Initializing ir Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Initializing rc Plot
+Ended Initializing rc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.36MB/5409.68MB/2977.18MB)
+Ended Initializing rc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Initializing tc Plot
+Ended Initializing tc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.36MB/5409.68MB/2977.18MB)
+Ended Initializing tc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Initializing cap Plot
+Ended Initializing cap Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.36MB/5409.68MB/2977.18MB)
+Ended Initializing cap Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Initializing Voltage Source Vu and Vc Plots
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.36MB/5409.68MB/2977.18MB)
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Initializing unc Plot
+Ended Initializing unc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.36MB/5409.68MB/2977.18MB)
+Ended Initializing unc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Initializing ivd Plot.
+
+Begin Initializing ipceiv Plot.
+
+Begin Initializing Rlrp Path.
+Ended Initializing Rlrp Path.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.48MB/5409.68MB/2977.18MB)
+Ended Initializing Rlrp Path.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Initializing thermal Plot.
+
+Begin Loading ir Plot for VSS.
+6651 Nodes of ir Loaded for VSS
+Ended Loading ir Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.48MB/5409.68MB/2977.18MB)Ended Loading ir Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Loading rc Plot for VSS.
+0 Elements of rc Loaded for VSS
+Ended Loading rc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.48MB/5409.68MB/2977.18MB)Ended Loading rc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Loading tc Plot for VSS.
+3583 Nodes of tc Loaded for VSS
+Ended Loading tc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.48MB/5409.68MB/2977.18MB)Ended Loading tc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Loading cap Plot for VSS.
+6651 Nodes of cap Loaded for VSS
+Ended Loading cap Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.48MB/5409.68MB/2977.18MB)Ended Loading cap Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Loading Voltage Source, Vu and Vc for All Nets.
+1 Nodes of vsrcs Loaded for VSS
+1 Nodes of vc Loaded for VSS
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.48MB/5409.68MB/2977.18MB)
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Loading unc for All Nets.
+2 Nodes of unc Loaded for VSS
+Ended Loading unc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.48MB/5409.68MB/2977.18MB)
+
+Ended Loading unc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+2678 Instance Voltage loaded for VSS.
+Begin Loading IV for VSS.
+2678 IV Loaded for VSS.
+Ended Loading IV for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+Ended Loading IV for VSS.: (cpu=00:00:00:001, real=00:00:00:001, pid=13448, tid=14338)
+
+[Warning] Can not get instance peak current and instance switch data under path: static_rail/ALL_125C_avg_1/VSS/Reports/ResultDB/info.json
+[Error] No IVDD Nets Pairs for creating Mcyc.
+Begin Loading EIV Window instance switch and peak current for All Nets.
+Begin Initializing McycDB.
+
+
+
+
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+VSS RLRP Binary File Available.
+2678 Instance Based RLRP Instances Loaded for VSS.
+2678 DB Instances Loaded for VSS.
+2678 RLRP Values Loaded from Binary Report for VSS.
+0 RLRP Values Missed from Binary Report for VSS.
+Min: 5.488943 Max: 36.555927 for VSS.
+Ended Loading Instance Rlrp for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+Ended Loading Instance Rlrp for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Begin Loading Rlrp Path for VSS.
+6650 Nodes of Rlrp Path Loaded for VSS.Ended Loading Rlrp Path for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)Ended Loading Rlrp Path for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+Thermal file not found, so no thermal data
+Ended Loading ir Plot percentage data.: (cpu=00:00:00:000, real=00:00:00:000, pid=13448, tid=14338)
+
+
+Ended Loading Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Begin Initializing Node Based Data Query
+
+
+Ended Initializing Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Build Node Based Data Query
+
+
+Ended Build Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Set Query for ir
+
+
+Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Initializing Element Based Data Query
+
+
+Ended Initializing Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Build Element Based Data Query
+
+
+Ended Build Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Set Query for rc
+
+
+Ended Set Query for rc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Set Query for res
+
+
+Ended Set Query for res: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Initializing Sparse Node Based Data Query
+
+
+Begin Set Query for vc
+
+
+Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Set Query for tc
+
+
+Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Set Query for unc
+
+
+Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Set Query for cap
+
+
+Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2738.65MB/5409.68MB/2977.18MB)
+
+
+Begin Preparing Data for Renders
+
+Set InstDB to Path Render
+Set RailDB to Path Render
+Set Rail Data to Path Render
+Set IR Data to Path Render
+
+Begin Generating Image cache for plots
+
+
+Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2753.59MB/5409.68MB/2977.18MB)
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2753.59MB/5409.68MB/2977.18MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2753.59MB/5409.68MB/2977.18MB)
+
+<CMD> set_power_rail_display -plot ir
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> set_power_rail_display -enable_result_browser 0
+
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Thu Jul 16 15:37:45 2026
+  Total CPU time:     0:01:12
+  Total real time:    0:11:56
+  Peak memory (main): 2977.18MB
+

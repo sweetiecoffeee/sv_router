@@ -1,0 +1,66 @@
+{
+    "total_nonSwitchCap": "3.5739483911769669e-12",
+    "orig": {
+        "status": "1",
+        "total_added_cap": "0",
+        "totalConnected_added_cap": "0",
+        "total_c1": "5.4523275936758204e-12",
+        "totalConnected_c1": "5.4523275936758204e-12",
+        "total_c2": "3.5739483911769669e-12",
+        "totalConnected_c2": "3.5739483911769669e-12",
+        "total_grid_cap": "4.6448388666477364e-13",
+        "totalConnected_grid_cap": "4.6448388666477364e-13",
+        "total_decap": "0",
+        "totalConnected_decap": "0",
+        "total_stdcell_c1": "5.4523275936758204e-12",
+        "totalConnected_stdcell_c1": "5.4523275936758204e-12",
+        "total_macro_c1": "0",
+        "totalConnected_macro_c1": "0",
+        "std": {
+            "totalConnected_c1": "5.45232219e-12",
+            "total_c1": "5.45232219e-12"
+        }
+    },
+    "scaled": {
+        "status": "1",
+        "total_added_cap": "0",
+        "totalConnected_added_cap": "0",
+        "total_c1": "5.4523275936758204e-12",
+        "totalConnected_c1": "5.4523275936758204e-12",
+        "total_c2": "3.5739483911769669e-12",
+        "totalConnected_c2": "3.5739483911769669e-12",
+        "total_grid_cap": "4.6448388666477364e-13",
+        "totalConnected_grid_cap": "4.6448388666477364e-13",
+        "total_decap": "0",
+        "totalConnected_decap": "0",
+        "total_stdcell_c1": "5.4523275936758204e-12",
+        "totalConnected_stdcell_c1": "5.4523275936758204e-12",
+        "total_macro_c1": "0",
+        "totalConnected_macro_c1": "0",
+        "std": {
+            "totalConnected_c1": "5.45232219e-12",
+            "total_c1": "5.45232219e-12"
+        }
+    },
+    "distri": {
+        "status": "1",
+        "total_added_cap": "0",
+        "totalConnected_added_cap": "0",
+        "total_c1": "5.4523275936758204e-12",
+        "totalConnected_c1": "5.4523275936758204e-12",
+        "total_c2": "3.5739483911769669e-12",
+        "totalConnected_c2": "3.5739483911769669e-12",
+        "total_grid_cap": "4.6448388666477364e-13",
+        "totalConnected_grid_cap": "4.6448388666477364e-13",
+        "total_decap": "0",
+        "totalConnected_decap": "0",
+        "total_stdcell_c1": "5.4523275936758204e-12",
+        "totalConnected_stdcell_c1": "5.4523275936758204e-12",
+        "total_macro_c1": "0",
+        "totalConnected_macro_c1": "0",
+        "std": {
+            "totalConnected_c1": "5.45232219e-12",
+            "total_c1": "5.45232219e-12"
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "version": "2.0",
+    "data_path": "VDD_ring.pg",
+    "name_map_path": "VDD_ring.pg.namemap",
+    "net_name_map": {
+        "1": "VDD_AO",
+        "2": "VDD_column",
+        "3": "VDD_ring",
+        "4": "VSS",
+        "5": "VDD_external"
+    },
+    "data_num": "152"
+}

@@ -1,0 +1,5 @@
+O400 pin 	 vsrc3
+I400  power_pin
+
+O399 pin VSSvsrc1
+I399 ground_pin 

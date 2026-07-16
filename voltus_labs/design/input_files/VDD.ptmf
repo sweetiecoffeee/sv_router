@@ -1,0 +1,25 @@
+#-----------------------------------------------------------------------
+# $Id: c2_399.ptmf,v 1.2 2008/04/08 22:15:36 tunstall Exp $
+#-----------------------------------------------------------------------
+I399  ground_pin
+I400  power_pin
+O400  vsrc_vdd_1
+O400  vsrc_vdd_2
+O400  vsrc_vdd_3
+O400  vsrc_vdd_4
+O400  vsrc_vdd_5
+O400  vsrc_vdd_6
+O400  vsrc_vdd_7
+O400  vsrc_vdd_8
+O400  vsrc_vdd_9
+O400  vsrc_vdd_10
+O400  vsrc_vdd_11
+O400  vsrc_vdd_12
+O400  vsrc_vdd_13
+O400  vsrc_vdd_14
+O400  vsrc_vdd_15
+O400  vsrc_vdd_16
+O400  vsrc_vdd_17
+O400  vsrc_vdd_18
+O400  vsrc_vdd_19
+O400  vsrc_vdd_20

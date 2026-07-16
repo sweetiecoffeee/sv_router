@@ -1,0 +1,68 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+Options:	
+Date:		Wed Jul 15 15:42:42 2026
+Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux release 8.10 (Green Obsidian)
+
+License:
+		[15:42:42.050065] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_15666_xO7JJS'.
+Turn off visibility of signal net in Voltus by default.
+<CMD> setLayerPreference net -isVisible 0
+<CMD> setLayerPreference clock -isVisible 0
+<CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/pll.lef ../data/lef/decap.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+<CMD> read_lib -lef ../data/lef/pll.lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+**WARN: (UI-235):	The LEF file ../data/lef/pll.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/gsclib090_tech.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/gsclib090_macro.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/decap.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pso_header.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pso_ring.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/buf_ao.lef has already been scheduled for reading, skip this specification for this read_lib command.
+<CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+**WARN: (UI-235):	The LEF file ../data/lef/gsclib090_tech.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/gsclib090_macro.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/decap.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pll.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pso_header.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pso_ring.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/buf_ao.lef has already been scheduled for reading, skip this specification for this read_lib command.
+ambiguous command name "ll": llcPrintCellUsability llcReleaseOrigLoc llcReportCellsWithNoDrcLayers llcReportLLGrids llcResetCellUsability llcShowLegalLoc llcWireLenEEQOpt llc_is_cell_usable llcprintcellusability llcreleaseorigloc llcreportcellswithnodrclayers llcreportllgrids llcresetcellusability llcshowlegalloc llcwireleneeqopt llength
+ambiguous command name "ll": llcPrintCellUsability llcReleaseOrigLoc llcReportCellsWithNoDrcLayers llcReportLLGrids llcResetCellUsability llcShowLegalLoc llcWireLenEEQOpt llc_is_cell_usable llcprintcellusability llcreleaseorigloc llcreportcellswithnodrclayers llcreportllgrids llcresetcellusability llcshowlegalloc llcwireleneeqopt llength
+<CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+**WARN: (UI-235):	The LEF file ../data/lef/gsclib090_tech.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/gsclib090_macro.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/decap.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pll.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pso_header.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pso_ring.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/buf_ao.lef has already been scheduled for reading, skip this specification for this read_lib command.
+<CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+**WARN: (UI-235):	The LEF file ../data/lef/gsclib090_tech.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/gsclib090_macro.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/decap.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pll.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pso_header.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/pso_ring.lef has already been scheduled for reading, skip this specification for this read_lib command.
+**WARN: (UI-235):	The LEF file ../data/lef/buf_ao.lef has already been scheduled for reading, skip this specification for this read_lib command.
+invalid command name "quit"
+ambiguous command name "q": qtInternalTest qtMarkMemPoller qtinternaltest qtmarkmempoller queryCheckPlaceDensity queryDensityInBox queryEmsMsgType queryLicense queryModuleConstraint queryPinDensity queryPlaceDensity querySelSet query_activity_file_ann_data query_annotation query_boundary_leakage query_db_activity query_debug_ipo_api query_design_checksum query_metal_density query_net_fanin_activity query_objects query_pin_cap query_power_data query_resistor query_seq_clk_pin_pwr querycheckplacedensity querydensityinbox queryemsmsgtype querylicense querypindensity queryplacedensity ...
+...too many match (>30)
+**INFO (INTERRUPT): The current script will stop before next command.
+**INFO (INTERRUPT): One more Ctrl-C to exit Voltus IC Power Integrity Solution ...
+Voltus IC Power Integrity Solution terminated by user interrupt.
+
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Wed Jul 15 15:45:19 2026
+  Total CPU time:     0:00:17
+  Total real time:    0:02:38
+  Peak memory (main): 1241.05MB
+

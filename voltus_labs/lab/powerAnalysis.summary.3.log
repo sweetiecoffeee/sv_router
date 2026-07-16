@@ -1,0 +1,180 @@
+
+
+
+Started Power Analysis at 16:23:13 07/16/2026
+
+
+Begin Processing Timing Library for Power Calculation
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:02, real=0:00:00, mem(process/total/peak)=159.92MB/5545.89MB/3154.50MB)
+
+
+Begin Loading PGV Libraries for Power Calculation
+../pgv_gen/macro_pgv/macros_pll.cl
+../pgv_gen/stdcells_pgv/stdcells.cl
+../pgv_gen/techonly_pgv/techonly.cl
+Ended Loading PGV Libraries for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=182.91MB/5545.89MB/3154.50MB)
+
+
+Begin Processing Netlist for Power Calculation
+** INFO:  (VOLTUS_POWR-3013): Loading DEF file "../design/super_filter.def.gz".
+
+
+  Netlist Statistics:
+    Cell         :  503
+    Instance     :  2678
+    Decap/Filler :  0
+    Net          :  3170
+    Port         :  75
+
+Ended Processing Netlist for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=708.95MB/7464.34MB/3154.50MB)
+
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=708.95MB/7464.34MB/3154.50MB)
+
+
+Begin Processing Timing Window Data for Power Calculation
+   io_clk(125MHz) 
+   test_clk(62.5MHz) 
+   ref_clk(125MHz) 
+   pll_clk(62.5MHz) 
+
+  Timing Window Statistics:
+    File name                                           : design.twf.gz
+    Generator                                           : Voltus IC Power Integrity Solution
+    Block of current design (read_twf -scope)           : ""
+    Remove hierarchy from TWF (read_twf -strip_prefix)  : ""
+    Waveform definitions parsed                         : 4
+    Clock roots assigned/parsed                         : 3/3 (100%)
+    Constants assigned/parsed                           : 0/0 (0%)
+    External loads assigned/parsed                      : 0/0 (0%)
+    Slews assigned/parsed                               : 13080/13080 (100%)
+    Nets with slew/Nets in design                       : 3165/3170 (99.8423%)
+    Slew range                                          : 1.66666e-13s - 1.36184e-09s
+
+
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=708.95MB/7466.34MB/3154.50MB)
+
+
+** INFO:  (VOLTUS_POWR-2183): The default report file and -outfile option behavior have changed in this release where its usage will only capture summary report for the vector profile. For detailed report, use -detailed_report true.
+
+Begin Power Analysis
+Begin Simulation Read
+Profiling VCD file ../design/ncsim.vcd
+
+
+Starting Reading VCD variables
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT)
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/rst in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/clk in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/coef_ld in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/start in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/bypass in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Xn_in[3] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Xn_in[2] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Xn_in[1] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Xn_in[0] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[15] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[14] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[13] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[12] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[11] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[10] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[9] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[8] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[7] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[6] in the circuit, ignored.
+
+** WARN:  (VOLTUS_POWR-1736):  can not find node AO1/Yn_in[5] in the circuit, ignored.
+
+** WARN:  (EMS-27): Message (VOLTUS_POWR-1736) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 10%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 20%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 30%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 40%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 50%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 60%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 70%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 80%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 90%
+
+Finished Reading VCD variables
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT)
+
+Starting Reading VCD toggles
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT)
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 10%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 20%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 30%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 40%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 50%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 60%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 70%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 80%
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT): 90%
+
+Finished Reading VCD toggles
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT)
+
+  Filename (activity)                    : ../design/ncsim.vcd
+  Names in file that matched to design   : 3165/4472
+  Annotation coverage for this file
+   (Unique nets matched/Total nets)       : 3165/3170 = 99.8423%
+
+
+   With this vcd command,  973 value changes and 8ns simulation time were counted for power consumption calculation. Simulation window is {672ns 680ns}.
+Ended Simulation Read: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=714.76MB/7466.34MB/3154.50MB)
+  1307 nets were found in the VCD file(s) but were not in
+  the design.  These nets are not reported because set_power_analysis_mode -report_missing_nets
+  is set to false.
+
+
+  Total annotation coverage for all files of type VCD: 3165/3170 = 99.8423%
+  Percent of VCD annotated nets with zero toggles: 3165/3170 = 99.8423%
+
+
+
+Activity annotation summary:
+        Primary Inputs : 31/31 = 100%
+          Flop outputs : 0/0 = 0%
+  Memory/Macro outputs : 0/0 = 0%
+      Tristate outputs : 0/0 = 0%
+            Total Nets : 3165/3165 = 100%
+
+
+
+Starting Peak power calculation
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT)
+
+Finished Peak power calculation
+2026-Jul-16 16:23:16 (2026-Jul-16 07:23:16 GMT)
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=714.76MB/7466.34MB/3154.50MB)
+Finished Power Analysis at 16:23:16 07/16/2026 (cpu=0:00:02, real=0:00:03, peak mem=3135.59MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:54, real=0:08:08, mem=3135.59MB)
+
+
+
+Exit code 0.
+Voltus Power Analysis exited successfully.

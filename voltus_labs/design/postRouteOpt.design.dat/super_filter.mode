@@ -1,0 +1,5 @@
+catch { setAnalysisMode -analysisType onChipVariation }
+catch { setExtractRCMode  -engine postRoute -effortLevel signoff }
+catch { setDelayCalMode -engine aae }
+catch { setIlmMode -keeploopBack false -keepFlatten false -mergeModel true }
+

@@ -1,0 +1,97 @@
+* Missing Cell Power-Grid Views
+
+Cell Name
+------------------------------------------------------------------
+
+* Missing cells for instances not participate in simulation
+
+FILL1
+FILL16
+FILL2
+FILL32
+FILL4
+FILL64
+FILL8
+
+
+* Physically Disconnected Instances
+
+
+
+* Instances with Floating Power Pins
+
+
+* Disconnected Wire Segments
+
+Layer           | Internal to Cell | Location (um)
+------------------------------------------------------------------
+METAL_6         | yes              |(311, 240)
+METAL_6         | yes              |(311, 280)
+
+
+* Weakly Connected Metal Segments
+
+Layer      | Location (um)
+------------------------------------------------------------------
+METAL_2    | (259.62, 238.645)
+METAL_6    | (8.39, 189.37)
+METAL_6    | (191.42, 329.895)
+METAL_6    | (311, 123.765)
+METAL_6    | (311, 285.15)
+METAL_6    | (346.28, 148.915)
+METAL_1    | (97.44, 17.11)
+METAL_1    | (97.44, 22.33)
+METAL_1    | (97.44, 27.55)
+METAL_1    | (97.44, 32.77)
+METAL_1    | (97.44, 37.99)
+METAL_1    | (97.44, 43.21)
+METAL_1    | (97.44, 48.43)
+METAL_1    | (97.44, 53.65)
+METAL_1    | (128.525, 59.06)
+METAL_1    | (97.44, 64.09)
+METAL_1    | (97.44, 69.31)
+METAL_1    | (97.44, 74.53)
+METAL_1    | (97.44, 79.75)
+METAL_1    | (97.44, 84.97)
+METAL_1    | (97.44, 90.19)
+METAL_1    | (97.44, 95.41)
+METAL_1    | (97.44, 100.63)
+METAL_1    | (97.44, 105.85)
+METAL_1    | (97.44, 111.07)
+METAL_3    | (29.665, 147.61)
+METAL_3    | (29.665, 152.83)
+METAL_3    | (29.665, 158.05)
+METAL_3    | (29.665, 163.27)
+METAL_3    | (29.665, 168.49)
+METAL_3    | (29.665, 178.93)
+METAL_3    | (29.665, 184.15)
+METAL_3    | (29.665, 189.37)
+METAL_3    | (29.665, 194.59)
+METAL_3    | (29.665, 199.81)
+METAL_3    | (29.665, 205.03)
+METAL_3    | (29.665, 210.25)
+METAL_3    | (29.665, 215.47)
+METAL_3    | (29.665, 220.69)
+METAL_3    | (29.7425, 174.145)
+METAL_3    | (166.645, 147.61)
+METAL_3    | (166.645, 152.83)
+METAL_3    | (166.645, 158.05)
+METAL_3    | (166.645, 163.27)
+METAL_3    | (166.645, 168.49)
+METAL_3    | (166.653, 174.145)
+METAL_3    | (166.645, 178.93)
+METAL_3    | (166.645, 184.15)
+METAL_3    | (166.645, 189.37)
+METAL_3    | (166.645, 194.59)
+METAL_3    | (166.645, 199.81)
+METAL_3    | (166.645, 205.03)
+METAL_3    | (166.645, 210.25)
+METAL_3    | (166.645, 215.47)
+METAL_3    | (166.645, 220.69)
+
+Found 55 weakly connected metal segments
+
+
+
+* Dropped Voltage Sources
+

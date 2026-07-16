@@ -1,0 +1,2222 @@
+[07/16 15:38:36      0s] 
+[07/16 15:38:36      0s] Cadence Voltus(TM) IC Power Integrity Solution.
+[07/16 15:38:36      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[07/16 15:38:36      0s] 
+[07/16 15:38:36      0s] Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+[07/16 15:38:36      0s] Options:	-file ../tcl/load_design.tcl 
+[07/16 15:38:36      0s] Date:		Thu Jul 16 15:38:36 2026
+[07/16 15:38:36      0s] Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+[07/16 15:38:36      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
+[07/16 15:38:36      0s] 
+[07/16 15:38:36      0s] License:
+[07/16 15:38:36      0s] 		[15:38:36.050129] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+[07/16 15:38:36      0s] 		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+[07/16 15:38:36      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[07/16 15:38:42      5s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+[07/16 15:38:45      7s] @(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+[07/16 15:38:45      7s] @(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+[07/16 15:38:45      7s] @(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+[07/16 15:38:45      7s] @(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+[07/16 15:38:45      7s] @(#)CDS: CPE v22.10-p001
+[07/16 15:38:45      7s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[07/16 15:38:45      7s] @(#)CDS: SGN 21.20-d001 (11-Feb-2022) (64 bit executable, TkQt5.9.1)
+[07/16 15:38:45      7s] @(#)CDS: RCDB 11.15.0
+[07/16 15:38:45      7s] @(#)CDS: STYLUS 22.10-a006_1 (05/21/2022 01:23 PDT)
+[07/16 15:38:45      7s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[07/16 15:38:45      8s] **INFO: (TMPDIR-1001): Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_14384_EGrhzK'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_14384_EGrhzK'.
+[07/16 15:38:46      8s] #@ Processing -files option
+[07/16 15:38:46      8s] Sourcing tcl/tk file '../tcl/load_design.tcl' ...
+[07/16 15:38:46      8s] <CMD> set_multi_cpu_usage -localCpu 6
+[07/16 15:38:46      8s] <CMD> read_lib -lef {../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/pll.lef ../data/lef/decap.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef}
+[07/16 15:38:46      8s] <CMD> read_view_definition ../design/viewDefinition.tcl
+[07/16 15:38:46      8s] <CMD> read_verilog ../design/postRouteOpt.design.dat/super_filter.v.gz
+[07/16 15:38:46      8s] <CMD> set_top_module super_filter -ignore_undefined_cell
+[07/16 15:38:46      8s] #% Begin Load MMMC data ... (date=07/16 15:38:46, mem=1206.4M)
+[07/16 15:38:46      8s] Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+[07/16 15:38:46      8s] #% End Load MMMC data ... (date=07/16 15:38:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=1207.9M, current mem=1207.9M)
+[07/16 15:38:46      8s] 
+[07/16 15:38:46      8s] Loading LEF file ../data/lef/gsclib090_tech.lef ...
+[07/16 15:38:46      8s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[07/16 15:38:46      8s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[07/16 15:38:46      8s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[07/16 15:38:46      8s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[07/16 15:38:46      8s] 
+[07/16 15:38:46      8s] Loading LEF file ../data/lef/gsclib090_macro.lef ...
+[07/16 15:38:46      8s] Set DBUPerIGU to M2 pitch 580.
+[07/16 15:38:46      9s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file ../data/lef/gsclib090_macro.lef at line 50427.
+[07/16 15:38:46      9s] 
+[07/16 15:38:46      9s] Loading LEF file ../data/lef/pll.lef ...
+[07/16 15:38:46      9s] 
+[07/16 15:38:46      9s] Loading LEF file ../data/lef/decap.lef ...
+[07/16 15:38:46      9s] 
+[07/16 15:38:46      9s] Loading LEF file ../data/lef/pso_header.lef ...
+[07/16 15:38:46      9s] 
+[07/16 15:38:46      9s] Loading LEF file ../data/lef/pso_ring.lef ...
+[07/16 15:38:46      9s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file ../data/lef/pso_ring.lef at line 294.
+[07/16 15:38:46      9s] 
+[07/16 15:38:46      9s] Loading LEF file ../data/lef/buf_ao.lef ...
+[07/16 15:38:46      9s] **WARN: (IMPLF-200):	Pin 'A' in macro 'BUFAO' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-201):	Pin 'Y' in macro 'BUFAO' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-200):	Pin 'NSLEEPIN' in macro 'HEADER_SWITCH' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-201):	Pin 'NSLEEPOUT' in macro 'HEADER_SWITCH' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-200):	Pin 'reset' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-200):	Pin 'control1' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-200):	Pin 'control2' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-200):	Pin 'ref_clk' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-201):	Pin 'pll_clk' in macro 'pll' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 15:38:46      9s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[07/16 15:38:46      9s] Loading view definition file from ../design/viewDefinition.tcl
+[07/16 15:38:46      9s] Starting library reading in 'Multi-threaded flow' (with '6' threads)
+[07/16 15:38:46     10s] Reading   timing library /home/idec/voltus_labs/data/libs/slow.lib_ecsm.
+[07/16 15:38:46     10s] Read 479 cells in library slow.
+[07/16 15:38:46     10s] Reading   timing library /home/idec/voltus_labs/data/libs/pll.lib.
+[07/16 15:38:46     10s] **WARN: (TECHLIB-302):	No function defined for cell 'pll'. The cell will only be used for analysis. (File /home/idec/voltus_labs/data/libs/pll.lib)
+[07/16 15:38:46     10s] Read 1 cells in library pll.
+[07/16 15:38:46     10s] Reading   timing library /home/idec/voltus_labs/data/libs/bufao.lib.
+[07/16 15:38:46     10s] Read 1 cells in library bufao.
+[07/16 15:38:46     10s] Reading   timing library /home/idec/voltus_labs/data/libs/pso_header.lib.
+[07/16 15:38:46     10s] Read 1 cells in library header.
+[07/16 15:38:46     10s] Reading   timing library /home/idec/voltus_labs/data/libs/pso_ring.lib.
+[07/16 15:38:46     10s] Read 1 cells in library pso_ring_wc.
+[07/16 15:38:46     10s] Library reading multithread flow ended.
+[07/16 15:38:47     11s] Ending "PreSetAnalysisView" (total cpu=0:00:02.1, real=0:00:01.0, peak res=1527.6M, current mem=1290.7M)
+[07/16 15:38:47     11s] *** End library_loading (cpu=0.04min, real=0.02min, mem=183.0M, fe_cpu=0.19min, fe_real=0.18min, fe_mem=1447.0M) ***
+[07/16 15:38:47     11s] #% Begin Load netlist data ... (date=07/16 15:38:47, mem=1290.7M)
+[07/16 15:38:47     11s] *** Begin netlist parsing (mem=1447.0M) ***
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[07/16 15:38:47     11s] **WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+[07/16 15:38:47     11s] To avoid this warning, increase the display limit per unique message by
+[07/16 15:38:47     11s] using the set_message -limit <number> command.
+[07/16 15:38:47     11s] The message limit can be removed by using the set_message -no_limit command.
+[07/16 15:38:47     11s] Note that setting a very large number using the set_message -limit command
+[07/16 15:38:47     11s] or removing the message limit using the set_message -no_limit command can
+[07/16 15:38:47     11s] significantly increase the log file size.
+[07/16 15:38:47     11s] To suppress a message, use the set_message -suppress command.
+[07/16 15:38:47     11s] Pin 'VDD' of cell 'HEADER_SWITCH' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[07/16 15:38:47     11s] Reading verilog netlist '../design/postRouteOpt.design.dat/super_filter.v.gz'
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] *** Memory Usage v#1 (Current mem = 1594.957M, initial mem = 529.957M) ***
+[07/16 15:38:47     11s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1595.0M) ***
+[07/16 15:38:47     11s] #% End Load netlist data ... (date=07/16 15:38:47, total cpu=0:00:00.2, real=0:00:00.0, peak res=1383.3M, current mem=1383.3M)
+[07/16 15:38:47     11s] Set top cell to super_filter.
+[07/16 15:38:47     11s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1411.8M, current mem=1411.8M)
+[07/16 15:38:47     11s] Building hierarchical netlist for Cell super_filter ...
+[07/16 15:38:47     11s] ***** UseNewTieNetMode *****.
+[07/16 15:38:47     11s] *** Netlist is unique.
+[07/16 15:38:47     11s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[07/16 15:38:47     11s] ** info: there are 556 modules.
+[07/16 15:38:47     11s] ** info: there are 2521 stdCell insts.
+[07/16 15:38:47     11s] ** info: there are 153 macros.
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] *** Memory Usage v#1 (Current mem = 1915.402M, initial mem = 529.957M) ***
+[07/16 15:38:47     11s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[07/16 15:38:47     11s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[07/16 15:38:47     11s] Horizontal Layer M1 offset = 290 (derived)
+[07/16 15:38:47     11s] Vertical Layer M2 offset = 290 (derived)
+[07/16 15:38:47     11s] Start create_tracks
+[07/16 15:38:47     11s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[07/16 15:38:47     11s] Set Default Input Pin Transition as 0.1 ps.
+[07/16 15:38:47     11s] Extraction setup Started 
+[07/16 15:38:47     11s] eee: Trim Metal Layers: { }
+[07/16 15:38:47     11s] Summary of Active RC-Corners : 
+[07/16 15:38:47     11s]  
+[07/16 15:38:47     11s]  Analysis View: AV_wc_on
+[07/16 15:38:47     11s]     RC-Corner Name        : RC_wc_125
+[07/16 15:38:47     11s]     RC-Corner Index       : 0
+[07/16 15:38:47     11s]     RC-Corner Temperature : 125 Celsius
+[07/16 15:38:47     11s]     RC-Corner Cap Table   : ''
+[07/16 15:38:47     11s]     RC-Corner PostRoute Res Factor        : 1
+[07/16 15:38:47     11s]     RC-Corner PostRoute Cap Factor        : 1
+[07/16 15:38:47     11s]     RC-Corner PostRoute XCap Factor       : 1
+[07/16 15:38:47     11s]     RC-Corner Technology file: '../data/qrc/gpdk090_9l.tch'
+[07/16 15:38:47     11s] eee: Trim Metal Layers: { }
+[07/16 15:38:47     11s] eee: RC Grid Memory allocated=17280
+[07/16 15:38:47     11s] eee: LayerId=1 widthSet size=1
+[07/16 15:38:47     11s] eee: LayerId=2 widthSet size=1
+[07/16 15:38:47     11s] eee: LayerId=3 widthSet size=1
+[07/16 15:38:47     11s] eee: LayerId=4 widthSet size=1
+[07/16 15:38:47     11s] eee: LayerId=5 widthSet size=1
+[07/16 15:38:47     11s] eee: LayerId=6 widthSet size=1
+[07/16 15:38:47     11s] eee: LayerId=7 widthSet size=1
+[07/16 15:38:47     11s] eee: LayerId=8 widthSet size=1
+[07/16 15:38:47     11s] eee: LayerId=9 widthSet size=1
+[07/16 15:38:47     11s] eee: Total RC Grid memory=17280
+[07/16 15:38:47     11s] eee: Metal Layers Info:
+[07/16 15:38:47     11s] eee: L: Metal1 Metal2 Metal3 Metal4 Metal5 Metal6 Metal7 Metal8 Metal9
+[07/16 15:38:47     11s] eee: W: 0.120000 0.140000 0.140000 0.140000 0.140000 0.140000 0.140000 0.440000 0.440000
+[07/16 15:38:47     11s] eee: S: 0.120000 0.140000 0.140000 0.140000 0.140000 0.140000 0.140000 0.400000 0.400000
+[07/16 15:38:47     11s] eee: pegSigSF=1.070000
+[07/16 15:38:47     11s] Initializing multi-corner resistance tables ...
+[07/16 15:38:47     11s] eee: l=1 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: l=2 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: l=3 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: l=4 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: l=5 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: l=6 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: l=7 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: l=8 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: l=9 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 15:38:47     11s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.700000 newSi=0.000000 wHLS=1.750000 siPrev=0 viaL=0.000000
+[07/16 15:38:47     11s] Ending "SetAnalysisView" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1908.2M, current mem=1655.1M)
+[07/16 15:38:47     11s] Multithreaded Timing Analysis is initialized with 6 threads
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] Reading timing constraints file '../design/base.sdc' ...
+[07/16 15:38:47     11s] Current (total cpu=0:00:11.7, real=0:00:11.0, peak res=2017.5M, current mem=2017.5M)
+[07/16 15:38:47     11s] **WARN: (TCLCMD-1142):	Virtual clock 'io_clk' is being created with no source objects. (File ../design/base.sdc, Line 1).
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] INFO (CTE): Reading of timing constraints file ../design/base.sdc completed, with 1 WARNING
+[07/16 15:38:47     11s] Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2035.8M, current mem=2035.8M)
+[07/16 15:38:47     11s] Current (total cpu=0:00:11.8, real=0:00:11.0, peak res=2035.8M, current mem=2035.8M)
+[07/16 15:38:47     11s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[07/16 15:38:47     11s] Summary for sequential cells identification: 
+[07/16 15:38:47     11s]   Identified SBFF number: 112
+[07/16 15:38:47     11s]   Identified MBFF number: 0
+[07/16 15:38:47     11s]   Identified SB Latch number: 8
+[07/16 15:38:47     11s]   Identified MB Latch number: 0
+[07/16 15:38:47     11s]   Not identified SBFF number: 8
+[07/16 15:38:47     11s]   Not identified MBFF number: 0
+[07/16 15:38:47     11s]   Not identified SB Latch number: 8
+[07/16 15:38:47     11s]   Not identified MB Latch number: 0
+[07/16 15:38:47     11s]   Number of sequential cells which are not FFs: 16
+[07/16 15:38:47     11s] Total number of combinational cells: 319
+[07/16 15:38:47     11s] Total number of sequential cells: 152
+[07/16 15:38:47     11s] Total number of tristate cells: 10
+[07/16 15:38:47     11s] Total number of level shifter cells: 0
+[07/16 15:38:47     11s] Total number of power gating cells: 0
+[07/16 15:38:47     11s] Total number of isolation cells: 0
+[07/16 15:38:47     11s] Total number of power switch cells: 0
+[07/16 15:38:47     11s] Total number of pulse generator cells: 0
+[07/16 15:38:47     11s] Total number of always on buffers: 0
+[07/16 15:38:47     11s] Total number of retention cells: 0
+[07/16 15:38:47     11s] Total number of physical cells: 0
+[07/16 15:38:47     11s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[07/16 15:38:47     11s] Total number of usable buffers: 16
+[07/16 15:38:47     11s] List of unusable buffers:
+[07/16 15:38:47     11s] Total number of unusable buffers: 0
+[07/16 15:38:47     11s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[07/16 15:38:47     11s] Total number of usable inverters: 19
+[07/16 15:38:47     11s] List of unusable inverters:
+[07/16 15:38:47     11s] Total number of unusable inverters: 0
+[07/16 15:38:47     11s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[07/16 15:38:47     11s] Total number of identified usable delay cells: 8
+[07/16 15:38:47     11s] List of identified unusable delay cells:
+[07/16 15:38:47     11s] Total number of identified unusable delay cells: 0
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] TimeStamp Deleting Cell Server Begin ...
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] TimeStamp Deleting Cell Server End ...
+[07/16 15:38:47     11s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2058.1M, current mem=2058.1M)
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[07/16 15:38:47     11s] Summary for sequential cells identification: 
+[07/16 15:38:47     11s]   Identified SBFF number: 112
+[07/16 15:38:47     11s]   Identified MBFF number: 0
+[07/16 15:38:47     11s]   Identified SB Latch number: 8
+[07/16 15:38:47     11s]   Identified MB Latch number: 0
+[07/16 15:38:47     11s]   Not identified SBFF number: 8
+[07/16 15:38:47     11s]   Not identified MBFF number: 0
+[07/16 15:38:47     11s]   Not identified SB Latch number: 8
+[07/16 15:38:47     11s]   Not identified MB Latch number: 0
+[07/16 15:38:47     11s]   Number of sequential cells which are not FFs: 16
+[07/16 15:38:47     11s]  Visiting view : AV_wc_on
+[07/16 15:38:47     11s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:47     11s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:47     11s]  Visiting view : AV_wc_on
+[07/16 15:38:47     11s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:47     11s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:47     11s] TLC MultiMap info (StdDelay):
+[07/16 15:38:47     11s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 15:38:47     11s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 15:38:47     11s]  Setting StdDelay to: 35.9ps
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] TimeStamp Deleting Cell Server Begin ...
+[07/16 15:38:47     11s] 
+[07/16 15:38:47     11s] TimeStamp Deleting Cell Server End ...
+[07/16 15:38:47     11s] #% Begin Load MMMC data post ... (date=07/16 15:38:47, mem=2058.4M)
+[07/16 15:38:47     11s] #% End Load MMMC data post ... (date=07/16 15:38:47, total cpu=0:00:00.0, real=0:00:00.0, peak res=2058.4M, current mem=2058.4M)
+[07/16 15:38:47     11s] <CMD> read_def ../design/super_filter.def.gz
+[07/16 15:38:47     11s] Reading DEF file '../design/super_filter.def.gz', current time is Thu Jul 16 15:38:47 2026 ...
+[07/16 15:38:48     11s] --- DIVIDERCHAR '/'
+[07/16 15:38:48     11s] --- UnitsPerDBU = 1.0000
+[07/16 15:38:48     11s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[07/16 15:38:48     11s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[07/16 15:38:48     11s] Horizontal Layer M1 offset = 290 (derived)
+[07/16 15:38:48     11s] Vertical Layer M2 offset = 290 (derived)
+[07/16 15:38:48     11s] Start create_tracks
+[07/16 15:38:48     11s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[07/16 15:38:48     11s] --- DIEAREA (0 0) (710000 760000)
+[07/16 15:38:48     11s] defIn read 10000 lines...
+[07/16 15:38:48     11s] defIn read 20000 lines...
+[07/16 15:38:48     11s] **ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via1' in via instance 'VIA1X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'M4_M3v_1x2_HV_N' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'M4_M3v_1x2_HV_N' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via1' in via instance 'VIA1X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**WARN: (EMS-62):	Message <IMPDF-360> has exceeded the default message display limit of 20.
+[07/16 15:38:48     11s] To avoid this warning, increase the display limit per unique message by
+[07/16 15:38:48     11s] using the set_message -limit <number> command.
+[07/16 15:38:48     11s] The message limit can be removed by using the set_message -no_limit command.
+[07/16 15:38:48     11s] Note that setting a very large number using the set_message -limit command
+[07/16 15:38:48     11s] or removing the message limit using the set_message -no_limit command can
+[07/16 15:38:48     11s] significantly increase the log file size.
+[07/16 15:38:48     11s] To suppress a message, use the set_message -suppress command.
+[07/16 15:38:48     11s] defIn read 30000 lines...
+[07/16 15:38:48     11s] Extracting standard cell pins and blockage ...... 
+[07/16 15:38:48     11s] Pin and blockage extraction finished
+[07/16 15:38:48     11s] Extracting macro/IO cell pins and blockage ...... 
+[07/16 15:38:48     11s] Pin and blockage extraction finished
+[07/16 15:38:48     11s] defIn read 40000 lines...
+[07/16 15:38:48     12s] defIn read 50000 lines...
+[07/16 15:38:48     12s] defIn read 60000 lines...
+[07/16 15:38:48     12s] defIn read 70000 lines...
+[07/16 15:38:48     12s] defIn read 80000 lines...
+[07/16 15:38:48     12s] DEF file '../design/super_filter.def.gz' is parsed, current time is Thu Jul 16 15:38:48 2026.
+[07/16 15:38:48     12s] Updating the floorplan ...
+[07/16 15:38:48     12s] <CMD> read_power_domain -cpf ../design/super_filter.cpf
+[07/16 15:38:48     12s] Loading CPF file ../design/super_filter.cpf ...
+[07/16 15:38:48     12s] INFO: processed 31 CPF commands in 111 lines from file ../design/super_filter.cpf, with 0 errors
+[07/16 15:38:48     12s] Checking CPF file ...
+[07/16 15:38:48     12s] CPF_RUNTIME: freeTimingGraph: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: clean_up_msv: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: commit_pg_nets: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: switchable_pg_nets: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: virtual_ports: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] Total 0 new pin(s) connected to net 'VDD_AO'
+[07/16 15:38:48     12s] Total 0 new pin(s) connected to net 'VSS'
+[07/16 15:38:48     12s] INFO: restore power domain PD_external fence = 35.09 265.06 160.09 345.06
+[07/16 15:38:48     12s] INFO: restore power domain PD_ring fence = 35.09 145.0 160.09 225.0
+[07/16 15:38:48     12s] INFO: restore power domain PD_column fence = 24.94 14.5 169.94 114.5
+[07/16 15:38:48     12s] CPF_RUNTIME: commit_power_domain: cpu=0:00:00.02 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: assignSNetVoltages: cpu=0:00:00.01 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: define_low_power_cells: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: buildTimingGraph: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: applyDefaultGncRules: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: commit_global_connect: cpu=0:00:00.01 real=0:00:00.00
+[07/16 15:38:48     12s] Checking existing shifter/isolation cell for global net connection ...
+[07/16 15:38:48     12s] CPF_RUNTIME: GNC_connect_existing_iso_shifter: cpu=0:00:00.01 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: build_shifter_table: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: add_shifter_table: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: connectAlwaysOnBuf: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] CPF_RUNTIME: commitEnbConn: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] Cell 'RING_SWITCH' has been added to powerDomain PD_ring connection specification.
+[07/16 15:38:48     12s] Cell 'HEADER_SWITCH' has been added to powerDomain PD_column connection specification.
+[07/16 15:38:48     12s] CPF_RUNTIME: commit_pso -pgconn: cpu=0:00:00.00 real=0:00:00.00
+[07/16 15:38:48     12s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[07/16 15:38:48     12s] Summary for sequential cells identification: 
+[07/16 15:38:48     12s]   Identified SBFF number: 112
+[07/16 15:38:48     12s]   Identified MBFF number: 0
+[07/16 15:38:48     12s]   Identified SB Latch number: 8
+[07/16 15:38:48     12s]   Identified MB Latch number: 0
+[07/16 15:38:48     12s]   Not identified SBFF number: 8
+[07/16 15:38:48     12s]   Not identified MBFF number: 0
+[07/16 15:38:48     12s]   Not identified SB Latch number: 8
+[07/16 15:38:48     12s]   Not identified MB Latch number: 0
+[07/16 15:38:48     12s]   Number of sequential cells which are not FFs: 16
+[07/16 15:38:48     12s] Total number of combinational cells: 317
+[07/16 15:38:48     12s] Total number of sequential cells: 152
+[07/16 15:38:48     12s] Total number of tristate cells: 10
+[07/16 15:38:48     12s] Total number of level shifter cells: 0
+[07/16 15:38:48     12s] Total number of power gating cells: 0
+[07/16 15:38:48     12s] Total number of isolation cells: 0
+[07/16 15:38:48     12s] Total number of power switch cells: 1
+[07/16 15:38:48     12s] Total number of pulse generator cells: 0
+[07/16 15:38:48     12s] Total number of always on buffers: 1
+[07/16 15:38:48     12s] Total number of retention cells: 0
+[07/16 15:38:48     12s] Total number of physical cells: 0
+[07/16 15:38:48     12s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[07/16 15:38:48     12s] Total number of usable buffers: 16
+[07/16 15:38:48     12s] List of unusable buffers:
+[07/16 15:38:48     12s] Total number of unusable buffers: 0
+[07/16 15:38:48     12s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[07/16 15:38:48     12s] Total number of usable inverters: 19
+[07/16 15:38:48     12s] List of unusable inverters:
+[07/16 15:38:48     12s] Total number of unusable inverters: 0
+[07/16 15:38:48     12s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[07/16 15:38:48     12s] Total number of identified usable delay cells: 8
+[07/16 15:38:48     12s] List of identified unusable delay cells:
+[07/16 15:38:48     12s] Total number of identified unusable delay cells: 0
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] TimeStamp Deleting Cell Server Begin ...
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] TimeStamp Deleting Cell Server End ...
+[07/16 15:38:48     12s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2103.3M, current mem=2089.8M)
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[07/16 15:38:48     12s] Summary for sequential cells identification: 
+[07/16 15:38:48     12s]   Identified SBFF number: 112
+[07/16 15:38:48     12s]   Identified MBFF number: 0
+[07/16 15:38:48     12s]   Identified SB Latch number: 8
+[07/16 15:38:48     12s]   Identified MB Latch number: 0
+[07/16 15:38:48     12s]   Not identified SBFF number: 8
+[07/16 15:38:48     12s]   Not identified MBFF number: 0
+[07/16 15:38:48     12s]   Not identified SB Latch number: 8
+[07/16 15:38:48     12s]   Not identified MB Latch number: 0
+[07/16 15:38:48     12s]   Number of sequential cells which are not FFs: 16
+[07/16 15:38:48     12s]  Visiting view : AV_wc_on
+[07/16 15:38:48     12s]    : PowerDomain = PD_external : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:48     12s]    : PowerDomain = PD_external : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:48     12s]    : PowerDomain = PD_ring : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:48     12s]    : PowerDomain = PD_ring : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:48     12s]    : PowerDomain = PD_column : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:48     12s]    : PowerDomain = PD_column : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:48     12s]    : PowerDomain = PD_AO : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:48     12s]    : PowerDomain = PD_AO : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:48     12s]  Visiting view : AV_wc_on
+[07/16 15:38:48     12s]    : PowerDomain = PD_external : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:48     12s]    : PowerDomain = PD_external : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:48     12s]    : PowerDomain = PD_ring : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:48     12s]    : PowerDomain = PD_ring : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:48     12s]    : PowerDomain = PD_column : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:48     12s]    : PowerDomain = PD_column : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:48     12s]    : PowerDomain = PD_AO : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 15:38:48     12s]    : PowerDomain = PD_AO : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 15:38:48     12s] TLC MultiMap info (StdDelay):
+[07/16 15:38:48     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 15:38:48     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 15:38:48     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 15:38:48     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 15:38:48     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 15:38:48     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 15:38:48     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 15:38:48     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 15:38:48     12s]  Setting StdDelay to: 35.9ps
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] TimeStamp Deleting Cell Server Begin ...
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] TimeStamp Deleting Cell Server End ...
+[07/16 15:38:48     12s] No level shifter cell in libraries.
+[07/16 15:38:48     12s] <CMD> read_spef -rc_corner RC_wc_125 -decoupled ../design/postRouteOpt_RC_wc_125.spef.gz
+[07/16 15:38:48     12s] read_spef Option :  ../design/postRouteOpt_RC_wc_125.spef.gz -noStarN -decoupled -rc_corner RC_wc_125 
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] SPEF files for RC Corner RC_wc_125:
+[07/16 15:38:48     12s] Top-level spef file '../design/postRouteOpt_RC_wc_125.spef.gz'.
+[07/16 15:38:48     12s] Start spef parsing (MEM=2792.67).
+[07/16 15:38:48     12s] Number of corners: 1
+[07/16 15:38:48     12s] Number of parallel threads processing the nets is: 6
+[07/16 15:38:48     12s] Maximum backlog used in parser: 50.
+[07/16 15:38:48     12s] Reading multiple SPEF files in parallel.
+[07/16 15:38:48     12s] RCDB /tmp/ssv_tmpdir_14384_EGrhzK/super_filter_14384_ISaCaA.rcdb.d/super_filter.rcdb.d Creation Started (CPU Time= 0:00:00.0  MEM= 2800.7M)
+[07/16 15:38:48     12s] Creating parasitic data file '/tmp/ssv_tmpdir_14384_EGrhzK/super_filter_14384_ISaCaA.rcdb.d/super_filter.rcdb.d' for storing RC.
+[07/16 15:38:48     12s] SPEF file ../design/postRouteOpt_RC_wc_125.spef.gz.
+[07/16 15:38:48     12s] Number of Resistors     : 43922
+[07/16 15:38:48     12s] Number of Ground Caps   : 33214
+[07/16 15:38:48     12s] Number of Coupling Caps : 0
+[07/16 15:38:48     12s] 
+[07/16 15:38:48     12s] RCDB /tmp/ssv_tmpdir_14384_EGrhzK/super_filter_14384_ISaCaA.rcdb.d/super_filter.rcdb.d Creation Completed (CPU Time= 0:00:00.2  MEM= 2832.7M)
+[07/16 15:38:48     12s] End spef parsing (MEM=2800.67 CPU=0:00:00.2 REAL=0:00:00.0).
+[07/16 15:38:48     12s] Spef for RC Corner 'RC_wc_125' was previously specified. Dropping the previous specification.
+[07/16 15:38:48     12s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=2792.668M)
+[07/16 15:38:48     12s] Opening parasitic data file '/tmp/ssv_tmpdir_14384_EGrhzK/super_filter_14384_ISaCaA.rcdb.d/super_filter.rcdb.d' for reading (mem: 2792.668M)
+[07/16 15:38:48     12s] Closing parasitic data file '/tmp/ssv_tmpdir_14384_EGrhzK/super_filter_14384_ISaCaA.rcdb.d/super_filter.rcdb.d': 0 access done (mem: 2792.668M)
+[07/16 15:38:48     12s] Lumped Parasitic Loading Completed (total cpu=0:00:00.1, real=0:00:00.0, current mem=2792.668M)
+[07/16 15:38:48     12s] 5 nets are missing in SPEF file. The names of these nets are saved in ./RC_wc_125.missing_nets.rpt.
+[07/16 15:42:13     22s] <CMD> start_gui
+[07/16 15:42:13     23s] Turn off visibility of signal net in Voltus by default.
+[07/16 15:48:28     44s] <CMD> set_rail_analysis_mode -method static -power_switch_eco false -accuracy xd -power_grid_library {../pgv_gen/macro_pgv/macros_pll.cl ../pgv_gen/stdcells_pgv/stdcells.cl ../pgv_gen/techonly_pgv/techonly.cl} -analysis_view AV_wc_on -process_techgen_em_rules false -enable_rlrp_analysis false -vsrc_search_distance 50 -ignore_shorts false -enable_manufacturing_effects false -report_via_current_direction false -temperature 125
+[07/16 15:48:28     44s] **WARN: (VOLTUS-1007):	The distributed processing (DP) mode will be made obsolete in a future release and it is recommended to use the Extensively Parallel (XP) mode. The obsolete DP mode still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your scripts to use the set_rail_analysis_mode -enable_xp true..
+[07/16 15:48:28     44s] **WARN: (VOLTUS-1179):	Settings of all PG nets have been reset to default due to change in the analysis view using set_rail_analysis_mode. Re-run set_pg_nets to set threshold values based on design requirements.
+[07/16 15:48:28     44s] #set_pg_nets -net VDD_external -voltage 0.9 -threshold 0.81
+[07/16 15:48:28     44s] #set_pg_nets -net VSS -voltage 0.0 -threshold 0.09
+[07/16 15:48:28     44s] #set_rail_analysis_domain -name PD_external -pwrnets VDD_external  -gndnets VSS -threshold 0.10
+[07/16 15:48:28     44s] #set_pg_nets -net VDD_ring -voltage 0.9 -threshold 0.81
+[07/16 15:48:28     44s] #set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.81
+[07/16 15:48:28     44s] #set_rail_analysis_domain -name PD_ring -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+[07/16 15:48:28     44s] #set_pg_nets -net VDD_column -voltage 0.9 -threshold 0.81
+[07/16 15:48:28     44s] #set_rail_analysis_domain -name PD_column -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+[07/16 15:48:28     44s] #set_rail_analysis_domain -name PD_AO -pwrnets VDD_AO  -gndnets VSS -threshold 0.10
+[07/16 15:48:28     44s] #set_rail_analysis_domain -name ALL -pwrnets {VDD_external VDD_AO}  -gndnets VSS -threshold 0.10
+[07/16 15:51:24     58s] <CMD> set_pg_nets -net VDD_AO -voltage 0.9 -threshold 0.895
+[07/16 15:51:24     58s] <CMD> set_pg_nets -net VSS -voltage 0 -threshold 0.05
+[07/16 15:51:24     58s] <CMD> set_rail_analysis_domain -name PD_AO -pwrnets VDD_AO -gndnets VSS
+[07/16 15:51:24     58s] <CMD> set_power_pads -reset
+[07/16 15:51:24     58s] <CMD> set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+[07/16 15:51:24     58s] <CMD> set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+[07/16 15:51:24     58s] <CMD> analyze_resistance -domain PD_AO -output_dir Reff_domain
+[07/16 15:51:24     58s] [15:51:24.313848] Periodic Lic check successful
+[15:51:24.313856] Feature usage summary:
+[15:51:24.313856] Voltus_Power_Integrity_XL
+[15:51:24.313856] Voltus_Power_Integrity_AA
+
+[07/16 15:51:24     58s] This command "analyze_resistance -domain PD_AO -output_dir Reff_domain" required an extra checkout of license vtsaa.
+[07/16 15:51:24     58s] Additional license(s) checked out: 1 'Voltus_Power_Integrity_AA' license(s)
+[07/16 15:51:25     58s] 
+[07/16 15:51:25     58s] Begin Resistance Analysis
+[07/16 15:51:25     58s] 
+[07/16 15:51:25     58s] 
+[07/16 15:51:25     58s] Started Rail Analysis at 15:51:24 07/16/2026
+[07/16 15:51:25     58s] 
+[07/16 15:51:26     58s]  
+[07/16 15:51:26     58s] Opening dproc sockets
+[07/16 15:51:26     58s] connection complete
+[07/16 15:51:26     58s] 
+[07/16 15:51:26     58s] Multi-CPU Configuration:
+[07/16 15:51:26     58s] 	#CPU: 6
+[07/16 15:51:26     58s] 	Mode: local
+[07/16 15:51:26     58s] 	Host: train15
+[07/16 15:51:26     58s] 
+[07/16 15:51:26     58s] 
+[07/16 15:51:26     58s] Start distributed processes ...
+[07/16 15:51:26     58s] INFO (PRL-36): The timeout for a remote job to respond is 3600 seconds.
+[07/16 15:51:26     58s] 
+[07/16 15:51:26     58s] Submit command for task runs will be: local
+[07/16 15:51:26     58s] INFO (PRL-725): EDP: start server on train15:44893
+[07/16 15:51:26     58s] 
+[07/16 15:51:26     58s] INFO (PRL-819): Connected to train15 39915 1 ( PID=15430 ). Wait time was 1 seconds
+[07/16 15:51:26     58s] 
+[07/16 15:51:26     58s] INFO (PRL-819): Connected to train15 52091 0 ( PID=15428 ). Wait time was 1 seconds
+[07/16 15:51:26     58s] 
+[07/16 15:51:26     58s] INFO (PRL-742): EDP: all 2 edp slave(s) are launched
+[07/16 15:51:26     58s] 
+[07/16 15:51:26     58s] Begin Processing Cell Libraries for Rail Analysis
+[07/16 15:51:27     58s] 
+[07/16 15:51:27     58s] Merging libraries:
+[07/16 15:51:27     58s] ../pgv_gen/macro_pgv/macros_pll.cl
+[07/16 15:51:27     58s] ../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] ../pgv_gen/techonly_pgv/techonly.cl
+[07/16 15:51:27     58s] 
+[07/16 15:51:27     58s] Output library: ./work/lib_merged.cl
+[07/16 15:51:27     58s] 
+[07/16 15:51:27     58s] The following cells have duplicate power-grid libraries, only the first non-Tech power grid view will be read.
+[07/16 15:51:27     58s] 	CELL NAME	POWER GRID LIBRARY
+[07/16 15:51:27     58s] 	EDFFX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX20	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND4X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI21XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFTRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	FILL64	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKXOR2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI2BB1X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFTRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4BX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR3X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSRHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI2BB2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNTSCAX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XNOR2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI21X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI22X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI33X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3BX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI32X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI22X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKMX2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKBUFX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFTRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFNSRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI33X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX2X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFTRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4BXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND4X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI22X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFTRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MDFFHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OA21X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI2BB1X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNCAX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BUFX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI2BB2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DLY1X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI211X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSRHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4BBXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI2BB2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DLY2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4BX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4BX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SMDFFHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFTRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFTRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MDFFHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4BBX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI33X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSRHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNSRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DLY4X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI31X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND2X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI2BB1X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AO21X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2BX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNTSCAX3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKAND2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AO21X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI33XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SMDFFHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATSRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OA22X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI211X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX3X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI3X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2BX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND4X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFRHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BUFX6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSRHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFNSRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	HOLDX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNTSCAX6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKAND2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI33X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI22XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKBUFX16	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX20	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDFHX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BUFX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX3XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFNSRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ACHCONX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI33X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI21X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XOR3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI2BB1XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI2BB1X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XNOR2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XNOR2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATSRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4BX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI31XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI4X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDFX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI222X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI31X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDFX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2BXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DLY1X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFTRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI2BB2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND4X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MDFFHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI4X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFTRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4BBX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI22X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XNOR3XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3BXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR2X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI221X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XOR2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BUFX12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI4XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI32X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDHX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XNOR3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4BBX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR4XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKMX2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR4X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OA22X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND3XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR4X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFNSRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI33X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI3X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND4X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKBUFX20	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKBUFX12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI221X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX4X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	FILL16	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4BBX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNTSCAX20	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BUFX16	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3BX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI222X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AO22X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI221X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR3XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XOR2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4BBX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI32X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI21X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKAND2X12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DLY3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNCAX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI2BB1XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFRHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX4X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MDFFHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDHX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKAND2X3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSRHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4BBXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI31X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SMDFFHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR4X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX3X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OA21XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR4X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFTRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI222XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI221X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR3X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OA22X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKXOR2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DLY2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI211XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFTRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNTSCAX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI222XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX16	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFRHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFRHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNTSCAX16	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3BX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKXOR2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKAND2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI211X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3BX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI221X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AO22X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	RING_SWITCH	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AO21X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI211X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OA21X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDFXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNCAX20	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFTRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND4XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI2BB1X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKBUFX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFQXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR4X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI22X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	FILL8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3BXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	HEADER_SWITCH	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX16	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX4XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATSRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFNSRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFRHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI211X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNTSCAX12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI222X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TIELO	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFNSRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKMX2X3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI21X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2BX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFTRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BMXIX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNCAX6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND3X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BMXIX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNSRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI32X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI222X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI31XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND3X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFQXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR3X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2BX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFTRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFRHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSRHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKMX2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3BX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI2BB2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XOR2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	FILL2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI222X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNTSCAX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2BXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	pll	../pgv_gen/macro_pgv/macros_pll.cl
+[07/16 15:51:27     58s] 	MX2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3BX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDFX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI2BB1X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSRHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKMX2X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKBUFX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDFHXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI32XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNSRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR3X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI3XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XOR3XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	EDFFTRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI32XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDFHX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4BBX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI221XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNCAX16	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XNOR2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFHQX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI33XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	FILL4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4BX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI222X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI32X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AO22X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX20	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AO21XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKBUFX3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKXOR2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SMDFFHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI22X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI221X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFRHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNCAX12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4BXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI2BB2XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2BX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND3X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKBUFX6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDHXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI22XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATSRX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR3X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFRHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	XOR2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFTRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX16	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKAND2X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI4X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNSRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OA22XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI31X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	FILL32	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFNSRX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDHX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BUFX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MX4X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OA21X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNCAX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI211XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI2BB2X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	FILL1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI32X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFNSRX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKINVX3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DLY4X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OR2X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI211X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFRXL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI21X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR4X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AND3X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI21X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI221XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2X8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AOI31X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	CLKMX2X12	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNCAX3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SEDFFHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3X2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATNX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	ADDFHX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI31X1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSRHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TBUFX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NOR2BX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BUFX20	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND2X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND4BX4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TIEHI	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI21XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	INVX6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	AO22XL	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	BUFX3	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DLY3X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	SDFFSHQX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	MXI2X6	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	NAND3X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	OAI2BB2X4	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSHQX8	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	TLATX2	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 	DFFSHQX1	../pgv_gen/stdcells_pgv/stdcells.cl
+[07/16 15:51:27     58s] 
+[07/16 15:51:32     58s] Ended Processing Cell Libraries for Rail Analysis: (cpu=0:00:00, real=0:00:06, mem(process/total/peak)=33.80MB/6603.48MB/2461.69MB)
+[07/16 15:51:32     58s] Created merged cell library ./work/lib_merged.cl.
+[07/16 15:51:32     58s] 
+[07/16 15:51:32     58s] 
+[07/16 15:51:32     58s] Running OCI  extraction for /home/idec/voltus_labs/res_analysis/../design/super_filter.def.gz ...
+[07/16 15:51:32     58s] 
+[07/16 15:51:32     58s] INFO: Ignoring filler cells during extraction.
+[07/16 15:51:32     58s] 
+[07/16 15:51:32     58s] INFO: Ignoring decap cells during extraction.
+[07/16 15:51:32     58s] 
+[07/16 15:51:32     58s] Extraction option setup as:
+[07/16 15:51:32     58s] setenv gray_data NONE
+[07/16 15:51:32     58s] setenv enable_cluster_overhang_via false
+[07/16 15:51:32     58s] setenv enable_dfm_mask_conflict_shape false
+[07/16 15:51:32     58s] Begin Preparing Data for Parasitic Extraction
+[07/16 15:51:32     58s] Number of cell instances that miss model definition from library (.cl): 7
+[07/16 15:51:32     58s] Please see ./work/missingLibModelCell.out for model names. Those cells will be ignored in analysis.
+[07/16 15:51:32     58s] Extracting following DFM effects:
+[07/16 15:51:32     58s] MetalFill        : n/a
+[07/16 15:51:32     58s] WEE Effects      : n/a
+[07/16 15:51:32     58s] Erosion Effects  : n/a
+[07/16 15:51:32     58s] T/B Enlargements : n/a
+[07/16 15:51:32     58s] R(w) Effects     : n/a
+[07/16 15:51:32     58s] R(w,s) Effects   : n/a
+[07/16 15:51:32     58s] R(sw,st) Effects : n/a
+[07/16 15:51:32     58s] TC(w) Effects    : n/a
+[07/16 15:51:32     58s] Some effects indicate n/a because of non-availability of relevant input data (or) requested to be off.
+[07/16 15:51:32     58s] Ended Preparing Data for Parasitic Extraction: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=35.94MB/8476.78MB/3013.08MB)
+[07/16 15:51:32     58s] 
+[07/16 15:51:32     58s] Extraction option setup as:
+[07/16 15:51:32     58s] setenv gray_data NONE
+[07/16 15:51:32     58s] setenv enable_cluster_overhang_via false
+[07/16 15:51:32     58s] setenv enable_dfm_mask_conflict_shape false
+[07/16 15:51:32     58s] Begin Parasitic Extraction
+[07/16 15:51:32     58s] Extracting Progress:
+[07/16 15:51:32     58s]     0% at 15:51:32 07/16/2026
+[07/16 15:51:38     58s]   100% at 15:51:38 07/16/2026
+[07/16 15:51:38     58s] Ended Parasitic Extraction: (cpu=0:00:06, real=0:00:05, mem(process/total/peak)=17.84MB/6905.36MB/3013.08MB)
+[07/16 15:51:38     58s] 
+[07/16 15:51:38     58s] 
+[07/16 15:51:38     58s] Analyze Rail Settings:
+[07/16 15:51:38     58s] 	Temp directory: /tmp/ssv_tmpdir_14384_EGrhzK
+[07/16 15:51:38     58s] 	Work directory: ./work
+[07/16 15:51:38     58s] 	Output directory: Reff_domain
+[07/16 15:51:38     58s] 	Run directory: Reff_domain/PD_AO_125C_reff_1/
+[07/16 15:51:38     58s] 
+[07/16 15:51:38     58s] 
+[07/16 15:51:38     58s] (proc 1) Invoking: "/tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd Reff_domain/PD_AO_125C_reff_1/voltus_rail_smg.VDD_AO.cmd -l Reff_domain/PD_AO_125C_reff_1/voltus_rail_smg.VDD_AO.log" ...
+[07/16 15:51:38     58s] (proc 0) Invoking: "/tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd Reff_domain/PD_AO_125C_reff_1/voltus_rail_smg.VSS.cmd -l Reff_domain/PD_AO_125C_reff_1/voltus_rail_smg.VSS.log" ...
+[07/16 15:51:38     58s] (proc 0) Begin Merging power grid
+[07/16 15:51:38     58s] (proc 1) Begin Merging power grid
+[07/16 15:51:38     58s] (proc 0) Tech reference temperature: 25
+[07/16 15:51:38     58s] (proc 0) Target temperature: 125
+[07/16 15:51:38     58s] (proc 0) 
+[07/16 15:51:38     58s] (proc 1) Tech reference temperature: 25
+[07/16 15:51:38     58s] (proc 1) Target temperature: 125
+[07/16 15:51:38     58s] (proc 1) 
+[07/16 15:51:38     58s] (proc 0) Grid Statistics of Net VSS:
+[07/16 15:51:38     58s] (proc 0) - NODE
+[07/16 15:51:38     58s] (proc 0)   Total node: 6203
+[07/16 15:51:38     58s] (proc 0)     Top Level grid node: 6203
+[07/16 15:51:38     58s] (proc 0)       Top level interface node: 3667
+[07/16 15:51:38     58s] (proc 1) Grid Statistics of Net VDD_AO:
+[07/16 15:51:38     58s] (proc 0)     Missing interface node: 0
+[07/16 15:51:38     58s] (proc 1) - NODE
+[07/16 15:51:38     58s] (proc 0)     Cell internal node: 0
+[07/16 15:51:38     58s] (proc 1)   Total node: 6991
+[07/16 15:51:38     58s] (proc 0) - ELEM
+[07/16 15:51:38     58s] (proc 1)     Top Level grid node: 6535
+[07/16 15:51:38     58s] (proc 0)   Total element: 6354
+[07/16 15:51:38     58s] (proc 1)       Top level interface node: 3647
+[07/16 15:51:38     58s] (proc 0)     Top Level grid element: 6354
+[07/16 15:51:38     58s] (proc 1)     Missing interface node: 0
+[07/16 15:51:38     58s] (proc 0)     Cell internal element: 0
+[07/16 15:51:38     58s] (proc 1)     Cell internal node: 456
+[07/16 15:51:38     58s] (proc 0) - INST
+[07/16 15:51:38     58s] (proc 1) - ELEM
+[07/16 15:51:38     58s] (proc 0)   Instance logically connected: 2678
+[07/16 15:51:38     58s] (proc 1)   Total element: 8557
+[07/16 15:51:38     58s] (proc 0)     Tech: 4
+[07/16 15:51:38     58s] (proc 1)     Top Level grid element: 6657
+[07/16 15:51:38     58s] (proc 0)     StdCell: 2445
+[07/16 15:51:38     58s] (proc 1)     Cell internal element: 1900
+[07/16 15:51:38     58s] (proc 0)     Macro:
+[07/16 15:51:38     58s] (proc 1) - INST
+[07/16 15:51:38     58s] (proc 0)       Early: 229
+[07/16 15:51:38     58s] (proc 1)   Instance logically connected: 2198
+[07/16 15:51:38     58s] (proc 0)       IR: 0
+[07/16 15:51:38     58s] (proc 1)     Tech: 4
+[07/16 15:51:38     58s] (proc 1)     StdCell: 1965
+[07/16 15:51:38     58s] (proc 0)     Current Region:  0
+[07/16 15:51:38     58s] (proc 1)     Macro:
+[07/16 15:51:38     58s] (proc 0)   Dropped instance due to missing/incomplete cell library: 0
+[07/16 15:51:38     58s] (proc 1)       Early: 229
+[07/16 15:51:38     58s] (proc 0) - TAP
+[07/16 15:51:38     58s] (proc 1)       IR: 0
+[07/16 15:51:38     58s] (proc 0)   Total tap: 3667
+[07/16 15:51:38     58s] (proc 0) 
+[07/16 15:51:38     58s] (proc 1)     Current Region:  0
+[07/16 15:51:38     58s] (proc 0) Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=40.20MB/6985.88MB/3013.08MB)
+[07/16 15:51:38     58s] (proc 1)   Dropped instance due to missing/incomplete cell library: 0
+[07/16 15:51:38     58s] (proc 1) - TAP
+[07/16 15:51:38     58s] (proc 1)   Total tap: 3647
+[07/16 15:51:38     58s] (proc 1) 
+[07/16 15:51:38     58s] (proc 1) Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=37.91MB/6724.34MB/3013.08MB)
+[07/16 15:51:38     58s] 
+[07/16 15:51:38     58s] Begin Preparing Data for Rail Analysis
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Net VSS
+[07/16 15:51:39     58s]   Power Pin Location File: /home/idec/voltus_labs/res_analysis/../design/super_filter_VSS.pp
+[07/16 15:51:39     58s]   # Voltage Source Added/Total (%): 1/1 (100.00%)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Net VDD_AO
+[07/16 15:51:39     58s]   Power Pin Location File: /home/idec/voltus_labs/res_analysis/../design/super_filter_VDD_AO.pp
+[07/16 15:51:39     58s]   # Voltage Source Added/Total (%): 1/1 (100.00%)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin PowerGrid Integrity Analysis
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin Redistribute Disconnected Cap
+[07/16 15:51:39     58s] Ended Redistribute Disconnected Cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=128.75MB/8386.95MB/3013.08MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Ended PowerGrid Integrity Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=129.64MB/8386.95MB/3013.08MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin Report Generation
+[07/16 15:51:39     58s] The report generation will be performed on multiple processes and the voltus.log will be updated once all the reports are generated.
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Net VSS:
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin Preparing Database for Report Generation
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Circuit profile:
+[07/16 15:51:39     58s]                                                       Current    Voltage
+[07/16 15:51:39     58s] Layer Name                       Nodes   Resistors    Sources    Sources
+[07/16 15:51:39     58s] ----- --------------------  ----------  ----------  ---------  ---------
+[07/16 15:51:39     58s] 0     METAL_7                        2           1          0          0
+[07/16 15:51:39     58s] 1     VIA_6                          0           2          0          0
+[07/16 15:51:39     58s] 2     METAL_6                       51          43          2          0
+[07/16 15:51:39     58s] 3     VIA_5                          0          48          0          0
+[07/16 15:51:39     58s] 4     METAL_5                       63          25          0          1
+[07/16 15:51:39     58s] 5     VIA_4                          0          45          0          0
+[07/16 15:51:39     58s] 6     METAL_4                      236         199          0          0
+[07/16 15:51:39     58s] 7     VIA_3                          0         215          0          0
+[07/16 15:51:39     58s] 8     METAL_3                      216           1          0          0
+[07/16 15:51:39     58s] 9     VIA_2                          0         215          0          0
+[07/16 15:51:39     58s] 10    METAL_2                      220           3          0          0
+[07/16 15:51:39     58s] 11    VIA_1                          0         218          0          0
+[07/16 15:51:39     58s] 12    METAL_1                     5415        5339       3579          0
+[07/16 15:51:39     58s]                             ----------  ----------  ---------  ---------
+[07/16 15:51:39     58s] 13    Circuit total               6204        6354       3581          1
+[07/16 15:51:39     58s] Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=345.02MB/16028.43MB/3034.84MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=345.02MB/16028.43MB/3034.84MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin Effective resistance Report Generation
+[07/16 15:51:39     58s]   Minimum, Average, Maximum Effective Resistance: 2.801Ohm, 8.607Ohm, 18.352Ohm
+[07/16 15:51:39     58s]     Range 1(   16.408Ohm  -     18.354Ohm ):        94 (  3.51%)
+[07/16 15:51:39     58s]     Range 2(   14.464Ohm  -     16.408Ohm ):        90 (  3.36%)
+[07/16 15:51:39     58s]     Range 3(   12.520Ohm  -     14.464Ohm ):        94 (  3.51%)
+[07/16 15:51:39     58s]     Range 4(   10.576Ohm  -     12.520Ohm ):       155 (  5.79%)
+[07/16 15:51:39     58s]     Range 5(    8.632Ohm  -     10.576Ohm ):       845 ( 31.55%)
+[07/16 15:51:39     58s]     Range 6(    6.689Ohm  -      8.632Ohm ):       676 ( 25.24%)
+[07/16 15:51:39     58s]     Range 7(    4.745Ohm  -      6.689Ohm ):       504 ( 18.82%)
+[07/16 15:51:39     58s]     Range 8(    2.800Ohm  -      4.745Ohm ):       220 (  8.22%)
+[07/16 15:51:39     58s]   GIF plot: Reff_domain/PD_AO_125C_reff_1/Reports/VSS/effr.gif
+[07/16 15:51:39     58s] Ended Effective resistance Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=357.02MB/16028.43MB/3059.50MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Net VDD_AO:
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin Preparing Database for Report Generation
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Circuit profile:
+[07/16 15:51:39     58s]                                                       Current    Voltage
+[07/16 15:51:39     58s] Layer Name                       Nodes   Resistors    Sources    Sources
+[07/16 15:51:39     58s] ----- --------------------  ----------  ----------  ---------  ---------
+[07/16 15:51:39     58s] 0     METAL_6                       52          47          2          0
+[07/16 15:51:39     58s] 1     VIA_5                          0          50          0          0
+[07/16 15:51:39     58s] 2     METAL_5                       64          19          0          1
+[07/16 15:51:39     58s] 3     VIA_4                          0          54          0          0
+[07/16 15:51:39     58s] 4     METAL_4                      277         228          0          0
+[07/16 15:51:39     58s] 5     VIA_3                          0         253          0          0
+[07/16 15:51:39     58s] 6     METAL_3                      313          30          0          0
+[07/16 15:51:39     58s] 7     VIA_2                          0         313          0          0
+[07/16 15:51:39     58s] 8     METAL_2                      320           6          0          0
+[07/16 15:51:39     58s] 9     VIA_1                          0         314          0          0
+[07/16 15:51:39     58s] 10    METAL_1                     5509        5343       3564          0
+[07/16 15:51:39     58s] 11    REDUCED                      456        1900          0          0
+[07/16 15:51:39     58s]                             ----------  ----------  ---------  ---------
+[07/16 15:51:39     58s] 12    Circuit total               6992        8557       3566          1
+[07/16 15:51:39     58s] Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=347.51MB/16028.43MB/3034.84MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=347.51MB/16028.43MB/3034.84MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin Effective resistance Report Generation
+[07/16 15:51:39     58s]   Minimum, Average, Maximum Effective Resistance: 3.390Ohm, 12.972Ohm, 33.974Ohm
+[07/16 15:51:39     58s]     Range 1(   30.151Ohm  -     33.977Ohm ):       149 (  6.13%)
+[07/16 15:51:39     58s]     Range 2(   26.328Ohm  -     30.151Ohm ):       153 (  6.30%)
+[07/16 15:51:39     58s]     Range 3(   22.505Ohm  -     26.328Ohm ):       250 ( 10.29%)
+[07/16 15:51:39     58s]     Range 4(   18.682Ohm  -     22.505Ohm ):         0 (  0.00%)
+[07/16 15:51:39     58s]     Range 5(   14.859Ohm  -     18.682Ohm ):         1 (  0.04%)
+[07/16 15:51:39     58s]     Range 6(   11.036Ohm  -     14.859Ohm ):       340 ( 13.99%)
+[07/16 15:51:39     58s]     Range 7(    7.213Ohm  -     11.036Ohm ):       957 ( 39.38%)
+[07/16 15:51:39     58s]     Range 8(    3.390Ohm  -      7.213Ohm ):       580 ( 23.87%)
+[07/16 15:51:39     58s]   GIF plot: Reff_domain/PD_AO_125C_reff_1/Reports/VDD_AO/effr.gif
+[07/16 15:51:39     58s] Ended Effective resistance Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=360.18MB/16028.43MB/3059.50MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin Domain Based REFF Report Generation
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Begin Domain Based Reff Generation Report Generation
+[07/16 15:51:39     58s] Ended Domain Based Reff Generation Report Generation
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Ended Domain Based REFF Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=617.87MB/16285.64MB/3592.75MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Ended Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=617.87MB/16285.64MB/3592.75MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:39     58s] Ended Resistance Analysis: (cpu=0:00:01, real=0:00:14, mem(process/total/peak)=617.87MB/16285.64MB/3592.75MB)
+[07/16 15:51:39     58s] 
+[07/16 15:51:41     58s] 
+[07/16 15:51:41     58s] Rail Analysis Statistics:
+[07/16 15:51:41     58s] Warning messages:      0
+[07/16 15:51:41     58s] Error messages:        0
+[07/16 15:51:41     58s] 
+[07/16 15:51:41     58s] Rail Analysis completed successfully.
+[07/16 15:51:41     58s] 
+[07/16 15:51:41     58s] Finished Rail Analysis at 15:51:41 07/16/2026 (cpu=0:00:08, real=0:00:17, peak mem=3594.77MB)
+[07/16 15:51:41     58s] Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:59, real=0:13:06, mem=2875.88MB)
+[07/16 15:54:58     75s] <CMD> setLayerPreference powerNet -color {#0000FF #0010DE #0020BD #00319C #00417B #00525A #006239 #007318 #088300 #299400 #4AA400 #6AB400 #8BC500 #ACD500 #CDE600 #EEF600 #FFF900 #FFED00 #FFE200 #FFD600 #FFCB00 #FFBF00 #FFB400 #FFA800 #FF9500 #FF8000 #FF6A00 #FF5500 #FF4000 #FF2A00 #FF1500 #FF0000}
+[07/16 15:54:58     75s] <CMD> set_power_rail_display -plot none
+[07/16 15:54:58     75s] 
+[07/16 15:54:58     75s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 15:54:58     75s] <CMD> set_power_rail_display -enable_voltage_sources 0
+[07/16 15:54:58     75s] <CMD> set_power_rail_display -enable_percentage_range 0
+[07/16 15:54:58     75s] 
+[07/16 15:54:58     75s] 
+[07/16 15:54:58     75s] <CMD_INTERNAL> fit
+[07/16 15:56:11     86s] MGE PGDB.
+[07/16 15:56:11     86s] <CMD> ::read_power_rail_results -rail_directory ../lab/static_rail/ALL_125C_avg_1 -effective_resistance_file Reff_domain/PD_AO_125C_reff_1/domain_effr.rpt -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+[07/16 15:56:11     86s] MGE PGDB.
+[07/16 15:56:11     86s] MGE PGDB.
+[07/16 15:56:11     86s] avg best bestslidingavg worst worstavg worstslidingavg 
+[07/16 15:56:11     86s] timing whole 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading State Directory in Local GUI mode
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing Design.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] No Nets are Specified, will Load All the Nets Automatically.
+[07/16 15:56:11     86s] Nets Number: 3.
+[07/16 15:56:11     86s] Icf Flow Enabled   :  0
+[07/16 15:56:11     86s] Loading CellIdMap Sucessfully.
+[07/16 15:56:11     86s] is multi-die design:  0
+[07/16 15:56:11     86s] start creating net:VDD_AO  die: 
+[07/16 15:56:11     86s] start creating net:VDD_external  die: 
+[07/16 15:56:11     86s] start creating net:VSS  die: 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing Design.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2784.68MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Building Rail DB.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 7583 Nodes Loaded for VDD_AO.
+[07/16 15:56:11     86s] 9406 Elements Loaded for VDD_AO.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 1089 Nodes Loaded for VDD_external.
+[07/16 15:56:11     86s] 1269 Elements Loaded for VDD_external.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 6651 Nodes Loaded for VSS.
+[07/16 15:56:11     86s] 6993 Elements Loaded for VSS.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Total Nodes Number: 15321.
+[07/16 15:56:11     86s] Total Elements Number: 17668.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Building Rail DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2796.92MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Building Instance DB
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Loading Instances from PGDB.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 2198 Instances Loaded for VDD_AO.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 480 Instances Loaded for VDD_external.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 2678 Instances Loaded for VSS.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Total Instances Number: 2678.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Building Pin Map.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Pin Name List: 6 Pins Loaded.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] End Building Pin Map.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Building Instance DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2797.83MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading Plots in Multi-Thread Mode
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing tc Plot
+[07/16 15:56:11     86s] Ended Initializing tc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2797.83MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Initializing tc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15876)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing rc Plot
+[07/16 15:56:11     86s] Ended Initializing rc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2797.83MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Initializing rc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15875)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing Voltage Source Vu and Vc Plots
+[07/16 15:56:11     86s] Ended Initializing Voltage Source Vu and Vc Plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2797.83MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Initializing Voltage Source Vu and Vc Plots: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15873)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing ivdn Plot.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing ivdd Plot.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing ipceiv Plot.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing ipc Plot.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing piand pv Plots.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing thermal Plot.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing cap Plot
+[07/16 15:56:11     86s] Ended Initializing cap Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2797.83MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Initializing cap Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15878)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing unc Plot
+[07/16 15:56:11     86s] Ended Initializing unc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2797.83MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Initializing unc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15877)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing Rlrp Path.
+[07/16 15:56:11     86s] Ended Initializing Rlrp Path.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2797.83MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Initializing Rlrp Path.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15875)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing ir Plot
+[07/16 15:56:11     86s] Ended Initializing ir Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2797.83MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Initializing ir Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15874)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading ir Plot for VDD_external.
+[07/16 15:56:11     86s] 15321 Nodes of ir Loaded for VDD_external
+[07/16 15:56:11     86s] Ended Loading ir Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2798.64MB/5807.38MB/3594.77MB)Ended Loading ir Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15878)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading rc Plot for VDD_external.
+[07/16 15:56:11     86s] 0 Elements of rc Loaded for VDD_external
+[07/16 15:56:11     86s] Ended Loading rc Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2798.64MB/5807.38MB/3594.77MB)Ended Loading rc Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15873)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading rc Plot for VSS.
+[07/16 15:56:11     86s] 0 Elements of rc Loaded for VSS
+[07/16 15:56:11     86s] Ended Loading rc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading rc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15874)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading ir Plot for VSS.
+[07/16 15:56:11     86s] 15321 Nodes of ir Loaded for VSS
+[07/16 15:56:11     86s] Ended Loading ir Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading ir Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15875)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading tc Plot for VDD_AO.
+[07/16 15:56:11     86s] 3618 Nodes of tc Loaded for VDD_AO
+[07/16 15:56:11     86s] Ended Loading tc Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading tc Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15878)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading ir Plot for VDD_AO.
+[07/16 15:56:11     86s] 15321 Nodes of ir Loaded for VDD_AO
+[07/16 15:56:11     86s] Ended Loading ir Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading ir Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15876)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading cap Plot for VDD_external.
+[07/16 15:56:11     86s] 1089 Nodes of cap Loaded for VDD_external
+[07/16 15:56:11     86s] Ended Loading cap Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading cap Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15878)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading tc Plot for VSS.
+[07/16 15:56:11     86s] 3583 Nodes of tc Loaded for VSS
+[07/16 15:56:11     86s] Ended Loading tc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading tc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15874)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading tc Plot for VDD_external.
+[07/16 15:56:11     86s] 474 Nodes of tc Loaded for VDD_external
+[07/16 15:56:11     86s] Ended Loading tc Plot for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading tc Plot for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15873)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading rc Plot for VDD_AO.
+[07/16 15:56:11     86s] 0 Elements of rc Loaded for VDD_AO
+[07/16 15:56:11     86s] Ended Loading rc Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading rc Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15877)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading cap Plot for VDD_AO.
+[07/16 15:56:11     86s] 7583 Nodes of cap Loaded for VDD_AO
+[07/16 15:56:11     86s] Ended Loading cap Plot for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading cap Plot for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15875)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading cap Plot for VSS.
+[07/16 15:56:11     86s] 6651 Nodes of cap Loaded for VSS
+[07/16 15:56:11     86s] Ended Loading cap Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)Ended Loading cap Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15876)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] [Warning] Can not get instance peak current and instance switch data under path: ../lab/static_rail/ALL_125C_avg_1/Reports/ResultDB/info.json
+[07/16 15:56:11     86s] [Error] No IVDD Nets Pairs for creating Mcyc.
+[07/16 15:56:11     86s] Begin Loading unc for All Nets.
+[07/16 15:56:11     86s] 2 Nodes of unc Loaded for VDD_AO
+[07/16 15:56:11     86s] 0 Nodes of unc Loaded for VDD_external
+[07/16 15:56:11     86s] 2 Nodes of unc Loaded for VSS
+[07/16 15:56:11     86s] Ended Loading unc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Loading unc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15874)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading Voltage Source, Vu and Vc for All Nets.
+[07/16 15:56:11     86s] 1 Nodes of vsrcs Loaded for VDD_AO
+[07/16 15:56:11     86s] 1 Nodes of vc Loaded for VDD_AO
+[07/16 15:56:11     86s] 1 Nodes of vsrcs Loaded for VDD_external
+[07/16 15:56:11     86s] 1 Nodes of vc Loaded for VDD_external
+[07/16 15:56:11     86s] 1 Nodes of vsrcs Loaded for VSS
+[07/16 15:56:11     86s] 1 Nodes of vc Loaded for VSS
+[07/16 15:56:11     86s] Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5935.39MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15878)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading EIV Window instance switch and peak current for All Nets.
+[07/16 15:56:11     86s] Begin Initializing McycDB.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.00MB/5935.39MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15877)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] VDD_external RLRP Binary File Available.
+[07/16 15:56:11     86s] 480 Instance Based RLRP Instances Loaded for VDD_external.
+[07/16 15:56:11     86s] 2678 DB Instances Loaded for VDD_external.
+[07/16 15:56:11     86s] 480 RLRP Values Loaded from Binary Report for VDD_external.
+[07/16 15:56:11     86s] 0 RLRP Values Missed from Binary Report for VDD_external.
+[07/16 15:56:11     86s] Min: 4.936705 Max: 21.601063 for VDD_external.
+[07/16 15:56:11     86s] Ended Loading Instance Rlrp for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.75MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Loading Instance Rlrp for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15876)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] bestslidingavg is not valid method type 
+[07/16 15:56:11     86s] worstslidingavg is not valid method type 
+[07/16 15:56:11     86s] bestslidingavg is not valid method type 
+[07/16 15:56:11     86s] worstslidingavg is not valid method type 
+[07/16 15:56:11     86s] Begin Loading Rlrp Path for VDD_external.
+[07/16 15:56:11     86s] 1088 Nodes of Rlrp Path Loaded for VDD_external.Ended Loading Rlrp Path for VDD_external.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.75MB/5807.38MB/3594.77MB)Ended Loading Rlrp Path for VDD_external.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15877)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] VDD_AO RLRP Binary File Available.
+[07/16 15:56:11     86s] 2198 Instance Based RLRP Instances Loaded for VDD_AO.
+[07/16 15:56:11     86s] 2678 DB Instances Loaded for VDD_AO.
+[07/16 15:56:11     86s] 2198 RLRP Values Loaded from Binary Report for VDD_AO.
+[07/16 15:56:11     86s] 0 RLRP Values Missed from Binary Report for VDD_AO.
+[07/16 15:56:11     86s] Min: 13.231585 Max: 109.885757 for VDD_AO.
+[07/16 15:56:11     86s] Ended Loading Instance Rlrp for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.12MB/5935.39MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Loading Instance Rlrp for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15875)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Thermal file not found, so no thermal data
+[07/16 15:56:11     86s] Begin Loading Rlrp Path for VDD_AO.
+[07/16 15:56:11     86s] 7582 Nodes of Rlrp Path Loaded for VDD_AO.Ended Loading Rlrp Path for VDD_AO.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.12MB/5935.39MB/3594.77MB)Ended Loading Rlrp Path for VDD_AO.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15878)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] VSS RLRP Binary File Available.
+[07/16 15:56:11     86s] 2678 Instance Based RLRP Instances Loaded for VSS.
+[07/16 15:56:11     86s] 2678 DB Instances Loaded for VSS.
+[07/16 15:56:11     86s] 2678 RLRP Values Loaded from Binary Report for VSS.
+[07/16 15:56:11     86s] 0 RLRP Values Missed from Binary Report for VSS.
+[07/16 15:56:11     86s] Min: 5.488943 Max: 36.555927 for VSS.
+[07/16 15:56:11     86s] Ended Loading Instance Rlrp for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.12MB/5935.39MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Loading Instance Rlrp for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15874)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading Rlrp Path for VSS.
+[07/16 15:56:11     86s] 6650 Nodes of Rlrp Path Loaded for VSS.Ended Loading Rlrp Path for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.12MB/5935.39MB/3594.77MB)Ended Loading Rlrp Path for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15876)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Loading Instance Pi Pv for All Nets.
+[07/16 15:56:11     86s] 228 PiPv Loaded for VDD_AO.
+[07/16 15:56:11     86s] Begin Loading Instance Pi Pv for All Nets.
+[07/16 15:56:11     86s] Ended Loading Instance Pi Pv for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15877)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] bestslidingavg is not valid method type 
+[07/16 15:56:11     86s] worstslidingavg is not valid method type 
+[07/16 15:56:11     86s] bestslidingavg is not valid method type 
+[07/16 15:56:11     86s] worstslidingavg is not valid method type 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing InstPeak DB.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 0 Instances Loaded by Names without CellIDMap for Instance Peak Current.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing InstPeak DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.09MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing InstPeak DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15873)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing IVDN DB.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 0 Instances Loaded by Names without CellIDMap for IVDN.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing IVDN DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2799.75MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing IVDN DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15873)
+[07/16 15:56:11     86s] 2678 Instance Based Instances Voltage Net Loaded for VSS (Avg, timing)
+[07/16 15:56:11     86s] 2678 Instance Based Instances Voltage Net Loaded for VSS (Worst, timing)
+[07/16 15:56:11     86s] 2678 Instance Based Instances Voltage Net Loaded for VSS (Avg, whole)
+[07/16 15:56:11     86s] 2678 Instance Based Instances Voltage Net Loaded for VSS (Worst, whole)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Net Loaded for VDD_external (Avg, timing)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Net Loaded for VDD_external (Worst, timing)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Net Loaded for VDD_external (Avg, whole)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Net Loaded for VDD_external (Worst, whole)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Net Loaded for VDD_AO (Avg, timing)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Net Loaded for VDD_AO (Worst, timing)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Net Loaded for VDD_AO (Avg, whole)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Net Loaded for VDD_AO (Worst, whole)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing IVDD DB.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 0 Instances Loaded by Names without CellIDMap for IVDD.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing IVDD DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.09MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing IVDD DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15873)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (Avg, timing)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (Worst, timing)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (WorstAvg, timing)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (Avg, whole)
+[07/16 15:56:11     86s] 480 Instance Based Instances Voltage Domain Loaded for VDD_external and VSS (Worst, whole)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (Avg, timing)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (Worst, timing)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (WorstAvg, timing)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (Avg, whole)
+[07/16 15:56:11     86s] 2198 Instance Based Instances Voltage Domain Loaded for VDD_AO and VSS (Worst, whole)
+[07/16 15:56:11     86s] Ended Loading ivdd and ivdn for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.09MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] Ended Loading ivdd and ivdn for All Nets.: (cpu=00:00:00:002, real=00:00:00:002, pid=14384, tid=15873)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Loading ir Plot percentage data.: (cpu=00:00:00:000, real=00:00:00:000, pid=14384, tid=15874)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Loading Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.09MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Parse Domain Based Effective Resistance file...
+[07/16 15:56:11     86s] Parse Domain based Effective Resistance file completed.
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin reading tpd data from DB
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Building query for Plots in Multi-Thread Mode
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing Node Based Data Query
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Build Node Based Data Query
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Build Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Set Query for ir
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing Element Based Data Query
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Initializing Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Build Element Based Data Query
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Build Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Set Query for rc
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Set Query for rc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Set Query for res
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Set Query for res: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Initializing Sparse Node Based Data Query
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Set Query for vc
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Set Query for tc
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Set Query for unc
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.35MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Set Query for cap
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.43MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2800.43MB/5807.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Preparing Data for Renders
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Instances Number: 2678.
+[07/16 15:56:11     86s] Instances Number: 2678.
+[07/16 15:56:11     86s] Set InstDB to Path Render
+[07/16 15:56:11     86s] Set RailDB to Path Render
+[07/16 15:56:11     86s] Set Rail Data to Path Render
+[07/16 15:56:11     86s] Set IR Data to Path Render
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Begin Generating Image cache for plots
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2929.86MB/5937.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2929.86MB/5937.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] 
+[07/16 15:56:11     86s] Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2929.86MB/5937.38MB/3594.77MB)
+[07/16 15:56:11     86s] 
+[07/16 15:56:20     86s] <CMD> set_power_rail_display -plot none
+[07/16 15:56:20     86s] 
+[07/16 15:56:20     86s] 
+[07/16 15:56:20     86s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 15:56:23     87s] <CMD> set_power_rail_display -plot effr
+[07/16 15:56:23     87s] 
+[07/16 15:56:23     87s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 15:56:38     87s] <CMD> set_power_rail_display -enable_result_browser 1
+[07/16 15:56:38     87s] 
+[07/16 15:56:41     88s] <CMD> set_power_rail_display -enable_result_browser 0
+[07/16 15:56:41     88s] 
+[07/16 15:57:31     90s] The selected object has no rlrp path.
+[07/16 15:57:55     91s] <CMD> set_power_rail_display -enable_rlrp 0 -plot effr
+[07/16 15:57:55     91s] 
+[07/16 15:57:56     92s] <CMD> selectInst external/FILLER_PD_external_impl0_217
+[07/16 15:57:56     92s] external/FILLER_PD_external_impl0_217 does not constain any power or rail data
+[07/16 15:57:56     92s] external/FILLER_PD_external_impl0_217 does not constain any power or rail data
+[07/16 15:57:59     92s] <CMD> deselectAll
+[07/16 15:57:59     92s] <CMD> selectInst ring/FILLER_PD_ring_impl0_348
+[07/16 15:57:59     92s] ring/FILLER_PD_ring_impl0_348 does not constain any power or rail data
+[07/16 15:57:59     92s] ring/FILLER_PD_ring_impl0_348 does not constain any power or rail data
+[07/16 15:58:01     92s] The selected object has no rlrp path.
+[07/16 15:58:01     92s] ring/FILLER_PD_ring_impl0_348 does not constain any power or rail data
+[07/16 15:58:01     92s] ring/FILLER_PD_ring_impl0_348 does not constain any power or rail data
+[07/16 15:58:05     92s] <CMD> set_power_rail_display -enable_rlrp 0 -plot effr
+[07/16 15:58:05     92s] 
+[07/16 15:58:05     92s] ring/FILLER_PD_ring_impl0_348 does not constain any power or rail data
+[07/16 15:58:05     92s] ring/FILLER_PD_ring_impl0_348 does not constain any power or rail data
+[07/16 15:58:16     93s] <CMD> set_power_rail_display -enable_result_browser 1
+[07/16 15:58:16     93s] 
+[07/16 15:58:18     93s] In resultBrowserSelectDetail
+[07/16 15:58:18     93s] selected rows: 8
+[07/16 15:58:18     93s] At beginning, dealedSelectedRows: 
+[07/16 15:58:18     93s] At beginning, selectedRows: 8
+[07/16 15:58:18     93s] At beginning, the loc of selected rows is: 
+[07/16 15:58:18     93s] selectedRes: 
+[07/16 15:58:18     93s] selectedInst: 
+[07/16 15:58:18     93s] selectedNode: 
+[07/16 15:58:18     93s] selectedResLoc: 
+[07/16 15:58:18     93s] column/g1125 
+[07/16 15:58:18     93s] At end, dealedSelectedRows: 8
+[07/16 15:58:18     93s] At end, selectedRows: 8
+[07/16 15:58:18     93s] At end, the loc of selected rows is: {164.14 95.41 166.75 98.02}
+[07/16 15:58:18     93s] selectedResLoc: 
+[07/16 15:58:18     93s] selectedRes: 
+[07/16 15:58:18     93s] selectedNode: 
+[07/16 15:58:18     93s] selectedInst: column/g1125
+[07/16 15:58:18     93s] Dealing with the zoom area
+[07/16 15:58:18     93s] xmin: 164.14; ymin: 95.41; xmax: 166.75; ymax: 98.02
+[07/16 15:58:18     93s] <CMD_INTERNAL> zoomBox 161.14 92.41 169.75 101.02
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:18     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] <CMD_INTERNAL> zoomBox 159.84900 89.49150 169.97850 103.28700
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:20     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] 
+[07/16 15:58:21     93s] package element situation 2 : find the package node, current element is valid but paret element invalid , current node: 6607 parent node : 6609 Elem1.id 302 size: 64 index: 62 Voltage source name :parent_node:vsrc3 node:
+[07/16 15:58:21     93s] will skip voltage source element, Elem1.id 302
+[07/16 15:58:21     93s] 
+[07/16 15:58:21     93s] Net Name: VDD_AO
+[07/16 15:58:21     93s] Instance Name: column/g1125
+[07/16 15:58:21     93s] Cell Name: MX2X1
+[07/16 15:58:21     93s]  Layer/Via#  PGResistor  Resistance(cumulative) Ohm  Voltage_Drop(cumulative) V  Length  Node1#(X,Y)  Node2#(X,Y)  Net RElemID
+[07/16 15:58:21     93s]  VSRC       N 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0   8.39000,370.35001   8.39000,370.35001  VDD_AO 6609
+[07/16 15:58:21     93s]  METAL_5    N 1.0200e-02 1.0200e-02 5.4240e-06 5.4240e-06 0.34   8.05000,370.35001   8.39000,370.35001  VDD_AO 302
+[07/16 15:58:21     93s]  METAL_5    N 1.0602e-04 1.0306e-02 0.0000e+00 5.4240e-06 0.34   8.05000,370.01001   8.05000,370.35001  VDD_AO 301
+[07/16 15:58:21     93s]  VIA_5      N 8.7500e-02 9.7806e-02 3.2604e-05 3.8028e-05 0.14   8.05000,370.01001   8.05000,370.01001  VDD_AO 280
+[07/16 15:58:21     93s]  METAL_6    N 5.6050e-05 9.7862e-02 5.9605e-08 3.8087e-05 0.34   8.39000,370.01001   8.05000,370.01001  VDD_AO 8
+[07/16 15:58:21     93s]  METAL_6    N 1.0828e+01 1.0926e+01 5.6522e-03 5.6903e-03 360.9   8.39000,9.07000   8.39000,370.01001  VDD_AO 4
+[07/16 15:58:21     93s]  METAL_6    N 3.0600e-02 1.0957e+01 9.0599e-06 5.6994e-03 1.02   8.39000,8.05000   8.39000,9.07000  VDD_AO 6
+[07/16 15:58:21     93s]  METAL_6    N 5.6050e-05 1.0957e+01 0.0000e+00 5.6994e-03 0.34   8.39000,8.05000   8.05000,8.05000  VDD_AO 10
+[07/16 15:58:21     93s]  VIA_5      N 8.7500e-02 1.1044e+01 1.4246e-05 5.7136e-03 0.14   8.05000,8.05000   8.05000,8.05000  VDD_AO 284
+[07/16 15:58:21     93s]  METAL_5    N 5.8742e-05 1.1044e+01 0.0000e+00 5.7136e-03 0.34   8.05000,8.05000   8.05000,8.39000  VDD_AO 375
+[07/16 15:58:21     93s]  METAL_5    N 3.0600e-02 1.1075e+01 9.0599e-06 5.7227e-03 1.02   8.05000,8.39000   9.07000,8.39000  VDD_AO 376
+[07/16 15:58:21     93s]  METAL_5    N 5.4960e-01 1.1624e+01 2.8694e-04 6.0096e-03 18.32   9.07000,8.39000   27.39000,8.39000  VDD_AO 374
+[07/16 15:58:21     93s]  METAL_5    N 1.2879e+00 1.2912e+01 6.0868e-04 6.6183e-03 42.93   27.39000,8.39000   70.32000,8.39000  VDD_AO 372
+[07/16 15:58:21     93s]  METAL_5    N 1.2621e+00 1.4174e+01 3.8880e-04 7.0071e-03 42.07   70.32000,8.39000   112.39000,8.39000  VDD_AO 370
+[07/16 15:58:21     93s]  METAL_5    N 2.4300e-01 1.4417e+01 8.1599e-05 7.0887e-03 8.1   112.39000,8.39000   120.49000,8.39000  VDD_AO 368
+[07/16 15:58:21     93s]  METAL_5    N 5.8742e-05 1.4418e+01 0.0000e+00 7.0887e-03 0.34   120.49000,8.05000   120.49000,8.39000  VDD_AO 365
+[07/16 15:58:21     93s]  VIA_4      N 1.7500e-01 1.4593e+01 8.1062e-06 7.0968e-03 0.14   120.49000,8.05000   120.49000,8.05000  VDD_AO 507
+[07/16 15:58:21     93s]  METAL_4    N 8.7429e-02 1.4680e+01 4.0531e-06 7.1009e-03 1.02   120.49000,8.05000   120.49000,9.07000  VDD_AO 655
+[07/16 15:58:21     93s]  METAL_4    N 5.7686e-01 1.5257e+01 4.6730e-05 7.1476e-03 6.73   120.49000,9.07000   120.49000,15.80000  VDD_AO 654
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.5481e+01 1.7464e-05 7.1651e-03 2.62   120.49000,15.80000   120.49000,18.42000  VDD_AO 653
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.5704e+01 1.6809e-05 7.1819e-03 2.6   120.49000,18.42000   120.49000,21.02000  VDD_AO 652
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.5929e+01 1.6570e-05 7.1985e-03 2.62   120.49000,21.02000   120.49000,23.64000  VDD_AO 651
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.6152e+01 1.6272e-05 7.2147e-03 2.6   120.49000,23.64000   120.49000,26.24000  VDD_AO 650
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.6376e+01 1.5497e-05 7.2302e-03 2.62   120.49000,26.24000   120.49000,28.86000  VDD_AO 649
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.6599e+01 1.4663e-05 7.2449e-03 2.6   120.49000,28.86000   120.49000,31.46000  VDD_AO 648
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.6824e+01 1.3828e-05 7.2587e-03 2.62   120.49000,31.46000   120.49000,34.08000  VDD_AO 647
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.7047e+01 1.2815e-05 7.2715e-03 2.6   120.49000,34.08000   120.49000,36.68000  VDD_AO 646
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.7271e+01 1.1981e-05 7.2835e-03 2.62   120.49000,36.68000   120.49000,39.30000  VDD_AO 645
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.7494e+01 1.0967e-05 7.2945e-03 2.6   120.49000,39.30000   120.49000,41.90000  VDD_AO 644
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.7719e+01 1.0133e-05 7.3046e-03 2.62   120.49000,41.90000   120.49000,44.52000  VDD_AO 643
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.7941e+01 9.1791e-06 7.3138e-03 2.6   120.49000,44.52000   120.49000,47.12000  VDD_AO 642
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.8166e+01 8.1062e-06 7.3219e-03 2.62   120.49000,47.12000   120.49000,49.74000  VDD_AO 641
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.8389e+01 7.0333e-06 7.3289e-03 2.6   120.49000,49.74000   120.49000,52.34000  VDD_AO 640
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.8613e+01 6.1989e-06 7.3351e-03 2.62   120.49000,52.34000   120.49000,54.96000  VDD_AO 639
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.8836e+01 5.3048e-06 7.3404e-03 2.6   120.49000,54.96000   120.49000,57.56000  VDD_AO 638
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.9061e+01 3.3975e-06 7.3438e-03 2.62   120.49000,57.56000   120.49000,60.18000  VDD_AO 637
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.9284e+01 1.4305e-06 7.3453e-03 2.6   120.49000,60.18000   120.49000,62.78000  VDD_AO 636
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.9508e+01 -2.1458e-06 7.3431e-03 2.62   120.49000,62.78000   120.49000,65.40000  VDD_AO 635
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 1.9731e+01 -5.7220e-06 7.3374e-03 2.6   120.49000,65.40000   120.49000,68.00000  VDD_AO 634
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 1.9956e+01 -6.7949e-06 7.3306e-03 2.62   120.49000,68.00000   120.49000,70.62000  VDD_AO 633
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 2.0179e+01 -7.8082e-06 7.3228e-03 2.6   120.49000,70.62000   120.49000,73.22000  VDD_AO 632
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 2.0403e+01 -8.9407e-06 7.3138e-03 2.62   120.49000,73.22000   120.49000,75.84000  VDD_AO 631
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 2.0626e+01 -1.0014e-05 7.3038e-03 2.6   120.49000,75.84000   120.49000,78.44000  VDD_AO 630
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 2.0851e+01 -1.1146e-05 7.2927e-03 2.62   120.49000,78.44000   120.49000,81.06000  VDD_AO 629
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 2.1073e+01 -1.2159e-05 7.2805e-03 2.6   120.49000,81.06000   120.49000,83.66000  VDD_AO 628
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 2.1298e+01 -1.3649e-05 7.2669e-03 2.62   120.49000,83.66000   120.49000,86.28000  VDD_AO 627
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 2.1521e+01 -1.4842e-05 7.2520e-03 2.6   120.49000,86.28000   120.49000,88.88000  VDD_AO 626
+[07/16 15:58:21     93s]  METAL_4    N 2.2457e-01 2.1745e+01 -1.6093e-05 7.2359e-03 2.62   120.49000,88.88000   120.49000,91.50000  VDD_AO 625
+[07/16 15:58:21     93s]  METAL_4    N 2.2286e-01 2.1968e+01 -1.6987e-05 7.2190e-03 2.6   120.49000,91.50000   120.49000,94.10000  VDD_AO 624
+[07/16 15:58:21     93s]  VIA_3      N 3.5000e-01 2.2318e+01 1.9073e-06 7.2209e-03 0.14   120.49000,94.10000   120.49000,94.10000  VDD_AO 999
+[07/16 15:58:21     93s]  VIA_2      N 3.5000e-01 2.2668e+01 1.9670e-06 7.2228e-03 0.14   120.49000,94.10000   120.49000,94.10000  VDD_AO 1396
+[07/16 15:58:21     93s]  VIA_1      N 3.5000e-01 2.3018e+01 1.9670e-06 7.2248e-03 0.14   120.49000,94.10000   120.49000,94.10000  VDD_AO 1800
+[07/16 15:58:21     93s]  REDUCED    INT 1.0000e-04 2.3018e+01 0.0000e+00 7.2248e-03 0   120.49000,94.10000   121.05700,94.38900  VDD_AO 7405
+[07/16 15:58:21     93s]  REDUCED    RON( 74.7294 ) 7.4729e+01 9.7748e+01 3.9768e-04 7.6225e-03 0   121.05700,94.38900   121.62450,94.67850  VDD_AO 7423
+[07/16 15:58:21     93s]  REDUCED    INT 1.0000e-04 9.7748e+01 0.0000e+00 7.6225e-03 0   128.52499,95.05750   121.62450,94.67850  VDD_AO 7413
+[07/16 15:58:21     93s]  METAL_1    N 1.0833e-01 9.7856e+01 5.3644e-07 7.6230e-03 0.1625   128.52499,95.05750   128.52499,95.22000  VDD_AO 5369
+[07/16 15:58:21     93s]  METAL_1    N 1.2667e-01 9.7983e+01 5.9605e-07 7.6236e-03 0.19   128.52499,95.22000   128.52499,95.41000  VDD_AO 5370
+[07/16 15:58:21     93s]  METAL_1    N 1.3733e+00 9.9356e+01 1.6570e-05 7.6402e-03 6.18   128.52499,95.41000   134.70500,95.41000  VDD_AO 5325
+[07/16 15:58:21     93s]  METAL_1    N 1.9656e+00 1.0132e+02 1.6332e-05 7.6565e-03 8.845   134.70500,95.41000   143.55000,95.41000  VDD_AO 5324
+[07/16 15:58:21     93s]  METAL_1    N 4.1889e-01 1.0174e+02 3.0994e-06 7.6596e-03 1.885   143.55000,95.41000   145.43500,95.41000  VDD_AO 5323
+[07/16 15:58:21     93s]  METAL_1    N 1.6433e+00 1.0338e+02 9.4771e-06 7.6691e-03 7.395   145.43500,95.41000   152.83000,95.41000  VDD_AO 5322
+[07/16 15:58:21     93s]  METAL_1    N 8.0556e-01 1.0419e+02 3.9339e-06 7.6730e-03 3.625   152.83000,95.41000   156.45500,95.41000  VDD_AO 5321
+[07/16 15:58:21     93s]  METAL_1    N 1.3533e+00 1.0554e+02 3.5763e-06 7.6766e-03 6.09   156.45500,95.41000   162.54500,95.41000  VDD_AO 5320
+[07/16 15:58:21     93s]  METAL_1    N 6.4444e-01 1.0619e+02 2.9802e-07 7.6769e-03 2.9   162.54500,95.41000   165.44501,95.41000  VDD_AO 5319
+[07/16 15:58:21     93s] 
+[07/16 15:58:21     93s] Summary
+[07/16 15:58:21     93s] Layer/Via Resistance(Ohm) Voltage_Drop(V) R_Cumulative(Ohm) Vdrop_Cummulative(V) 
+[07/16 15:58:21     93s] VSRC       0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 
+[07/16 15:58:21     93s] METAL_5    1.0306e-02 5.4240e-06 1.0306e-02 5.4240e-06 
+[07/16 15:58:21     93s] VIA_5      8.7500e-02 3.2604e-05 9.7806e-02 3.8028e-05 
+[07/16 15:58:21     93s] METAL_6    1.0859e+01 5.6614e-03 1.0957e+01 5.6994e-03 
+[07/16 15:58:21     93s] VIA_5      8.7500e-02 1.4246e-05 1.1044e+01 5.7136e-03 
+[07/16 15:58:21     93s] METAL_5    3.3733e+00 1.3751e-03 1.4418e+01 7.0887e-03 
+[07/16 15:58:21     93s] VIA_4      1.7500e-01 8.1062e-06 1.4593e+01 7.0968e-03 
+[07/16 15:58:21     93s] METAL_4    7.3757e+00 1.2213e-04 2.1968e+01 7.2190e-03 
+[07/16 15:58:21     93s] VIA_3      3.5000e-01 1.9073e-06 2.2318e+01 7.2209e-03 
+[07/16 15:58:21     93s] VIA_2      3.5000e-01 1.9670e-06 2.2668e+01 7.2228e-03 
+[07/16 15:58:21     93s] VIA_1      3.5000e-01 1.9670e-06 2.3018e+01 7.2248e-03 
+[07/16 15:58:21     93s] REDUCED    1.0000e-04 0.0000e+00 2.3018e+01 7.2248e-03 
+[07/16 15:58:21     93s] PowerGate  7.4729e+01 3.9768e-04 9.7748e+01 7.6225e-03 
+[07/16 15:58:21     93s] REDUCED    1.0000e-04 0.0000e+00 9.7748e+01 7.6225e-03 
+[07/16 15:58:21     93s] METAL_1    8.4394e+00 5.4419e-05 1.0619e+02 7.6769e-03 
+[07/16 15:58:21     93s] 
+[07/16 15:58:21     93s] package element situation 2 : find the package node, current element is valid but paret element invalid , current node: 15013 parent node : 15016 Elem1.id 405 size: 84 index: 82 Voltage source name :parent_node:VSSvsrc1 node:
+[07/16 15:58:21     93s] will skip voltage source element, Elem1.id 405
+[07/16 15:58:21     93s] 
+[07/16 15:58:21     93s] Net Name: VSS
+[07/16 15:58:21     93s] Instance Name: column/g1125
+[07/16 15:58:21     93s] Cell Name: MX2X1
+[07/16 15:58:21     93s]  Layer/Via#  PGResistor  Resistance(cumulative) Ohm  Voltage_Drop(cumulative) V  Length  Node1#(X,Y)  Node2#(X,Y)  Net RElemID
+[07/16 15:58:21     93s]  VSRC       N 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0   3.39000,375.35001   3.39000,375.35001  VSS 6346
+[07/16 15:58:21     93s]  METAL_5    N 2.0400e-02 2.0400e-02 0.0000e+00 0.0000e+00 0.68   3.39000,375.35001   4.07000,375.35001  VSS 405
+[07/16 15:58:21     93s]  METAL_5    N 7.3560e-01 7.5600e-01 0.0000e+00 0.0000e+00 24.52   4.07000,375.35001   28.59000,375.35001  VSS 404
+[07/16 15:58:21     93s]  METAL_5    N 6.6600e-02 8.2260e-01 0.0000e+00 0.0000e+00 2.22   28.59000,375.35001   30.81000,375.35001  VSS 402
+[07/16 15:58:21     93s]  METAL_5    N 1.0333e-04 8.2270e-01 0.0000e+00 0.0000e+00 0.34   30.81000,375.01001   30.81000,375.35001  VSS 399
+[07/16 15:58:21     93s]  VIA_5      N 8.7500e-02 9.1020e-01 0.0000e+00 0.0000e+00 0.14   30.81000,375.01001   30.81000,375.01001  VSS 256
+[07/16 15:58:21     93s]  METAL_6    N 1.7551e-04 9.1038e-01 0.0000e+00 0.0000e+00 0.34   31.15000,375.01001   30.81000,375.01001  VSS 72
+[07/16 15:58:21     93s]  METAL_6    N 7.5990e-01 1.6703e+00 0.0000e+00 0.0000e+00 25.33   31.15000,349.67999   31.15000,375.01001  VSS 32
+[07/16 15:58:21     93s]  METAL_6    N 3.0600e-02 1.7009e+00 0.0000e+00 0.0000e+00 1.02   31.15000,348.66000   31.15000,349.67999  VSS 34
+[07/16 15:58:21     93s]  METAL_6    N 1.5900e-01 1.8599e+00 0.0000e+00 0.0000e+00 5.3   31.15000,343.35999   31.15000,348.66000  VSS 36
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 2.0165e+00 0.0000e+00 0.0000e+00 5.22   31.15000,338.14001   31.15000,343.35999  VSS 38
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 2.1731e+00 0.0000e+00 0.0000e+00 5.22   31.15000,332.92001   31.15000,338.14001  VSS 40
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 2.3297e+00 0.0000e+00 0.0000e+00 5.22   31.15000,327.70001   31.15000,332.92001  VSS 42
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 2.4863e+00 0.0000e+00 0.0000e+00 5.22   31.15000,322.48001   31.15000,327.70001  VSS 44
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 2.6429e+00 0.0000e+00 0.0000e+00 5.22   31.15000,317.26001   31.15000,322.48001  VSS 46
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 2.7995e+00 0.0000e+00 0.0000e+00 5.22   31.15000,312.04001   31.15000,317.26001  VSS 48
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 2.9561e+00 0.0000e+00 0.0000e+00 5.22   31.15000,306.82001   31.15000,312.04001  VSS 50
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 3.1127e+00 0.0000e+00 0.0000e+00 5.22   31.15000,301.60001   31.15000,306.82001  VSS 52
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 3.2693e+00 0.0000e+00 0.0000e+00 5.22   31.15000,296.38000   31.15000,301.60001  VSS 54
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 3.4259e+00 0.0000e+00 0.0000e+00 5.22   31.15000,291.16000   31.15000,296.38000  VSS 56
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 3.5825e+00 0.0000e+00 0.0000e+00 5.22   31.15000,285.94000   31.15000,291.16000  VSS 58
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 3.7391e+00 0.0000e+00 0.0000e+00 5.22   31.15000,280.72000   31.15000,285.94000  VSS 60
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 3.8957e+00 0.0000e+00 0.0000e+00 5.22   31.15000,275.50000   31.15000,280.72000  VSS 62
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 4.0523e+00 0.0000e+00 0.0000e+00 5.22   31.15000,270.28000   31.15000,275.50000  VSS 64
+[07/16 15:58:21     93s]  METAL_6    N 1.5660e-01 4.2089e+00 0.0000e+00 0.0000e+00 5.22   31.15000,265.06000   31.15000,270.28000  VSS 66
+[07/16 15:58:21     93s]  METAL_6    N 9.7800e-02 4.3067e+00 0.0000e+00 0.0000e+00 3.26   31.15000,261.79999   31.15000,265.06000  VSS 68
+[07/16 15:58:21     93s]  METAL_6    N 3.0600e-02 4.3373e+00 0.0000e+00 0.0000e+00 1.02   31.15000,260.78000   31.15000,261.79999  VSS 70
+[07/16 15:58:21     93s]  METAL_6    N 1.7551e-04 4.3375e+00 0.0000e+00 0.0000e+00 0.34   31.15000,260.78000   30.81000,260.78000  VSS 92
+[07/16 15:58:21     93s]  VIA_5      N 8.7500e-02 4.4250e+00 0.0000e+00 0.0000e+00 0.14   30.81000,260.78000   30.81000,260.78000  VSS 294
+[07/16 15:58:21     93s]  METAL_5    N 1.2543e-04 4.4251e+00 0.0000e+00 0.0000e+00 0.34   30.81000,260.78000   30.81000,261.12000  VSS 333
+[07/16 15:58:21     93s]  METAL_5    N 3.0600e-02 4.4557e+00 0.0000e+00 0.0000e+00 1.02   30.81000,261.12000   31.83000,261.12000  VSS 334
+[07/16 15:58:21     93s]  METAL_5    N 2.4528e+00 6.9085e+00 0.0000e+00 0.0000e+00 81.76   31.83000,261.12000   113.59000,261.12000  VSS 332
+[07/16 15:58:21     93s]  METAL_5    N 1.2543e-04 6.9086e+00 0.0000e+00 0.0000e+00 0.34   113.59000,260.78000   113.59000,261.12000  VSS 329
+[07/16 15:58:21     93s]  VIA_4      N 1.1667e-01 7.0253e+00 0.0000e+00 0.0000e+00 0.14   113.59000,260.78000   113.59000,260.78000  VSS 513
+[07/16 15:58:21     93s]  METAL_4    N 3.6960e-01 7.3949e+00 0.0000e+00 0.0000e+00 6.16   113.59000,254.62000   113.59000,260.78000  VSS 630
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 7.7081e+00 0.0000e+00 0.0000e+00 5.22   113.59000,249.39999   113.59000,254.62000  VSS 631
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 8.0213e+00 0.0000e+00 0.0000e+00 5.22   113.59000,244.17999   113.59000,249.39999  VSS 632
+[07/16 15:58:21     93s]  METAL_4    N 8.2380e-01 8.8451e+00 0.0000e+00 0.0000e+00 13.73   113.59000,230.45000   113.59000,244.17999  VSS 633
+[07/16 15:58:21     93s]  METAL_4    N 4.2900e-01 9.2741e+00 0.0000e+00 0.0000e+00 7.15   113.59000,223.30000   113.59000,230.45000  VSS 634
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 9.5873e+00 0.0000e+00 0.0000e+00 5.22   113.59000,218.08000   113.59000,223.30000  VSS 635
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 9.9005e+00 0.0000e+00 0.0000e+00 5.22   113.59000,212.86000   113.59000,218.08000  VSS 636
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.0214e+01 0.0000e+00 0.0000e+00 5.22   113.59000,207.64000   113.59000,212.86000  VSS 637
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.0527e+01 0.0000e+00 0.0000e+00 5.22   113.59000,202.42000   113.59000,207.64000  VSS 638
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.0840e+01 0.0000e+00 0.0000e+00 5.22   113.59000,197.20000   113.59000,202.42000  VSS 639
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.1153e+01 0.0000e+00 0.0000e+00 5.22   113.59000,191.98000   113.59000,197.20000  VSS 640
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.1466e+01 0.0000e+00 0.0000e+00 5.22   113.59000,186.75999   113.59000,191.98000  VSS 641
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.1780e+01 0.0000e+00 0.0000e+00 5.22   113.59000,181.53999   113.59000,186.75999  VSS 642
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.2093e+01 0.0000e+00 0.0000e+00 5.22   113.59000,176.32001   113.59000,181.53999  VSS 643
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.2406e+01 0.0000e+00 0.0000e+00 5.22   113.59000,171.10001   113.59000,176.32001  VSS 644
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.2719e+01 0.0000e+00 0.0000e+00 5.22   113.59000,165.88000   113.59000,171.10001  VSS 645
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.3032e+01 0.0000e+00 0.0000e+00 5.22   113.59000,160.66000   113.59000,165.88000  VSS 646
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.3346e+01 0.0000e+00 0.0000e+00 5.22   113.59000,155.44000   113.59000,160.66000  VSS 647
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.3659e+01 0.0000e+00 0.0000e+00 5.22   113.59000,150.22000   113.59000,155.44000  VSS 648
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.3972e+01 0.0000e+00 0.0000e+00 5.22   113.59000,145.00000   113.59000,150.22000  VSS 649
+[07/16 15:58:21     93s]  METAL_4    N 3.0540e-01 1.4277e+01 0.0000e+00 0.0000e+00 5.09   113.59000,139.91000   113.59000,145.00000  VSS 650
+[07/16 15:58:21     93s]  METAL_4    N 6.3420e-01 1.4912e+01 0.0000e+00 0.0000e+00 10.57   113.59000,129.34000   113.59000,139.91000  VSS 651
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.5225e+01 0.0000e+00 0.0000e+00 5.22   113.59000,124.12000   113.59000,129.34000  VSS 652
+[07/16 15:58:21     93s]  METAL_4    N 6.2640e-01 1.5851e+01 0.0000e+00 0.0000e+00 10.44   113.59000,113.68000   113.59000,124.12000  VSS 653
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.6164e+01 0.0000e+00 0.0000e+00 5.22   113.59000,108.46000   113.59000,113.68000  VSS 654
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.6478e+01 0.0000e+00 0.0000e+00 5.22   113.59000,103.24000   113.59000,108.46000  VSS 655
+[07/16 15:58:21     93s]  METAL_4    N 3.1320e-01 1.6791e+01 0.0000e+00 0.0000e+00 5.22   113.59000,98.02000   113.59000,103.24000  VSS 656
+[07/16 15:58:21     93s]  VIA_3      N 4.6667e-01 1.7258e+01 0.0000e+00 0.0000e+00 0.14   113.59000,98.02000   113.59000,98.02000  VSS 968
+[07/16 15:58:21     93s]  VIA_2      N 4.6667e-01 1.7724e+01 0.0000e+00 0.0000e+00 0.14   113.59000,98.02000   113.59000,98.02000  VSS 1246
+[07/16 15:58:21     93s]  VIA_1      N 4.6667e-01 1.8191e+01 0.0000e+00 0.0000e+00 0.14   113.59000,98.02000   113.59000,98.02000  VSS 1544
+[07/16 15:58:21     93s]  METAL_1    N 3.2333e-01 1.8514e+01 0.0000e+00 0.0000e+00 1.455   113.59000,98.02000   115.04500,98.02000  VSS 5232
+[07/16 15:58:21     93s]  METAL_1    N 1.8667e-01 1.8701e+01 0.0000e+00 0.0000e+00 0.84   115.04500,98.02000   115.88500,98.02000  VSS 5231
+[07/16 15:58:21     93s]  METAL_1    N 1.8667e-01 1.8888e+01 0.0000e+00 0.0000e+00 0.84   115.88500,98.02000   116.72500,98.02000  VSS 5230
+[07/16 15:58:21     93s]  METAL_1    N 2.0000e-01 1.9088e+01 0.0000e+00 0.0000e+00 0.9   116.72500,98.02000   117.62500,98.02000  VSS 5229
+[07/16 15:58:21     93s]  METAL_1    N 4.0889e-01 1.9496e+01 0.0000e+00 0.0000e+00 1.84   117.62500,98.02000   119.46500,98.02000  VSS 5228
+[07/16 15:58:21     93s]  METAL_1    N 4.9444e-01 1.9991e+01 0.0000e+00 0.0000e+00 2.225   119.46500,98.02000   121.69000,98.02000  VSS 5227
+[07/16 15:58:21     93s]  METAL_1    N 8.8889e-02 2.0080e+01 0.0000e+00 0.0000e+00 0.4   121.69000,98.02000   122.09000,98.02000  VSS 5226
+[07/16 15:58:21     93s]  METAL_1    N 2.5667e-01 2.0336e+01 0.0000e+00 0.0000e+00 1.155   122.09000,98.02000   123.24500,98.02000  VSS 5225
+[07/16 15:58:21     93s]  METAL_1    N 4.8444e-01 2.0821e+01 0.0000e+00 0.0000e+00 2.18   123.24500,98.02000   125.42500,98.02000  VSS 5224
+[07/16 15:58:21     93s]  METAL_1    N 1.8667e-01 2.1008e+01 0.0000e+00 0.0000e+00 0.84   125.42500,98.02000   126.26500,98.02000  VSS 5223
+[07/16 15:58:21     93s]  METAL_1    N 1.8667e-01 2.1194e+01 0.0000e+00 0.0000e+00 0.84   126.26500,98.02000   127.10500,98.02000  VSS 5222
+[07/16 15:58:21     93s]  METAL_1    N 3.0667e-01 2.1501e+01 0.0000e+00 0.0000e+00 1.38   127.10500,98.02000   128.48500,98.02000  VSS 5221
+[07/16 15:58:21     93s]  METAL_1    N 1.2533e+00 2.2754e+01 0.0000e+00 0.0000e+00 5.64   128.48500,98.02000   134.12500,98.02000  VSS 5220
+[07/16 15:58:21     93s]  METAL_1    N 1.2889e-01 2.2883e+01 0.0000e+00 0.0000e+00 0.58   134.12500,98.02000   134.70500,98.02000  VSS 5219
+[07/16 15:58:21     93s]  METAL_1    N 1.9978e+00 2.4881e+01 0.0000e+00 0.0000e+00 8.99   134.70500,98.02000   143.69501,98.02000  VSS 5218
+[07/16 15:58:21     93s]  METAL_1    N 3.8667e-01 2.5268e+01 0.0000e+00 0.0000e+00 1.74   143.69501,98.02000   145.43500,98.02000  VSS 5217
+[07/16 15:58:21     93s]  METAL_1    N 1.8044e+00 2.7072e+01 0.0000e+00 0.0000e+00 8.12   145.43500,98.02000   153.55499,98.02000  VSS 5216
+[07/16 15:58:21     93s]  METAL_1    N 6.4444e-01 2.7716e+01 0.0000e+00 0.0000e+00 2.9   153.55499,98.02000   156.45500,98.02000  VSS 5215
+[07/16 15:58:21     93s]  METAL_1    N 1.5789e+00 2.9295e+01 0.0000e+00 0.0000e+00 7.105   156.45500,98.02000   163.56000,98.02000  VSS 5214
+[07/16 15:58:21     93s]  METAL_1    N 4.1889e-01 2.9714e+01 0.0000e+00 0.0000e+00 1.885   163.56000,98.02000   165.44501,98.02000  VSS 5213
+[07/16 15:58:21     93s] 
+[07/16 15:58:21     93s] Summary
+[07/16 15:58:21     93s] Layer/Via Resistance(Ohm) Voltage_Drop(V) R_Cumulative(Ohm) Vdrop_Cummulative(V) 
+[07/16 15:58:21     93s] VSRC       0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 
+[07/16 15:58:21     93s] METAL_5    8.2270e-01 0.0000e+00 8.2270e-01 0.0000e+00 
+[07/16 15:58:21     93s] VIA_5      8.7500e-02 0.0000e+00 9.1020e-01 0.0000e+00 
+[07/16 15:58:21     93s] METAL_6    3.4273e+00 0.0000e+00 4.3375e+00 0.0000e+00 
+[07/16 15:58:21     93s] VIA_5      8.7500e-02 0.0000e+00 4.4250e+00 0.0000e+00 
+[07/16 15:58:21     93s] METAL_5    2.4837e+00 0.0000e+00 6.9086e+00 0.0000e+00 
+[07/16 15:58:21     93s] VIA_4      1.1667e-01 0.0000e+00 7.0253e+00 0.0000e+00 
+[07/16 15:58:21     93s] METAL_4    9.7656e+00 0.0000e+00 1.6791e+01 0.0000e+00 
+[07/16 15:58:21     93s] VIA_3      4.6667e-01 0.0000e+00 1.7258e+01 0.0000e+00 
+[07/16 15:58:21     93s] VIA_2      4.6667e-01 0.0000e+00 1.7724e+01 0.0000e+00 
+[07/16 15:58:21     93s] VIA_1      4.6667e-01 0.0000e+00 1.8191e+01 0.0000e+00 
+[07/16 15:58:21     93s] METAL_1    1.1523e+01 0.0000e+00 2.9714e+01 0.0000e+00 
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] Instance Rendering From PGDB.
+[07/16 15:58:21     93s] 
+[07/16 15:58:21     93s] Rlrp Path nodes number:65
+[07/16 15:58:21     93s] 
+[07/16 15:58:21     93s] Rlrp Path nodes number:85
+[07/16 15:58:42     94s] <CMD> set_power_rail_display -enable_rlrp 0 -plot effr
+[07/16 15:58:42     94s] 
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] Instance Rendering From PGDB.
+[07/16 15:58:42     94s] 
+[07/16 15:58:42     94s] Rlrp Path nodes number:65
+[07/16 15:58:42     94s] 
+[07/16 15:58:42     94s] Rlrp Path nodes number:85
+[07/16 15:58:44     94s] <CMD> set_power_rail_display -enable_result_browser 0
+[07/16 15:58:44     94s] 
+[07/16 15:58:45     94s] <CMD_INTERNAL> zoomBox 154.20450 84.51350 170.69950 106.97800
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] 
+[07/16 15:58:45     94s] Rlrp Path nodes number:65
+[07/16 15:58:45     94s] 
+[07/16 15:58:45     94s] Rlrp Path nodes number:85
+[07/16 15:58:45     94s] <CMD_INTERNAL> zoomBox 141.83100 73.03850 173.43050 116.07400
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] Instance Rendering From PGDB.
+[07/16 15:58:45     94s] 
+[07/16 15:58:45     94s] Rlrp Path nodes number:65
+[07/16 15:58:45     94s] 
+[07/16 15:58:45     94s] Rlrp Path nodes number:85
+[07/16 15:58:46     94s] <CMD_INTERNAL> zoomBox 128.29800 57.52850 179.75300 127.60550
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] Instance Rendering From PGDB.
+[07/16 15:58:46     94s] 
+[07/16 15:58:46     94s] Rlrp Path nodes number:65
+[07/16 15:58:46     94s] 
+[07/16 15:58:46     94s] Rlrp Path nodes number:85
+[07/16 15:58:46     94s] <CMD_INTERNAL> zoomBox 100.77550 19.47600 199.34750 153.72200
+[07/16 15:58:46     94s] 
+[07/16 15:58:46     94s] Rlrp Path nodes number:65
+[07/16 15:58:46     94s] 
+[07/16 15:58:46     94s] Rlrp Path nodes number:85
+[07/16 15:58:47     94s] <CMD_INTERNAL> zoomBox 65.02900 -30.54550 225.53800 188.05250
+[07/16 15:58:47     94s] 
+[07/16 15:58:47     94s] Rlrp Path nodes number:65
+[07/16 15:58:47     94s] 
+[07/16 15:58:47     94s] Rlrp Path nodes number:85
+[07/16 15:58:47     94s] <CMD_INTERNAL> zoomBox 6.82200 -111.99700 268.18450 243.95400
+[07/16 15:58:47     94s] 
+[07/16 15:58:47     94s] Rlrp Path nodes number:65
+[07/16 15:58:47     94s] 
+[07/16 15:58:47     94s] Rlrp Path nodes number:85
+[07/16 15:58:48     95s] 
+[07/16 15:58:48     95s] Rlrp Path nodes number:65
+[07/16 15:58:48     95s] 
+[07/16 15:58:48     95s] Rlrp Path nodes number:85
+[07/16 15:58:48     95s] 
+[07/16 15:58:48     95s] Rlrp Path nodes number:65
+[07/16 15:58:48     95s] 
+[07/16 15:58:48     95s] Rlrp Path nodes number:85
+[07/16 15:58:48     95s] 
+[07/16 15:58:48     95s] Rlrp Path nodes number:65
+[07/16 15:58:48     95s] 
+[07/16 15:58:48     95s] Rlrp Path nodes number:85
+[07/16 15:58:48     95s] 
+[07/16 15:58:48     95s] Rlrp Path nodes number:65
+[07/16 15:58:48     95s] 
+[07/16 15:58:48     95s] Rlrp Path nodes number:85
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:65
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:85
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:65
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:85
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:65
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:85
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:65
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:85
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:65
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:85
+[07/16 15:58:49     95s] <CMD> pan -20.41150 -50.61550
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:65
+[07/16 15:58:49     95s] 
+[07/16 15:58:49     95s] Rlrp Path nodes number:85
+[07/16 16:00:07     99s] <CMD> set_power_rail_display -plot res
+[07/16 16:00:07     99s] 
+[07/16 16:00:07     99s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 16:00:07     99s] 
+[07/16 16:00:07     99s] Rlrp Path nodes number:65
+[07/16 16:00:07     99s] 
+[07/16 16:00:07     99s] Rlrp Path nodes number:85
+[07/16 16:00:08     99s] <CMD_INTERNAL> zoomBox -27.38250 -88.68650 280.10300 330.07950
+[07/16 16:00:08     99s] 
+[07/16 16:00:08     99s] Rlrp Path nodes number:65
+[07/16 16:00:08     99s] 
+[07/16 16:00:08     99s] Rlrp Path nodes number:85
+[07/16 16:00:17    100s] <CMD> set_power_rail_display -plot effr
+[07/16 16:00:17    100s] 
+[07/16 16:00:17    100s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 16:00:17    100s] 
+[07/16 16:00:17    100s] Rlrp Path nodes number:65
+[07/16 16:00:17    100s] 
+[07/16 16:00:17    100s] Rlrp Path nodes number:85
+[07/16 16:04:50    114s] 
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Thu Jul 16 16:04:50 2026
+  Total CPU time:     0:01:54
+  Total real time:    0:26:15
+  Peak memory (main): 3594.77MB
+

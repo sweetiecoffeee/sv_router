@@ -1,0 +1,82 @@
+
+==============================================================================
+Library path name:		./macro_pgv
+Library name:			macros_pll
+Hierarchical library:		NO
+User login:			sakshin
+Date:				2019-Mar-19 12:16:39 (2019-Mar-19 06:46:39 GMT)
+ToolIdentifier: 		VOLTUS
+Application version: 		19.10-b008_1
+Number of cells in library:	1
+==============================================================================
+
+Cell: pll                 Type: MACRO           Power Grid Views:  Early  7/7  EM  2/7  IR  -/-   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
+Date Created: 2019-Mar-19 12:16:39 (2019-Mar-19 06:46:39 GMT)
+Last Modified: 2019-Mar-19 12:18:31 (2019-Mar-19 06:48:31 GMT)
+Bounding Box: (0, 0) - (800000, 400000)
+Real Bounding Box: (0, 0) - (800000, 400000)
+Origin: (0, 0)
+Foreign: (0, 0)
+Total power-net capacitance : 1.47263e-13   
+Total ground-net capacitance : 1.51688e-13   
+Total power-net internal-load : 2.20974e-13   
+Total ground-net internal-load : 2.20974e-13   
+Total power-net current : 1.30507e-05   
+Total ground-net current : -1.30507e-05  
+Temperature: 25            
+Technology: gpdk090       
+md5sum of techfile: fe28e1ed2fb76de4e79c1ca06fa6ce94
+Total leakage power: 2.90597e-06   
+Layers containing obstructions: METAL_1, METAL_2, METAL_3, METAL_4, METAL_5
+Number of Pins: 7
+Tap Node Distance : N/A
+
+  Pin Name        Net Name        Direction       Type            Library Layers
+    reset         reset           INPUT           SIGNAL          METAL_2
+    control1      control1        INPUT           SIGNAL          METAL_2
+    control2      control2        INPUT           SIGNAL          METAL_2
+    ref_clk       ref_clk         INPUT           SIGNAL          METAL_3
+    pll_clk       pll_clk         OUTPUT          SIGNAL          METAL_3
+    VSS           VSS             INOUT           GROUND          METAL_6
+    VDD           VDD             INOUT           POWER           METAL_6
+
+PowerGrid Views
+
+  Net: VDD             Supply Type: POWER           Supply Voltage: 0.9000  
+			Number of partitions Promoted / Internal: 2 / 2
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               2 / - (-)                                          METAL_6
+      EM                 786             103 / 1.30507e-05 (-)                              SOURCE_DRAIN, CONT, METAL_1, VIA_1, METAL_2, VIA_2, METAL_3, VIA_3, VIA_4, VIA_5, METAL_6
+      IR                 228             103 / 1.30507e-05 (-)                              REDUCED
+
+  Net: VSS             Supply Type: GROUND          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 2 / 2
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               2 / - (-)                                          METAL_6
+      EM                 351             81 / -1.30507e-05 (-)                              CONT, METAL_1, VIA_1, METAL_2, VIA_2, VIA_3, VIA_4, VIA_5, METAL_6
+      IR                 42              81 / -1.30507e-05 (-)                              REDUCED
+
+  Net: pll_clk         Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_3
+
+  Net: ref_clk         Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_3
+
+  Net: control2        Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_2
+
+  Net: control1        Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_2
+
+  Net: reset           Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_2

@@ -1,0 +1,16 @@
+designName: super_filter 
+numXParts: 1 
+numYParts: 1 
+minX: 0 
+minY: 0 
+maxX: 3550000 
+maxY: 3800000 
+dbUnit: 10000 
+maxDEFUnit: 2000 
+HALO: 9 
+totalNumCells: 2678 
+totalNumIgnoredCells: 5975 
+hasCellInstNameIDMap: 1 
+globalDelimiter: / 
+defInstDataFile: defInstData 
+version: 1.1

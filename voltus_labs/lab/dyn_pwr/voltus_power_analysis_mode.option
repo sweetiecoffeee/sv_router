@@ -1,0 +1,9 @@
+analysis_view AV_wc_on
+corner max
+create_binary_db false
+disable_static true
+honor_negative_energy true
+ignore_control_signals true
+method dynamic_vectorbased
+power_grid_library {../pgv_gen/macro_pgv/macros_pll.cl ../pgv_gen/stdcells_pgv/stdcells.cl ../pgv_gen/techonly_pgv/techonly.cl}
+write_static_currents false

@@ -1,0 +1,51 @@
+* Missing Cell Power-Grid Views
+
+Cell Name
+------------------------------------------------------------------
+
+* Missing cells for instances not participate in simulation
+
+FILL1
+FILL16
+FILL2
+FILL32
+FILL4
+FILL64
+FILL8
+
+
+* Physically Disconnected Instances
+
+
+
+* Instances with Floating Power Pins
+
+
+* Disconnected Wire Segments
+
+Layer           | Internal to Cell | Location (um)
+------------------------------------------------------------------
+METAL_6         | yes              |(301, 240)
+METAL_6         | yes              |(301, 280)
+
+
+* Weakly Connected Metal Segments
+
+Layer      | Location (um)
+------------------------------------------------------------------
+METAL_2    | (160.08, 142.24)
+METAL_2    | (260.62, 239.395)
+METAL_6    | (3.39, 189.37)
+METAL_6    | (164.03, 318.235)
+METAL_6    | (196.42, 334.895)
+METAL_6    | (301, 237.343)
+METAL_6    | (301, 287.65)
+METAL_6    | (351.28, 148.915)
+METAL_7    | (32.86, 265.06)
+
+Found 9 weakly connected metal segments
+
+
+
+* Dropped Voltage Sources
+

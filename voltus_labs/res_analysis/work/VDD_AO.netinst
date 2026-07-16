@@ -1,0 +1,6 @@
+TraceNet rootName: VDD_AO
+Net Master: VDD_AO
+Num of Nets: 3
+VDD_AO
+VDD_column
+VDD_ring

@@ -1,0 +1,79 @@
+process "RC_IRCX_gpdk090_typical" {
+   layout_scale 1.0
+   temp_reference 25
+   em_tref 125
+   em_output_wlt drawn
+   em_variables w
+   em_conductor_unit mA
+   em_via_area_unit mA
+   em_via_unit mA
+   em_lifetime_units hours
+}
+
+conductor "METAL_1" {
+    em_model {
+        em_jmax_dc_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_dc_rms EQU sqrt( 10 * ( w - 0.001))
+        em_jmax_dc_peak EQU 40 * (w - 0.001)
+
+        em_jmax_ac_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_ac_rms EQU sqrt( 10 * ( w - 0.001 ))
+        em_jmax_ac_peak EQU 40 * (w - 0.001)
+    }
+}
+
+conductor "METAL_2" {
+    em_model {
+        em_jmax_dc_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_dc_rms EQU sqrt( 10 * ( w - 0.001))
+        em_jmax_dc_peak EQU 40 * (w - 0.001)
+
+        em_jmax_ac_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_ac_rms EQU sqrt( 10 * ( w - 0.001 ))
+        em_jmax_ac_peak EQU 40 * (w - 0.001)
+    }
+}
+conductor "METAL_3" {
+    em_model {
+        em_jmax_dc_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_dc_rms EQU sqrt( 10 * ( w - 0.001 ) )
+        em_jmax_dc_peak EQU 40 * (w - 0.001)
+
+        em_jmax_ac_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_ac_rms EQU sqrt( 10 * ( w - 0.001 ) )
+        em_jmax_ac_peak EQU 40 * (w - 0.001)
+    }
+}
+conductor "METAL_4" {
+    em_model {
+        em_jmax_dc_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_dc_rms EQU sqrt( 10 * ( w - 0.001 ) )
+        em_jmax_dc_peak EQU 40 * (w - 0.001)
+
+        em_jmax_ac_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_ac_rms EQU sqrt( 10 * ( w - 0.001 ) )
+        em_jmax_ac_peak EQU 40 * (w - 0.001)
+    }
+}
+conductor "METAL_5" {
+    em_model {
+        em_jmax_dc_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_dc_rms EQU sqrt( 10 * ( w - 0.001 ) )
+        em_jmax_dc_peak EQU 40 * (w - 0.001)
+
+        em_jmax_ac_avg EQU 1 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_ac_rms EQU sqrt( 10 * ( w - 0.001 ) )
+        em_jmax_ac_peak EQU 40 * (w - 0.001)
+    }
+}
+conductor "METAL_6" {
+    em_model {
+        em_jmax_dc_avg EQU 1 * 5 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_dc_rms EQU sqrt( 10 * ( w - 0.001 ) )
+        em_jmax_dc_peak EQU 40 * (w - 0.001)
+
+        em_jmax_ac_avg EQU 1 * 5 * (w - 0.001) jmax_factor 100 2.0 105 1.5 110 1.0 115 0.8 120 0.6 125 0.4
+        em_jmax_ac_rms EQU sqrt( 10 * ( w - 0.001 ) )
+        em_jmax_ac_peak EQU 40 * (w - 0.001)
+    }
+}

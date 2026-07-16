@@ -1,0 +1,43 @@
+{
+    "created_on": "2026-Jul-16 16:33:14",
+    "creator": "voltus_rail",
+    "nominal_voltage": "0.899999976",
+    "is_power_net": "true",
+    "is_dynamic_analysis": "true",
+    "results": [
+        {
+            "type": "worst",
+            "num_voltages": "7413",
+            "min_node_voltage": "0.0804621428",
+            "max_node_voltage": "0.899999976",
+            "num_currents": "7413",
+            "min_tap_current": "-0",
+            "max_tap_current": "0.0016111593",
+            "min_voltage_source_current": "-0.018942581489682198",
+            "max_voltage_source_current": "-0.018942581489682198",
+            "min_voltage_source_voltage": "0.89999997615814209",
+            "max_voltage_source_voltage": "0.89999997615814209",
+            "worst_time": "0",
+            "timestep": "5.0000000667571598e-11",
+            "min_power_gate_drop": "6.05308123e-05",
+            "max_power_gate_drop": "0.156027615"
+        },
+        {
+            "type": "average",
+            "num_voltages": "7413",
+            "min_node_voltage": "0.789550543",
+            "max_node_voltage": "0.899997115",
+            "num_currents": "7413",
+            "min_tap_current": "-0",
+            "max_tap_current": "2.15540676e-05",
+            "min_voltage_source_current": "-0.0042086457833647728",
+            "max_voltage_source_current": "-0.0042086457833647728",
+            "min_voltage_source_voltage": "0.89999711513519287",
+            "max_voltage_source_voltage": "0.89999711513519287"
+        }
+    ],
+    "VC_SUM_Peak": "0.0189425815",
+    "TC_SUM_Peak": "0.0257423688",
+    "VC_SUM_Avg": "0.00420864578",
+    "TC_SUM_Avg": "0.00336734438"
+}

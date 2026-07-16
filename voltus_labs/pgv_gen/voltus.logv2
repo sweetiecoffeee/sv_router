@@ -1,0 +1,243 @@
+[07/15 16:06:42      0s] 
+[07/15 16:06:42      0s] Cadence Voltus(TM) IC Power Integrity Solution.
+[07/15 16:06:42      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[07/15 16:06:42      0s] 
+[07/15 16:06:42      0s] Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+[07/15 16:06:42      0s] Options:	
+[07/15 16:06:42      0s] Date:		Wed Jul 15 16:06:42 2026
+[07/15 16:06:42      0s] Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+[07/15 16:06:42      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
+[07/15 16:06:42      0s] 
+[07/15 16:06:42      0s] License:
+[07/15 16:06:42      0s] 		[16:06:42.050073] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+[07/15 16:06:42      0s] 		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+[07/15 16:06:42      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[07/15 16:06:50      5s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+[07/15 16:06:53      8s] @(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+[07/15 16:06:53      8s] @(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+[07/15 16:06:53      8s] @(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+[07/15 16:06:53      8s] @(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+[07/15 16:06:53      8s] @(#)CDS: CPE v22.10-p001
+[07/15 16:06:53      8s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[07/15 16:06:53      8s] @(#)CDS: SGN 21.20-d001 (11-Feb-2022) (64 bit executable, TkQt5.9.1)
+[07/15 16:06:53      8s] @(#)CDS: RCDB 11.15.0
+[07/15 16:06:53      8s] @(#)CDS: STYLUS 22.10-a006_1 (05/21/2022 01:23 PDT)
+[07/15 16:06:53      8s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[07/15 16:06:53      8s] **INFO: (TMPDIR-1001): Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_16941_mNfps8'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_16941_mNfps8'.
+[07/15 16:06:54      8s] Turn off visibility of signal net in Voltus by default.
+[07/15 16:06:54      8s] <CMD> setLayerPreference net -isVisible 0
+[07/15 16:06:54      8s] <CMD> setLayerPreference clock -isVisible 0
+[07/15 16:07:02      9s] <CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+[07/15 16:12:06     39s] <CMD> set_pg_library_mode -celltype stdcells -spice_subckts {../data/netlists/gsclib090.sp ../data/netlists/pso_header.spi ../data/netlists/pso_ring.spi} -spice_models ../data/netlists/spectre_load.sp -spice_corners {{}} -filler_cells FILL* -decap_cells DECAP* -extraction_tech_file ../data/qrc/gpdk090_9l.tch -lef_layermap ../data/voltus/lefdef.layermap -power_pins {VDD 0.9 TVDD 0.9} -ground_pins VSS -cell_list_file ../data/voltus/cell.list -cell_decap_file ../data/voltus/decap.cmd -current_distribution propagation -powergate_parameters {{RING_SWITCH TVDD VDD {} {} {}} {HEADER_SWITCH TVDD VDD {} {} {}}}
+[07/15 16:12:29     40s] <CMD> generate_pg_library -output ./stdcells_pgv
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP1 specified in
+[07/15 16:12:30     40s] cell_decap_file command
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP2 specified in
+[07/15 16:12:30     40s] cell_decap_file command
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP4 specified in
+[07/15 16:12:30     40s] cell_decap_file command
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP8 specified in
+[07/15 16:12:30     40s] cell_decap_file command
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP16 specified in
+[07/15 16:12:30     40s] cell_decap_file command
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP32 specified in
+[07/15 16:12:30     40s] cell_decap_file command
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP64 specified in
+[07/15 16:12:30     40s] cell_decap_file command
+[07/15 16:12:30     40s] Started PGV Library Generator at 16:12:28 07/15/2026
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+[07/15 16:12:30     40s] 	Mode: allcells 
+[07/15 16:12:30     40s] 	Capacitance: simulation_based 
+[07/15 16:12:30     40s] 	Current Distribution: estimation 
+[07/15 16:12:30     40s] 	Grid Port Definition: LEF 
+[07/15 16:12:30     40s] 	Grid Current Sinks: LEF pin 
+[07/15 16:12:30     40s] 	Power Gate: yes
+[07/15 16:12:30     40s] 
+[07/15 16:12:30     40s] ** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+[07/15 16:12:30     40s] /home/idec/voltus_labs/data/lef/gsclib090_tech.lef
+[07/15 16:12:30     40s] /home/idec/voltus_labs/data/lef/gsclib090_macro.lef
+[07/15 16:12:30     40s] /home/idec/voltus_labs/data/lef/decap.lef
+[07/15 16:12:30     40s] /home/idec/voltus_labs/data/lef/pll.lef
+[07/15 16:12:30     40s] /home/idec/voltus_labs/data/lef/pso_header.lef
+[07/15 16:12:30     40s] /home/idec/voltus_labs/data/lef/pso_ring.lef
+[07/15 16:12:30     40s] /home/idec/voltus_labs/data/lef/buf_ao.lef
+[07/15 16:12:31     40s] 
+[07/15 16:12:31     40s] Begin running Spectre for device characterization
+[07/15 16:12:35     40s]   0% at 16:12:35 07/15/2026
+[07/15 16:12:36     40s]  10% at 16:12:36 07/15/2026
+[07/15 16:12:37     40s]  20% at 16:12:37 07/15/2026
+[07/15 16:12:39     40s]  30% at 16:12:39 07/15/2026
+[07/15 16:12:40     40s]  40% at 16:12:40 07/15/2026
+[07/15 16:12:42     40s]  50% at 16:12:42 07/15/2026
+[07/15 16:12:43     40s]  60% at 16:12:43 07/15/2026
+[07/15 16:12:44     40s]  70% at 16:12:44 07/15/2026
+[07/15 16:12:46     40s]  80% at 16:12:46 07/15/2026
+[07/15 16:12:47     40s]  90% at 16:12:47 07/15/2026
+[07/15 16:12:48     40s] 100% at 16:12:48 07/15/2026
+[07/15 16:12:48     40s] Ended running Spectre for device characterization: (cpu=0:00:00, real=0:00:16, mem(process/total/peak)=160.12MB/3384.49MB/1566.44MB)
+[07/15 16:12:48     40s] 
+[07/15 16:12:48     40s] Begin running Spectre for powergate characterization
+[07/15 16:12:48     40s] 
+[07/15 16:12:48     40s] Begin running Spectre for coupled cap calculation
+[07/15 16:12:48     40s]  0% at 16:12:48 07/15/2026
+[07/15 16:13:20     40s]  10% at 16:13:20 07/15/2026
+[07/15 16:13:52     40s]  20% at 16:13:52 07/15/2026
+[07/15 16:14:24     40s]  30% at 16:14:24 07/15/2026
+[07/15 16:14:53     40s]  40% at 16:14:53 07/15/2026
+[07/15 16:15:25     40s]  50% at 16:15:25 07/15/2026
+[07/15 16:15:55     40s]  60% at 16:15:55 07/15/2026
+[07/15 16:16:26     40s]  70% at 16:16:26 07/15/2026
+[07/15 16:16:55     40s]  80% at 16:16:55 07/15/2026
+[07/15 16:17:32     40s]  90% at 16:17:32 07/15/2026
+[07/15 16:18:02     40s]  100% at 16:18:02 07/15/2026
+[07/15 16:18:02     40s] Ended running Spectre for coupled cap calculation: (cpu=0:00:00, real=0:05:13, mem(process/total/peak)=163.68MB/3515.21MB/1598.81MB)
+[07/15 16:18:03     40s] Ended running Spectre for powergate characterization: (cpu=0:00:00, real=0:05:14, mem(process/total/peak)=163.69MB/3515.21MB/1598.82MB)
+[07/15 16:18:03     40s] 
+[07/15 16:18:03     40s] Begin running spectre for powergate Id-Vg curve
+[07/15 16:18:04     40s] Ended running spectre for powergate Id-Vg curve: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=163.70MB/3515.21MB/1598.83MB)
+[07/15 16:18:09     40s] 
+[07/15 16:18:09     40s] ** WARN:  (VOLTUS_LGEN-3973): No cell in the cell list matches 
+[07/15 16:18:09     40s] DECAP*
+[07/15 16:18:09     40s] present in decap cell list.
+[07/15 16:18:09     40s] 
+[07/15 16:18:09     40s] ** INFO:  (VOLTUS_LGEN-3265): 
+[07/15 16:18:09     40s] Power Grid View Generation Statistics:
+[07/15 16:18:09     40s]         # Total number of cells: 488 
+[07/15 16:18:09     40s]         # EARLY view created: 488 (100%)
+[07/15 16:18:09     40s]         # IR view created: 488 (100%)
+[07/15 16:18:09     40s]         # EM view created: 488 (100%)
+[07/15 16:18:09     40s] 
+[07/15 16:18:09     40s] Finished PGV Library Generator at 16:18:09 07/15/2026 (cpu=0:04:21, real=0:05:41, peak mem=1598.83MB)
+[07/15 16:18:09     40s] Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:41, real=0:11:28, mem=1436.05MB)
+[07/15 16:22:34    629s] <CMD> read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/buf_ao.lef ../data/lef/decap.lef ../data/lef/gsclib090_macro.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/pll.lef
+[07/15 16:22:34    629s] **WARN: (UI-235):	The LEF file ../data/lef/gsclib090_tech.lef has already been scheduled for reading, skip this specification for this read_lib command.
+[07/15 16:22:34    629s] **WARN: (UI-235):	The LEF file ../data/lef/buf_ao.lef has already been scheduled for reading, skip this specification for this read_lib command.
+[07/15 16:22:34    629s] **WARN: (UI-235):	The LEF file ../data/lef/decap.lef has already been scheduled for reading, skip this specification for this read_lib command.
+[07/15 16:22:34    629s] **WARN: (UI-235):	The LEF file ../data/lef/gsclib090_macro.lef has already been scheduled for reading, skip this specification for this read_lib command.
+[07/15 16:22:34    629s] **WARN: (UI-235):	The LEF file ../data/lef/pso_header.lef has already been scheduled for reading, skip this specification for this read_lib command.
+[07/15 16:22:34    629s] **WARN: (UI-235):	The LEF file ../data/lef/pso_ring.lef has already been scheduled for reading, skip this specification for this read_lib command.
+[07/15 16:22:34    629s] **WARN: (UI-235):	The LEF file ../data/lef/pll.lef has already been scheduled for reading, skip this specification for this read_lib command.
+[07/15 16:22:34    629s] <CMD> set_pg_library_mode -ground_pins VSS -power_pins {VDD 0.9 TVDD 0.9} -decap_cells {DECAP8 DECAP64 DECAP4 DECAP32 DECAP2 DECAP16 DECAP1} -filler_cells { FILL8  FILL64  FILL4  FILL32  FILL2  FILL16  FILL1} -celltype stdcells -cell_decap_file ../data/voltus/decap.cmd -cell_list_file ../data/voltus/cell.list -spice_subckts {  ../data/netlists/gsclib090.sp  ../data/netlists/pso_header.spi  ../data/netlists/pso_ring.spi  } -lef_layermap ../data/voltus/lefdef.layermap -current_distribution propagation -spice_models ../data/netlists/spectre_load.sp -extraction_tech_file ../data/qrc/gpdk090_9l.tch -powergate_parameters {  {RING_SWITCH   TVDD VDD}  {HEADER_SWITCH TVDD VDD}  }
+[07/15 16:22:34    629s] <CMD> generate_pg_library -output stdcells_pgv
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP1 specified in
+[07/15 16:22:35    629s] cell_decap_file command
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP2 specified in
+[07/15 16:22:35    629s] cell_decap_file command
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP4 specified in
+[07/15 16:22:35    629s] cell_decap_file command
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP8 specified in
+[07/15 16:22:35    629s] cell_decap_file command
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP16 specified in
+[07/15 16:22:35    629s] cell_decap_file command
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP32 specified in
+[07/15 16:22:35    629s] cell_decap_file command
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** WARN:  (VOLTUS_LGEN-3629): Invalid cell  DECAP64 specified in
+[07/15 16:22:35    629s] cell_decap_file command
+[07/15 16:22:35    629s] Started PGV Library Generator at 16:22:32 07/15/2026
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+[07/15 16:22:35    629s] 	Mode: allcells 
+[07/15 16:22:35    629s] 	Capacitance: simulation_based 
+[07/15 16:22:35    629s] 	Current Distribution: estimation 
+[07/15 16:22:35    629s] 	Grid Port Definition: LEF 
+[07/15 16:22:35    629s] 	Grid Current Sinks: LEF pin 
+[07/15 16:22:35    629s] 	Power Gate: yes
+[07/15 16:22:35    629s] 
+[07/15 16:22:35    629s] ** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+[07/15 16:22:35    629s] /home/idec/voltus_labs/data/lef/gsclib090_tech.lef
+[07/15 16:22:35    629s] /home/idec/voltus_labs/data/lef/gsclib090_macro.lef
+[07/15 16:22:35    629s] /home/idec/voltus_labs/data/lef/decap.lef
+[07/15 16:22:35    629s] /home/idec/voltus_labs/data/lef/pll.lef
+[07/15 16:22:35    629s] /home/idec/voltus_labs/data/lef/pso_header.lef
+[07/15 16:22:35    629s] /home/idec/voltus_labs/data/lef/pso_ring.lef
+[07/15 16:22:35    629s] /home/idec/voltus_labs/data/lef/buf_ao.lef
+[07/15 16:22:36    629s] 
+[07/15 16:22:36    629s] Begin running Spectre for device characterization
+[07/15 16:22:37    629s]   0% at 16:22:37 07/15/2026
+[07/15 16:22:38    629s]  10% at 16:22:38 07/15/2026
+[07/15 16:22:40    629s]  20% at 16:22:40 07/15/2026
+[07/15 16:22:41    629s]  30% at 16:22:41 07/15/2026
+[07/15 16:22:43    629s]  40% at 16:22:43 07/15/2026
+[07/15 16:22:44    629s]  50% at 16:22:44 07/15/2026
+[07/15 16:22:45    629s]  60% at 16:22:45 07/15/2026
+[07/15 16:22:47    629s]  70% at 16:22:47 07/15/2026
+[07/15 16:22:48    629s]  80% at 16:22:48 07/15/2026
+[07/15 16:22:50    629s]  90% at 16:22:50 07/15/2026
+[07/15 16:22:51    629s] 100% at 16:22:51 07/15/2026
+[07/15 16:22:51    629s] Ended running Spectre for device characterization: (cpu=0:00:00, real=0:00:14, mem(process/total/peak)=160.34MB/3390.79MB/1605.57MB)
+[07/15 16:22:51    629s] 
+[07/15 16:22:51    629s] Begin running Spectre for powergate characterization
+[07/15 16:22:51    629s] 
+[07/15 16:22:51    629s] Begin running Spectre for coupled cap calculation
+[07/15 16:22:51    629s]  0% at 16:22:51 07/15/2026
+[07/15 16:23:21    629s]  10% at 16:23:21 07/15/2026
+[07/15 16:23:58    629s]  20% at 16:23:57 07/15/2026
+[07/15 16:24:27    629s]  30% at 16:24:27 07/15/2026
+[07/15 16:24:58    629s]  40% at 16:24:58 07/15/2026
+[07/15 16:25:29    629s]  50% at 16:25:28 07/15/2026
+[07/15 16:26:00    629s]  60% at 16:26:00 07/15/2026
+[07/15 16:26:35    629s]  70% at 16:26:35 07/15/2026
+[07/15 16:27:04    629s]  80% at 16:27:04 07/15/2026
+[07/15 16:27:35    629s]  90% at 16:27:35 07/15/2026
+[07/15 16:28:05    629s]  100% at 16:28:05 07/15/2026
+[07/15 16:28:05    629s] Ended running Spectre for coupled cap calculation: (cpu=0:00:00, real=0:05:14, mem(process/total/peak)=163.91MB/3521.51MB/1609.16MB)
+[07/15 16:28:07    629s] Ended running Spectre for powergate characterization: (cpu=0:00:00, real=0:05:16, mem(process/total/peak)=163.91MB/3521.51MB/1609.16MB)
+[07/15 16:28:07    629s] 
+[07/15 16:28:07    629s] Begin running spectre for powergate Id-Vg curve
+[07/15 16:28:07    629s] Ended running spectre for powergate Id-Vg curve: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=163.92MB/3521.51MB/1609.16MB)
+[07/15 16:28:15    629s] 
+[07/15 16:28:15    629s] ** WARN:  (VOLTUS_LGEN-3973): No cell in the cell list matches 
+[07/15 16:28:15    629s] DECAP8
+[07/15 16:28:15    629s] DECAP64
+[07/15 16:28:15    629s] DECAP4
+[07/15 16:28:15    629s] DECAP32
+[07/15 16:28:15    629s] DECAP2
+[07/15 16:28:15    629s] DECAP16
+[07/15 16:28:15    629s] DECAP1
+[07/15 16:28:15    629s] present in decap cell list.
+[07/15 16:28:15    629s] 
+[07/15 16:28:15    629s] ** INFO:  (VOLTUS_LGEN-3265): 
+[07/15 16:28:15    629s] Power Grid View Generation Statistics:
+[07/15 16:28:15    629s]         # Total number of cells: 488 
+[07/15 16:28:15    629s]         # EARLY view created: 488 (100%)
+[07/15 16:28:15    629s]         # IR view created: 488 (100%)
+[07/15 16:28:15    629s]         # EM view created: 488 (100%)
+[07/15 16:28:15    629s] 
+[07/15 16:28:15    629s] Finished PGV Library Generator at 16:28:15 07/15/2026 (cpu=0:04:21, real=0:05:43, peak mem=1609.16MB)
+[07/15 16:28:15    629s] Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:05:15, real=0:21:34, mem=1446.18MB)
+[07/15 16:29:38   1211s] <CMD> check_pg_library -report power_library_name
+[07/15 16:29:38   1211s] **ERROR: (VOLTUS-1063):	/home/idec/voltus_labs/pgv_gen/power_library_name is not a directory.
+[07/15 16:29:54   1212s] <CMD> check_pg_library -report stdcells_pgv/stdcells.cl
+[07/15 16:29:59   1212s] Started PGV Library Generator at 16:29:53 07/15/2026
+[07/15 16:29:59   1212s] Finished PGV Library Generator at 16:29:54 07/15/2026 (cpu=0:00:00, real=0:00:01, peak mem=1394.50MB)
+[07/15 16:29:59   1212s] Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:09:42, real=0:23:13, mem=1394.50MB)
+[07/15 16:31:01   1220s] <CMD> check_pg_library -report stdcells_pgv/stdcells.cl >> my.rpt
+[07/15 16:31:06   1220s] Started PGV Library Generator at 16:31:00 07/15/2026
+[07/15 16:31:06   1220s] Finished PGV Library Generator at 16:31:02 07/15/2026 (cpu=0:00:00, real=0:00:02, peak mem=1391.25MB)
+[07/15 16:31:06   1220s] Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:09:45, real=0:24:21, mem=1391.25MB)
+[07/15 16:31:57   1227s] **INFO (INTERRUPT): One more Ctrl-C to exit Voltus IC Power Integrity Solution ...
+[07/15 16:31:57   1227s] Voltus IC Power Integrity Solution terminated by user interrupt.
+[07/15 16:31:57   1227s] 
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Wed Jul 15 16:31:57 2026
+  Total CPU time:     0:09:47
+  Total real time:    0:25:16
+  Peak memory (main): 1609.16MB
+

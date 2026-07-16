@@ -1,0 +1,10 @@
+temperature -1
+spice_subckts /home/idec/voltus_labs/data/netlists/pll.sp 
+spice_models /home/idec/voltus_labs/data/netlists/spectre_load.sp 
+extraction_tech_file /home/idec/voltus_labs/data/qrc/gpdk090_9l.tch
+gds_files /home/idec/voltus_labs/data/gds/pll.gds ./macro_pgv/macros_pll_temp/LibgenGeneratedForeigns.gds 
+stop@via CONT
+spice_subckts_xyscaling 1000
+use_powergate_data_from_lib 0
+default_frequency 2e+08
+decap_frequency 1e+08

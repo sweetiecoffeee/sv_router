@@ -1,0 +1,21 @@
+.SUBCKT dummy
++ VSSvsrc1
+
+*Header information for model connection protocol
+*[MCP Begin]
+*[MCP Version] 1.1
+*[Structure Type] DIE
+*[MCP Source] voltus_rail64 Version v21.17-s068_1 (03/14/2023 11:15:55)
+
+*[Coordinate Unit] um
+*[Connection] super_filter dummy 1
+*[Connection Type] PKG
+*[REM]
+*[REM] List of pins for power nets
+*[REM]
+*[Ground Nets]
+*VSSvsrc1 VSSvsrc1 VSS 3.39 375.35
+*[MCP End]
+*End of header information for model connection protocol
+
+.ENDS dummy

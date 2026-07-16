@@ -1,0 +1,25 @@
+#######################################################
+#                                                     
+#  Voltus IC Power Integrity Solution Command Logging File                     
+#  Created on Wed Jul 15 16:06:54 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+#@(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+#@(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+#@(#)CDS: CPE v22.10-p001
+
+setLayerPreference net -isVisible 0
+setLayerPreference clock -isVisible 0
+read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef
+set_pg_library_mode -celltype stdcells -spice_subckts {../data/netlists/gsclib090.sp ../data/netlists/pso_header.spi ../data/netlists/pso_ring.spi} -spice_models ../data/netlists/spectre_load.sp -spice_corners {{}} -filler_cells FILL* -decap_cells DECAP* -extraction_tech_file ../data/qrc/gpdk090_9l.tch -lef_layermap ../data/voltus/lefdef.layermap -power_pins {VDD 0.9 TVDD 0.9} -ground_pins VSS -cell_list_file ../data/voltus/cell.list -cell_decap_file ../data/voltus/decap.cmd -current_distribution propagation -powergate_parameters {{RING_SWITCH TVDD VDD {} {} {}} {HEADER_SWITCH TVDD VDD {} {} {}}}
+generate_pg_library -output ./stdcells_pgv
+read_lib -lef ../data/lef/gsclib090_tech.lef ../data/lef/buf_ao.lef ../data/lef/decap.lef ../data/lef/gsclib090_macro.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/pll.lef
+set_pg_library_mode -ground_pins VSS -power_pins {VDD 0.9 TVDD 0.9} -decap_cells {DECAP8 DECAP64 DECAP4 DECAP32 DECAP2 DECAP16 DECAP1} -filler_cells { FILL8  FILL64  FILL4  FILL32  FILL2  FILL16  FILL1} -celltype stdcells -cell_decap_file ../data/voltus/decap.cmd -cell_list_file ../data/voltus/cell.list -spice_subckts {  ../data/netlists/gsclib090.sp  ../data/netlists/pso_header.spi  ../data/netlists/pso_ring.spi  } -lef_layermap ../data/voltus/lefdef.layermap -current_distribution propagation -spice_models ../data/netlists/spectre_load.sp -extraction_tech_file ../data/qrc/gpdk090_9l.tch -powergate_parameters {  {RING_SWITCH   TVDD VDD}  {HEADER_SWITCH TVDD VDD}  }
+generate_pg_library -output stdcells_pgv
+check_pg_library -report power_library_name
+check_pg_library -report stdcells_pgv/stdcells.cl
+check_pg_library -report stdcells_pgv/stdcells.cl >> my.rpt

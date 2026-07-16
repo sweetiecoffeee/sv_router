@@ -1,0 +1,11 @@
+** Cadence Design Systems, Inc. XTC Output File. Tue Mar 19 12:16:48 2019
+** STATUS GENERATED_BY_XTC
+** INPUT_FROM GDSII
+** PS/PD excludes gate width
+** FLOW_OPTIONS 75bc81c:5bcb5d4d
+
+*.DATABASE_UNIT 1000
+
+
+.SUBCKT pll_SHC reset control1 control2 ref_clk pll_clk VSS VDD
+.ENDS pll_SHC

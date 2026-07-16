@@ -1,0 +1,822 @@
+[07/16 14:07:54      0s] 
+[07/16 14:07:54      0s] Cadence Voltus(TM) IC Power Integrity Solution.
+[07/16 14:07:54      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[07/16 14:07:54      0s] 
+[07/16 14:07:54      0s] Version:	v22.10-p001_1, built Tue Aug 9 17:51:02 PDT 2022
+[07/16 14:07:54      0s] Options:	-file ../tcl/load_design.tcl 
+[07/16 14:07:54      0s] Date:		Thu Jul 16 14:07:54 2026
+[07/16 14:07:54      0s] Host:		train15 (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+[07/16 14:07:54      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
+[07/16 14:07:54      0s] 
+[07/16 14:07:54      0s] License:
+[07/16 14:07:54      0s] 		[14:07:54.050089] Configured Lic search path (21.01-s002): 5280@143.248.230.188
+
+[07/16 14:07:54      0s] 		vtsxl	Voltus Power Integrity Solution XL	22.1	checkout succeeded
+[07/16 14:07:54      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[07/16 14:08:02      5s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+[07/16 14:08:05      8s] @(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+[07/16 14:08:05      8s] @(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+[07/16 14:08:05      8s] @(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+[07/16 14:08:05      8s] @(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+[07/16 14:08:05      8s] @(#)CDS: CPE v22.10-p001
+[07/16 14:08:05      8s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[07/16 14:08:05      8s] @(#)CDS: SGN 21.20-d001 (11-Feb-2022) (64 bit executable, TkQt5.9.1)
+[07/16 14:08:05      8s] @(#)CDS: RCDB 11.15.0
+[07/16 14:08:05      8s] @(#)CDS: STYLUS 22.10-a006_1 (05/21/2022 01:23 PDT)
+[07/16 14:08:05      8s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[07/16 14:08:05      8s] **INFO: (TMPDIR-1001): Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_8528_FxiYzj'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_8528_FxiYzj'.
+[07/16 14:08:06      8s] #@ Processing -files option
+[07/16 14:08:06      8s] Sourcing tcl/tk file '../tcl/load_design.tcl' ...
+[07/16 14:08:06      8s] <CMD> set_multi_cpu_usage -localCpu 6
+[07/16 14:08:06      8s] <CMD> read_lib -lef {../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/pll.lef ../data/lef/decap.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef}
+[07/16 14:08:07      8s] <CMD> read_view_definition ../design/viewDefinition.tcl
+[07/16 14:08:07      8s] <CMD> read_verilog ../design/postRouteOpt.design.dat/super_filter.v.gz
+[07/16 14:08:07      9s] <CMD> set_top_module super_filter -ignore_undefined_cell
+[07/16 14:08:07      9s] #% Begin Load MMMC data ... (date=07/16 14:08:07, mem=1201.8M)
+[07/16 14:08:07      9s] Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+[07/16 14:08:07      9s] #% End Load MMMC data ... (date=07/16 14:08:07, total cpu=0:00:00.0, real=0:00:00.0, peak res=1203.5M, current mem=1203.5M)
+[07/16 14:08:07      9s] 
+[07/16 14:08:07      9s] Loading LEF file ../data/lef/gsclib090_tech.lef ...
+[07/16 14:08:07      9s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[07/16 14:08:07      9s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[07/16 14:08:07      9s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[07/16 14:08:07      9s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[07/16 14:08:07      9s] 
+[07/16 14:08:07      9s] Loading LEF file ../data/lef/gsclib090_macro.lef ...
+[07/16 14:08:07      9s] Set DBUPerIGU to M2 pitch 580.
+[07/16 14:08:07      9s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file ../data/lef/gsclib090_macro.lef at line 50427.
+[07/16 14:08:07      9s] 
+[07/16 14:08:07      9s] Loading LEF file ../data/lef/pll.lef ...
+[07/16 14:08:07      9s] 
+[07/16 14:08:07      9s] Loading LEF file ../data/lef/decap.lef ...
+[07/16 14:08:07      9s] 
+[07/16 14:08:07      9s] Loading LEF file ../data/lef/pso_header.lef ...
+[07/16 14:08:07      9s] 
+[07/16 14:08:07      9s] Loading LEF file ../data/lef/pso_ring.lef ...
+[07/16 14:08:07      9s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file ../data/lef/pso_ring.lef at line 294.
+[07/16 14:08:07      9s] 
+[07/16 14:08:07      9s] Loading LEF file ../data/lef/buf_ao.lef ...
+[07/16 14:08:07      9s] **WARN: (IMPLF-200):	Pin 'A' in macro 'BUFAO' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-201):	Pin 'Y' in macro 'BUFAO' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-200):	Pin 'NSLEEPIN' in macro 'HEADER_SWITCH' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-201):	Pin 'NSLEEPOUT' in macro 'HEADER_SWITCH' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-200):	Pin 'reset' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-200):	Pin 'control1' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-200):	Pin 'control2' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-200):	Pin 'ref_clk' in macro 'pll' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-201):	Pin 'pll_clk' in macro 'pll' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[07/16 14:08:07      9s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[07/16 14:08:07      9s] Loading view definition file from ../design/viewDefinition.tcl
+[07/16 14:08:07      9s] Starting library reading in 'Multi-threaded flow' (with '6' threads)
+[07/16 14:08:07     10s] Reading   timing library /home/idec/voltus_labs/data/libs/slow.lib_ecsm.
+[07/16 14:08:07     10s] Read 479 cells in library slow.
+[07/16 14:08:07     10s] Reading   timing library /home/idec/voltus_labs/data/libs/pll.lib.
+[07/16 14:08:07     10s] **WARN: (TECHLIB-302):	No function defined for cell 'pll'. The cell will only be used for analysis. (File /home/idec/voltus_labs/data/libs/pll.lib)
+[07/16 14:08:07     10s] Read 1 cells in library pll.
+[07/16 14:08:07     10s] Reading   timing library /home/idec/voltus_labs/data/libs/bufao.lib.
+[07/16 14:08:07     10s] Read 1 cells in library bufao.
+[07/16 14:08:07     10s] Reading   timing library /home/idec/voltus_labs/data/libs/pso_header.lib.
+[07/16 14:08:07     10s] Read 1 cells in library header.
+[07/16 14:08:07     10s] Reading   timing library /home/idec/voltus_labs/data/libs/pso_ring.lib.
+[07/16 14:08:07     10s] Read 1 cells in library pso_ring_wc.
+[07/16 14:08:07     10s] Library reading multithread flow ended.
+[07/16 14:08:07     11s] Ending "PreSetAnalysisView" (total cpu=0:00:02.1, real=0:00:00.0, peak res=1522.0M, current mem=1290.2M)
+[07/16 14:08:07     11s] *** End library_loading (cpu=0.04min, real=0.00min, mem=183.0M, fe_cpu=0.19min, fe_real=0.22min, fe_mem=1446.9M) ***
+[07/16 14:08:07     11s] #% Begin Load netlist data ... (date=07/16 14:08:07, mem=1290.2M)
+[07/16 14:08:07     11s] *** Begin netlist parsing (mem=1446.9M) ***
+[07/16 14:08:07     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[07/16 14:08:07     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[07/16 14:08:08     11s] **WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+[07/16 14:08:08     11s] To avoid this warning, increase the display limit per unique message by
+[07/16 14:08:08     11s] using the set_message -limit <number> command.
+[07/16 14:08:08     11s] The message limit can be removed by using the set_message -no_limit command.
+[07/16 14:08:08     11s] Note that setting a very large number using the set_message -limit command
+[07/16 14:08:08     11s] or removing the message limit using the set_message -no_limit command can
+[07/16 14:08:08     11s] significantly increase the log file size.
+[07/16 14:08:08     11s] To suppress a message, use the set_message -suppress command.
+[07/16 14:08:08     11s] Pin 'VDD' of cell 'HEADER_SWITCH' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[07/16 14:08:08     11s] Reading verilog netlist '../design/postRouteOpt.design.dat/super_filter.v.gz'
+[07/16 14:08:08     11s] 
+[07/16 14:08:08     11s] *** Memory Usage v#1 (Current mem = 1594.934M, initial mem = 529.957M) ***
+[07/16 14:08:08     11s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:01.0, mem=1594.9M) ***
+[07/16 14:08:08     11s] #% End Load netlist data ... (date=07/16 14:08:08, total cpu=0:00:00.2, real=0:00:01.0, peak res=1382.6M, current mem=1382.6M)
+[07/16 14:08:08     11s] Set top cell to super_filter.
+[07/16 14:08:08     11s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1411.0M, current mem=1411.0M)
+[07/16 14:08:08     11s] Building hierarchical netlist for Cell super_filter ...
+[07/16 14:08:08     11s] ***** UseNewTieNetMode *****.
+[07/16 14:08:08     11s] *** Netlist is unique.
+[07/16 14:08:08     11s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[07/16 14:08:08     11s] ** info: there are 556 modules.
+[07/16 14:08:08     11s] ** info: there are 2521 stdCell insts.
+[07/16 14:08:08     11s] ** info: there are 153 macros.
+[07/16 14:08:08     11s] 
+[07/16 14:08:08     11s] *** Memory Usage v#1 (Current mem = 1915.379M, initial mem = 529.957M) ***
+[07/16 14:08:08     11s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[07/16 14:08:08     11s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[07/16 14:08:08     11s] Horizontal Layer M1 offset = 290 (derived)
+[07/16 14:08:08     11s] Vertical Layer M2 offset = 290 (derived)
+[07/16 14:08:08     11s] Start create_tracks
+[07/16 14:08:08     11s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[07/16 14:08:08     11s] Set Default Input Pin Transition as 0.1 ps.
+[07/16 14:08:08     11s] Extraction setup Started 
+[07/16 14:08:08     11s] eee: Trim Metal Layers: { }
+[07/16 14:08:08     11s] Summary of Active RC-Corners : 
+[07/16 14:08:08     11s]  
+[07/16 14:08:08     11s]  Analysis View: AV_wc_on
+[07/16 14:08:08     11s]     RC-Corner Name        : RC_wc_125
+[07/16 14:08:08     11s]     RC-Corner Index       : 0
+[07/16 14:08:08     11s]     RC-Corner Temperature : 125 Celsius
+[07/16 14:08:08     11s]     RC-Corner Cap Table   : ''
+[07/16 14:08:08     11s]     RC-Corner PostRoute Res Factor        : 1
+[07/16 14:08:08     11s]     RC-Corner PostRoute Cap Factor        : 1
+[07/16 14:08:08     11s]     RC-Corner PostRoute XCap Factor       : 1
+[07/16 14:08:08     11s]     RC-Corner Technology file: '../data/qrc/gpdk090_9l.tch'
+[07/16 14:08:08     11s] eee: Trim Metal Layers: { }
+[07/16 14:08:08     11s] eee: RC Grid Memory allocated=17280
+[07/16 14:08:08     11s] eee: LayerId=1 widthSet size=1
+[07/16 14:08:08     11s] eee: LayerId=2 widthSet size=1
+[07/16 14:08:08     11s] eee: LayerId=3 widthSet size=1
+[07/16 14:08:08     11s] eee: LayerId=4 widthSet size=1
+[07/16 14:08:08     11s] eee: LayerId=5 widthSet size=1
+[07/16 14:08:08     11s] eee: LayerId=6 widthSet size=1
+[07/16 14:08:08     11s] eee: LayerId=7 widthSet size=1
+[07/16 14:08:08     11s] eee: LayerId=8 widthSet size=1
+[07/16 14:08:08     11s] eee: LayerId=9 widthSet size=1
+[07/16 14:08:08     11s] eee: Total RC Grid memory=17280
+[07/16 14:08:08     11s] eee: Metal Layers Info:
+[07/16 14:08:08     11s] eee: L: Metal1 Metal2 Metal3 Metal4 Metal5 Metal6 Metal7 Metal8 Metal9
+[07/16 14:08:08     11s] eee: W: 0.120000 0.140000 0.140000 0.140000 0.140000 0.140000 0.140000 0.440000 0.440000
+[07/16 14:08:08     11s] eee: S: 0.120000 0.140000 0.140000 0.140000 0.140000 0.140000 0.140000 0.400000 0.400000
+[07/16 14:08:08     11s] eee: pegSigSF=1.070000
+[07/16 14:08:08     11s] Initializing multi-corner resistance tables ...
+[07/16 14:08:08     11s] eee: l=1 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: l=2 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: l=3 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: l=4 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: l=5 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: l=6 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: l=7 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: l=8 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: l=9 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[07/16 14:08:08     11s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.700000 newSi=0.000000 wHLS=1.750000 siPrev=0 viaL=0.000000
+[07/16 14:08:08     11s] Ending "SetAnalysisView" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1908.3M, current mem=1652.1M)
+[07/16 14:08:08     11s] Multithreaded Timing Analysis is initialized with 6 threads
+[07/16 14:08:08     11s] 
+[07/16 14:08:08     11s] Reading timing constraints file '../design/base.sdc' ...
+[07/16 14:08:08     11s] Current (total cpu=0:00:11.9, real=0:00:14.0, peak res=2004.4M, current mem=2004.4M)
+[07/16 14:08:08     11s] **WARN: (TCLCMD-1142):	Virtual clock 'io_clk' is being created with no source objects. (File ../design/base.sdc, Line 1).
+[07/16 14:08:08     11s] 
+[07/16 14:08:08     11s] INFO (CTE): Reading of timing constraints file ../design/base.sdc completed, with 1 WARNING
+[07/16 14:08:08     11s] Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2022.4M, current mem=2022.4M)
+[07/16 14:08:08     11s] Current (total cpu=0:00:12.0, real=0:00:14.0, peak res=2022.4M, current mem=2022.4M)
+[07/16 14:08:08     11s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[07/16 14:08:08     11s] 
+[07/16 14:08:08     11s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[07/16 14:08:08     11s] Summary for sequential cells identification: 
+[07/16 14:08:08     11s]   Identified SBFF number: 112
+[07/16 14:08:08     11s]   Identified MBFF number: 0
+[07/16 14:08:08     11s]   Identified SB Latch number: 8
+[07/16 14:08:08     11s]   Identified MB Latch number: 0
+[07/16 14:08:08     11s]   Not identified SBFF number: 8
+[07/16 14:08:08     11s]   Not identified MBFF number: 0
+[07/16 14:08:08     11s]   Not identified SB Latch number: 8
+[07/16 14:08:08     11s]   Not identified MB Latch number: 0
+[07/16 14:08:08     11s]   Number of sequential cells which are not FFs: 16
+[07/16 14:08:08     11s] Total number of combinational cells: 319
+[07/16 14:08:08     11s] Total number of sequential cells: 152
+[07/16 14:08:08     11s] Total number of tristate cells: 10
+[07/16 14:08:08     11s] Total number of level shifter cells: 0
+[07/16 14:08:08     11s] Total number of power gating cells: 0
+[07/16 14:08:08     11s] Total number of isolation cells: 0
+[07/16 14:08:08     11s] Total number of power switch cells: 0
+[07/16 14:08:08     11s] Total number of pulse generator cells: 0
+[07/16 14:08:08     11s] Total number of always on buffers: 0
+[07/16 14:08:08     11s] Total number of retention cells: 0
+[07/16 14:08:08     11s] Total number of physical cells: 0
+[07/16 14:08:08     11s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[07/16 14:08:08     11s] Total number of usable buffers: 16
+[07/16 14:08:08     11s] List of unusable buffers:
+[07/16 14:08:08     11s] Total number of unusable buffers: 0
+[07/16 14:08:08     11s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[07/16 14:08:08     11s] Total number of usable inverters: 19
+[07/16 14:08:08     11s] List of unusable inverters:
+[07/16 14:08:08     11s] Total number of unusable inverters: 0
+[07/16 14:08:08     11s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[07/16 14:08:08     11s] Total number of identified usable delay cells: 8
+[07/16 14:08:08     11s] List of identified unusable delay cells:
+[07/16 14:08:08     11s] Total number of identified unusable delay cells: 0
+[07/16 14:08:08     11s] 
+[07/16 14:08:08     11s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[07/16 14:08:08     11s] 
+[07/16 14:08:08     11s] TimeStamp Deleting Cell Server Begin ...
+[07/16 14:08:08     11s] 
+[07/16 14:08:08     11s] TimeStamp Deleting Cell Server End ...
+[07/16 14:08:08     12s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2044.7M, current mem=2044.7M)
+[07/16 14:08:08     12s] 
+[07/16 14:08:08     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[07/16 14:08:08     12s] Summary for sequential cells identification: 
+[07/16 14:08:08     12s]   Identified SBFF number: 112
+[07/16 14:08:08     12s]   Identified MBFF number: 0
+[07/16 14:08:08     12s]   Identified SB Latch number: 8
+[07/16 14:08:08     12s]   Identified MB Latch number: 0
+[07/16 14:08:08     12s]   Not identified SBFF number: 8
+[07/16 14:08:08     12s]   Not identified MBFF number: 0
+[07/16 14:08:08     12s]   Not identified SB Latch number: 8
+[07/16 14:08:08     12s]   Not identified MB Latch number: 0
+[07/16 14:08:08     12s]   Number of sequential cells which are not FFs: 16
+[07/16 14:08:08     12s]  Visiting view : AV_wc_on
+[07/16 14:08:08     12s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:08     12s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:08     12s]  Visiting view : AV_wc_on
+[07/16 14:08:08     12s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:08     12s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:08     12s] TLC MultiMap info (StdDelay):
+[07/16 14:08:08     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 14:08:08     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 14:08:08     12s]  Setting StdDelay to: 35.9ps
+[07/16 14:08:08     12s] 
+[07/16 14:08:08     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[07/16 14:08:08     12s] 
+[07/16 14:08:08     12s] TimeStamp Deleting Cell Server Begin ...
+[07/16 14:08:08     12s] 
+[07/16 14:08:08     12s] TimeStamp Deleting Cell Server End ...
+[07/16 14:08:08     12s] #% Begin Load MMMC data post ... (date=07/16 14:08:08, mem=2044.9M)
+[07/16 14:08:08     12s] #% End Load MMMC data post ... (date=07/16 14:08:08, total cpu=0:00:00.0, real=0:00:00.0, peak res=2044.9M, current mem=2044.9M)
+[07/16 14:08:09     12s] <CMD> read_def ../design/super_filter.def.gz
+[07/16 14:08:09     12s] Reading DEF file '../design/super_filter.def.gz', current time is Thu Jul 16 14:08:09 2026 ...
+[07/16 14:08:09     12s] --- DIVIDERCHAR '/'
+[07/16 14:08:09     12s] --- UnitsPerDBU = 1.0000
+[07/16 14:08:09     12s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[07/16 14:08:09     12s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[07/16 14:08:09     12s] Horizontal Layer M1 offset = 290 (derived)
+[07/16 14:08:09     12s] Vertical Layer M2 offset = 290 (derived)
+[07/16 14:08:09     12s] Start create_tracks
+[07/16 14:08:09     12s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[07/16 14:08:09     12s] --- DIEAREA (0 0) (710000 760000)
+[07/16 14:08:09     12s] defIn read 10000 lines...
+[07/16 14:08:09     12s] defIn read 20000 lines...
+[07/16 14:08:09     12s] **ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via1' in via instance 'VIA1X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'M4_M3v_1x2_HV_N' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'M4_M3v_1x2_HV_N' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via1' in via instance 'VIA1X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via3' in via instance 'VIA3X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**ERROR: (IMPDF-360):	The mask value '2' in MASK attribute corresponding
+to cut layer 'Via2' in via instance 'VIA2X' in special net 'VSS' is
+ignored because either the layer has no MASK statement defined or the
+value is out of the range of the mask number on that layer.
+**WARN: (EMS-62):	Message <IMPDF-360> has exceeded the default message display limit of 20.
+[07/16 14:08:09     12s] To avoid this warning, increase the display limit per unique message by
+[07/16 14:08:09     12s] using the set_message -limit <number> command.
+[07/16 14:08:09     12s] The message limit can be removed by using the set_message -no_limit command.
+[07/16 14:08:09     12s] Note that setting a very large number using the set_message -limit command
+[07/16 14:08:09     12s] or removing the message limit using the set_message -no_limit command can
+[07/16 14:08:09     12s] significantly increase the log file size.
+[07/16 14:08:09     12s] To suppress a message, use the set_message -suppress command.
+[07/16 14:08:09     12s] defIn read 30000 lines...
+[07/16 14:08:09     12s] Extracting standard cell pins and blockage ...... 
+[07/16 14:08:09     12s] Pin and blockage extraction finished
+[07/16 14:08:09     12s] Extracting macro/IO cell pins and blockage ...... 
+[07/16 14:08:09     12s] Pin and blockage extraction finished
+[07/16 14:08:09     12s] defIn read 40000 lines...
+[07/16 14:08:09     12s] defIn read 50000 lines...
+[07/16 14:08:09     12s] defIn read 60000 lines...
+[07/16 14:08:09     12s] defIn read 70000 lines...
+[07/16 14:08:09     12s] defIn read 80000 lines...
+[07/16 14:08:09     12s] DEF file '../design/super_filter.def.gz' is parsed, current time is Thu Jul 16 14:08:09 2026.
+[07/16 14:08:09     12s] Updating the floorplan ...
+[07/16 14:08:09     12s] <CMD> read_power_domain -cpf ../design/super_filter.cpf
+[07/16 14:08:09     12s] Loading CPF file ../design/super_filter.cpf ...
+[07/16 14:08:09     12s] INFO: processed 31 CPF commands in 111 lines from file ../design/super_filter.cpf, with 0 errors
+[07/16 14:08:09     12s] Checking CPF file ...
+[07/16 14:08:09     12s] CPF_RUNTIME: freeTimingGraph: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: clean_up_msv: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: commit_pg_nets: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: switchable_pg_nets: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: virtual_ports: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] Total 0 new pin(s) connected to net 'VDD_AO'
+[07/16 14:08:09     12s] Total 0 new pin(s) connected to net 'VSS'
+[07/16 14:08:09     12s] INFO: restore power domain PD_external fence = 35.09 265.06 160.09 345.06
+[07/16 14:08:09     12s] INFO: restore power domain PD_ring fence = 35.09 145.0 160.09 225.0
+[07/16 14:08:09     12s] INFO: restore power domain PD_column fence = 24.94 14.5 169.94 114.5
+[07/16 14:08:09     12s] CPF_RUNTIME: commit_power_domain: cpu=0:00:00.01 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: assignSNetVoltages: cpu=0:00:00.02 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: define_low_power_cells: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: buildTimingGraph: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: applyDefaultGncRules: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: commit_global_connect: cpu=0:00:00.02 real=0:00:00.00
+[07/16 14:08:09     12s] Checking existing shifter/isolation cell for global net connection ...
+[07/16 14:08:09     12s] CPF_RUNTIME: GNC_connect_existing_iso_shifter: cpu=0:00:00.01 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: build_shifter_table: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: add_shifter_table: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: connectAlwaysOnBuf: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] CPF_RUNTIME: commitEnbConn: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] Cell 'RING_SWITCH' has been added to powerDomain PD_ring connection specification.
+[07/16 14:08:09     12s] Cell 'HEADER_SWITCH' has been added to powerDomain PD_column connection specification.
+[07/16 14:08:09     12s] CPF_RUNTIME: commit_pso -pgconn: cpu=0:00:00.00 real=0:00:00.00
+[07/16 14:08:09     12s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[07/16 14:08:09     12s] Summary for sequential cells identification: 
+[07/16 14:08:09     12s]   Identified SBFF number: 112
+[07/16 14:08:09     12s]   Identified MBFF number: 0
+[07/16 14:08:09     12s]   Identified SB Latch number: 8
+[07/16 14:08:09     12s]   Identified MB Latch number: 0
+[07/16 14:08:09     12s]   Not identified SBFF number: 8
+[07/16 14:08:09     12s]   Not identified MBFF number: 0
+[07/16 14:08:09     12s]   Not identified SB Latch number: 8
+[07/16 14:08:09     12s]   Not identified MB Latch number: 0
+[07/16 14:08:09     12s]   Number of sequential cells which are not FFs: 16
+[07/16 14:08:09     12s] Total number of combinational cells: 317
+[07/16 14:08:09     12s] Total number of sequential cells: 152
+[07/16 14:08:09     12s] Total number of tristate cells: 10
+[07/16 14:08:09     12s] Total number of level shifter cells: 0
+[07/16 14:08:09     12s] Total number of power gating cells: 0
+[07/16 14:08:09     12s] Total number of isolation cells: 0
+[07/16 14:08:09     12s] Total number of power switch cells: 1
+[07/16 14:08:09     12s] Total number of pulse generator cells: 0
+[07/16 14:08:09     12s] Total number of always on buffers: 1
+[07/16 14:08:09     12s] Total number of retention cells: 0
+[07/16 14:08:09     12s] Total number of physical cells: 0
+[07/16 14:08:09     12s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[07/16 14:08:09     12s] Total number of usable buffers: 16
+[07/16 14:08:09     12s] List of unusable buffers:
+[07/16 14:08:09     12s] Total number of unusable buffers: 0
+[07/16 14:08:09     12s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[07/16 14:08:09     12s] Total number of usable inverters: 19
+[07/16 14:08:09     12s] List of unusable inverters:
+[07/16 14:08:09     12s] Total number of unusable inverters: 0
+[07/16 14:08:09     12s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[07/16 14:08:09     12s] Total number of identified usable delay cells: 8
+[07/16 14:08:09     12s] List of identified unusable delay cells:
+[07/16 14:08:09     12s] Total number of identified unusable delay cells: 0
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] TimeStamp Deleting Cell Server Begin ...
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] TimeStamp Deleting Cell Server End ...
+[07/16 14:08:09     12s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2094.2M, current mem=2081.4M)
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[07/16 14:08:09     12s] Summary for sequential cells identification: 
+[07/16 14:08:09     12s]   Identified SBFF number: 112
+[07/16 14:08:09     12s]   Identified MBFF number: 0
+[07/16 14:08:09     12s]   Identified SB Latch number: 8
+[07/16 14:08:09     12s]   Identified MB Latch number: 0
+[07/16 14:08:09     12s]   Not identified SBFF number: 8
+[07/16 14:08:09     12s]   Not identified MBFF number: 0
+[07/16 14:08:09     12s]   Not identified SB Latch number: 8
+[07/16 14:08:09     12s]   Not identified MB Latch number: 0
+[07/16 14:08:09     12s]   Number of sequential cells which are not FFs: 16
+[07/16 14:08:09     12s]  Visiting view : AV_wc_on
+[07/16 14:08:09     12s]    : PowerDomain = PD_external : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:09     12s]    : PowerDomain = PD_external : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:09     12s]    : PowerDomain = PD_ring : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:09     12s]    : PowerDomain = PD_ring : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:09     12s]    : PowerDomain = PD_column : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:09     12s]    : PowerDomain = PD_column : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:09     12s]    : PowerDomain = PD_AO : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:09     12s]    : PowerDomain = PD_AO : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:09     12s]  Visiting view : AV_wc_on
+[07/16 14:08:09     12s]    : PowerDomain = PD_external : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:09     12s]    : PowerDomain = PD_external : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:09     12s]    : PowerDomain = PD_ring : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:09     12s]    : PowerDomain = PD_ring : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:09     12s]    : PowerDomain = PD_column : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:09     12s]    : PowerDomain = PD_column : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:09     12s]    : PowerDomain = PD_AO : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[07/16 14:08:09     12s]    : PowerDomain = PD_AO : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[07/16 14:08:09     12s] TLC MultiMap info (StdDelay):
+[07/16 14:08:09     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 14:08:09     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 14:08:09     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 14:08:09     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 14:08:09     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 14:08:09     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 14:08:09     12s]   : DC_wc + LS_wc + 1 + no RcCorner := 33ps
+[07/16 14:08:09     12s]   : DC_wc + LS_wc + 1 + RC_wc_125 := 35.9ps
+[07/16 14:08:09     12s]  Setting StdDelay to: 35.9ps
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] TimeStamp Deleting Cell Server Begin ...
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] TimeStamp Deleting Cell Server End ...
+[07/16 14:08:09     12s] No level shifter cell in libraries.
+[07/16 14:08:09     12s] <CMD> read_spef -rc_corner RC_wc_125 -decoupled ../design/postRouteOpt_RC_wc_125.spef.gz
+[07/16 14:08:09     12s] read_spef Option :  ../design/postRouteOpt_RC_wc_125.spef.gz -noStarN -decoupled -rc_corner RC_wc_125 
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] SPEF files for RC Corner RC_wc_125:
+[07/16 14:08:09     12s] Top-level spef file '../design/postRouteOpt_RC_wc_125.spef.gz'.
+[07/16 14:08:09     12s] Start spef parsing (MEM=2795.42).
+[07/16 14:08:09     12s] Number of corners: 1
+[07/16 14:08:09     12s] Number of parallel threads processing the nets is: 6
+[07/16 14:08:09     12s] Maximum backlog used in parser: 50.
+[07/16 14:08:09     12s] Reading multiple SPEF files in parallel.
+[07/16 14:08:09     12s] RCDB /tmp/ssv_tmpdir_8528_FxiYzj/super_filter_8528_RMZm7H.rcdb.d/super_filter.rcdb.d Creation Started (CPU Time= 0:00:00.0  MEM= 2803.4M)
+[07/16 14:08:09     12s] Creating parasitic data file '/tmp/ssv_tmpdir_8528_FxiYzj/super_filter_8528_RMZm7H.rcdb.d/super_filter.rcdb.d' for storing RC.
+[07/16 14:08:09     12s] SPEF file ../design/postRouteOpt_RC_wc_125.spef.gz.
+[07/16 14:08:09     12s] Number of Resistors     : 43922
+[07/16 14:08:09     12s] Number of Ground Caps   : 33214
+[07/16 14:08:09     12s] Number of Coupling Caps : 0
+[07/16 14:08:09     12s] 
+[07/16 14:08:09     12s] RCDB /tmp/ssv_tmpdir_8528_FxiYzj/super_filter_8528_RMZm7H.rcdb.d/super_filter.rcdb.d Creation Completed (CPU Time= 0:00:00.2  MEM= 2836.4M)
+[07/16 14:08:09     12s] End spef parsing (MEM=2804.42 CPU=0:00:00.2 REAL=0:00:00.0).
+[07/16 14:08:09     12s] Spef for RC Corner 'RC_wc_125' was previously specified. Dropping the previous specification.
+[07/16 14:08:09     12s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=2796.418M)
+[07/16 14:08:09     12s] Opening parasitic data file '/tmp/ssv_tmpdir_8528_FxiYzj/super_filter_8528_RMZm7H.rcdb.d/super_filter.rcdb.d' for reading (mem: 2796.418M)
+[07/16 14:08:09     12s] Closing parasitic data file '/tmp/ssv_tmpdir_8528_FxiYzj/super_filter_8528_RMZm7H.rcdb.d/super_filter.rcdb.d': 0 access done (mem: 2796.418M)
+[07/16 14:08:09     12s] Lumped Parasitic Loading Completed (total cpu=0:00:00.0, real=0:00:00.0, current mem=2796.418M)
+[07/16 14:08:09     12s] 5 nets are missing in SPEF file. The names of these nets are saved in ./RC_wc_125.missing_nets.rpt.
+[07/16 14:08:23     13s] <CMD> start_gui
+[07/16 14:08:23     13s] Turn off visibility of signal net in Voltus by default.
+[07/16 14:09:20     16s] <CMD> set_power_analysis_mode -reset
+[07/16 14:09:20     16s] <CMD> set_power_analysis_mode -method static -analysis_view AV_wc_on -corner max -create_binary_db true -write_static_currents true -honor_negative_energy true -ignore_control_signals true
+[07/16 14:09:43     17s] <CMD> set_power -reset
+[07/16 14:10:08     18s] <CMD> set_power -cell pll -pin VDD 0.5
+[07/16 14:10:38     20s] <CMD> set_power -instance u0 -pin VDD 0.5
+[07/16 14:12:06     24s] <CMD> set_switching_activity -reset
+[07/16 14:12:32     26s] <CMD> set_switching_activity -input_port rst -activity 0.25 -duty 0.30
+[07/16 14:13:40     29s] <CMD> set_switching_activity -pin [get_pins -of_objects [get_cells RC_CGIC* -hierarchical] -filter "direction == out"] -activity 0.1
+[07/16 14:13:48     30s] <CMD> propagate_activity
+[07/16 14:13:48     30s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[07/16 14:13:48     30s] AAE DB initialization (MEM=2891.16 CPU=0:00:00.0 REAL=0:00:00.0) 
+[07/16 14:13:48     30s] #################################################################################
+[07/16 14:13:48     30s] # Design Name: super_filter
+[07/16 14:13:48     30s] # Design Mode: 65nm
+[07/16 14:13:48     30s] # Analysis Mode: MMMC OCV 
+[07/16 14:13:48     30s] # Parasitics Mode: SPEF/RCDB 
+[07/16 14:13:48     30s] # Signoff Settings: SI Off 
+[07/16 14:13:48     30s] #################################################################################
+[07/16 14:13:48     30s] Topological Sorting (REAL = 0:00:00.0, MEM = 2995.5M, InitMEM = 2995.5M)
+[07/16 14:13:49     30s] Using master clock 'ref_clk' for generated clock 'pll_clk' in view 'AV_wc_on'
+[07/16 14:13:49     30s] Start delay calculation (fullDC) (6 T). (MEM=3019.48)
+[07/16 14:13:49     30s] Start AAE Lib Loading. (MEM=3019.48)
+[07/16 14:13:49     30s] End AAE Lib Loading. (MEM=3057.64 CPU=0:00:00.0 Real=0:00:00.0)
+[07/16 14:13:49     30s] End AAE Lib Interpolated Model. (MEM=3057.64 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[07/16 14:13:49     30s] Opening parasitic data file '/tmp/ssv_tmpdir_8528_FxiYzj/super_filter_8528_RMZm7H.rcdb.d/super_filter.rcdb.d' for reading (mem: 3106.254M)
+[07/16 14:13:49     30s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 3116.3M)
+[07/16 14:13:49     30s] AAE_INFO: 6 threads acquired from CTE.
+[07/16 14:13:49     31s] End Timing Check Calculation. (CPU Time=0:00:00.1, Real Time=0:00:00.0)
+[07/16 14:13:49     31s] End delay calculation. (MEM=3708.5 CPU=0:00:00.3 REAL=0:00:00.0)
+[07/16 14:13:49     31s] End delay calculation (fullDC). (MEM=3708.5 CPU=0:00:00.5 REAL=0:00:00.0)
+[07/16 14:13:49     31s] *** CDM Built up (cpu=0:00:00.6  real=0:00:01.0  mem= 3708.5M) ***
+[07/16 14:13:49     31s] ref_clk(125MHz) io_clk(125MHz) test_clk(62.5MHz) pll_clk(62.5MHz) <CMD> set_power_output_dir -reset
+[07/16 14:15:41     39s] <CMD> set_power_output_dir ./static_power
+[07/16 14:15:41     39s] <CMD> set_default_switching_activity -reset
+[07/16 14:15:41     39s] <CMD> set_default_switching_activity -input_activity 0.3 -period 4.0 -seq_activity 0.2 -clock_gates_output 0.5
+[07/16 14:15:41     39s] <CMD> read_activity_file -reset
+[07/16 14:15:41     39s] <CMD> set_power -reset
+[07/16 14:15:41     39s] <CMD> set_powerup_analysis -reset
+[07/16 14:15:41     39s] <CMD> set_dynamic_power_simulation -reset
+[07/16 14:15:41     39s] <CMD> report_power -rail_analysis_format VS -outfile ./static_power/super_filter.rpt
+[07/16 14:15:41     39s] env CDS_WORKAREA is set to /home/idec/voltus_labs/lab
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Power Net Detected:
+[07/16 14:15:41     39s]         Voltage	    Name
+[07/16 14:15:41     39s]            0.9V	    VDD_ring
+[07/16 14:15:41     39s]            0.9V	    VDD_column
+[07/16 14:15:41     39s]              0V	    VSS
+[07/16 14:15:41     39s]            0.9V	    VDD_external
+[07/16 14:15:41     39s]            0.9V	    VDD_AO
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Begin Power Analysis
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s]            0.9V	    VDD_ring
+[07/16 14:15:41     39s]            0.9V	    VDD_column
+[07/16 14:15:41     39s]              0V	    VSS
+[07/16 14:15:41     39s]            0.9V	    VDD_external
+[07/16 14:15:41     39s]            0.9V	    VDD_AO
+[07/16 14:15:41     39s] Begin Processing Timing Library for Power Calculation
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Begin Processing Timing Library for Power Calculation
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Begin Processing Power Net/Grid for Power Calculation
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2486.00MB/5022.96MB/2486.00MB)
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Begin Processing Timing Window Data for Power Calculation
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] ref_clk(125MHz) io_clk(125MHz) test_clk(62.5MHz) pll_clk(62.5MHz) Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2486.00MB/5022.96MB/2486.00MB)
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Begin Processing User Attributes
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2486.00MB/5022.96MB/2486.00MB)
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Begin Processing Signal Activity
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2486.00MB/5022.96MB/2486.00MB)
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Begin Power Computation
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s]       ----------------------------------------------------------
+[07/16 14:15:41     39s]       # of cell(s) missing both power/leakage table: 0
+[07/16 14:15:41     39s]       # of cell(s) missing power table: 1
+[07/16 14:15:41     39s]       # of cell(s) missing leakage table: 1
+[07/16 14:15:41     39s]       ----------------------------------------------------------
+[07/16 14:15:41     39s] CellName                                  Missing Table(s)
+[07/16 14:15:41     39s] pll                                       internal power, leakage power, 
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s]       # of MSMV cell(s) missing power_level: 0
+[07/16 14:15:41     39s] Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2493.50MB/5082.98MB/2493.50MB)
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Begin Processing User Attributes
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2493.50MB/5082.98MB/2493.50MB)
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2493.50MB/5082.98MB/2493.50MB)
+[07/16 14:15:41     39s] 
+[07/16 14:15:41     39s] *
+
+
+
+[07/16 14:15:41     39s] Total Power
+[07/16 14:15:41     39s] -----------------------------------------------------------------------------------------
+[07/16 14:15:41     39s] Total Internal Power:        1.92878019 	   74.3594%
+[07/16 14:15:41     39s] Total Switching Power:       0.43628741 	   16.8200%
+[07/16 14:15:41     39s] Total Leakage Power:         0.22879451 	    8.8206%
+[07/16 14:15:41     39s] Total Power:                 2.59386211
+[07/16 14:15:41     39s] -----------------------------------------------------------------------------------------
+[07/16 14:23:38     64s] <CMD> read_power_rail_results -power_db ./static_power/power.db
+[07/16 14:23:38     64s] Unkown PGDB Type.
+[07/16 14:23:38     64s] Unkown PGDB Type.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Loading State Directory in Local GUI mode
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Loading power.db in main thread.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Power Analysis
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s]            0.9V	    VDD_ring
+[07/16 14:23:38     64s]            0.9V	    VDD_column
+[07/16 14:23:38     64s]              0V	    VSS
+[07/16 14:23:38     64s]            0.9V	    VDD_external
+[07/16 14:23:38     64s]            0.9V	    VDD_AO
+[07/16 14:23:38     64s] io_clk(125MHz) test_clk(62.5MHz) ref_clk(125MHz) pll_clk(62.5MHz) [07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading power.db in main thread.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3038.57MB/6641.95MB/3038.57MB)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Building Instance DB As No Rail Loaded.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Loading Instances from FEDB.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Total Instances Number: 8653.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Building Pin Map.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Pin Name List: 6 Pins Loaded.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] End Building Pin Map.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Building Instance DB As No Rail Loaded.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3038.57MB/6641.95MB/3038.57MB)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Loading power plots in Multi-Thread mode.
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] [Warning] Cannot get decap instances successfully.
+[07/16 14:23:38     64s] Ended Loading ip_i Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9614)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ip_l Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9611)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ip_s Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9613)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ipd_i Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9615)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ipd_s Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9614)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ipd_l Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9611)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ipd Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=8528, tid=9612)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ip Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=8528, tid=9610)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ip_clk Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9612)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading freq Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=8528, tid=9613)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading ip_tr Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=8528, tid=9610)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading slack Plot.: (cpu=00:00:00:004, real=00:00:00:005, pid=8528, tid=9615)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading load Plot.: (cpu=00:00:00:003, real=00:00:00:007, pid=8528, tid=9611)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading td Plot.: (cpu=00:00:00:003, real=00:00:00:007, pid=8528, tid=9614)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading activity Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=8528, tid=8528)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading power plots in Multi-Thread mode.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3038.57MB/6641.95MB/3038.57MB)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin reading tpd data from DB
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3040.57MB/6641.95MB/3040.57MB)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] calculate sorted Tile based Power Density for reporting
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Building query for Plots in Multi-Thread Mode
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3040.57MB/6641.95MB/3040.57MB)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Preparing Data for Renders
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Begin Generating Image cache for plots
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3254.65MB/6649.95MB/3254.65MB)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3254.65MB/6649.95MB/3254.65MB)
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] 
+[07/16 14:23:38     64s] Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3254.65MB/6649.95MB/3254.65MB)
+[07/16 14:23:38     64s] 
+[07/16 14:23:49     65s] <CMD> set_power_rail_display -plot ip
+[07/16 14:23:49     65s] 
+[07/16 14:23:49     65s] 
+[07/16 14:23:49     65s] 
+[07/16 14:23:49     65s] 
+[07/16 14:23:49     65s] 
+[07/16 14:23:50     65s] <CMD_INTERNAL> fit
+[07/16 14:24:10     66s] <CMD> set_power_rail_display -plot freq
+[07/16 14:24:10     66s] 
+[07/16 14:24:10     66s] 
+[07/16 14:24:16     66s] <CMD> set_power_rail_display -plot td
+[07/16 14:24:16     66s] 
+[07/16 14:24:16     66s] 
+[07/16 14:24:33     67s] <CMD> set_power_rail_display -plot ip
+[07/16 14:24:33     67s] 
+[07/16 14:24:33     67s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 14:24:48     68s] <CMD> set_power_rail_display -plot td
+[07/16 14:24:48     68s] 
+[07/16 14:24:48     68s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 14:24:55     68s] <CMD> set_power_rail_display -plot freq
+[07/16 14:24:55     68s] 
+[07/16 14:24:55     68s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 14:26:03     72s] <CMD> set_power_rail_display -plot slack
+[07/16 14:26:03     72s] 
+[07/16 14:26:03     72s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 14:26:30     73s] <CMD> set_power_rail_display -plot ip
+[07/16 14:26:30     73s] 
+[07/16 14:26:30     73s] <CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+[07/16 14:26:35     74s] <CMD_INTERNAL> zoomBox 21.28400 74.77200 261.10000 401.37850
+[07/16 14:26:36     74s] <CMD> selectInst external/MULT16_reg_0_3
+[07/16 14:26:51     75s] <CMD> deselectAll
+[07/16 14:26:51     75s] <CMD> selectInst ring/SUM_reg_3_6
+[07/16 14:28:14     79s] <CMD> report_power -outfile clk.rpt -clock_network { pll_clk } -cell_type all -sort { total }
+[07/16 14:28:14     79s] env CDS_WORKAREA is set to /home/idec/voltus_labs/lab
+[07/16 14:28:14     79s] *
+
+
+
+[07/16 14:28:14     79s] Total Power
+[07/16 14:28:14     79s] -----------------------------------------------------------------------------------------
+[07/16 14:28:14     79s] Total Internal Power:        1.92878019 	   74.3594%
+[07/16 14:28:14     79s] Total Switching Power:       0.43628741 	   16.8200%
+[07/16 14:28:14     79s] Total Leakage Power:         0.22879451 	    8.8206%
+[07/16 14:28:14     79s] Total Power:                 2.59386211
+[07/16 14:28:14     79s] -----------------------------------------------------------------------------------------
+[07/16 14:30:13     85s] <CMD> report_instance_power A01/g3743 -file inst_pwr.rpt
+[07/16 14:30:43     86s] <CMD> deselectAll
+[07/16 14:30:43     86s] <CMD> selectInst external/SUM_reg_1_14
+[07/16 14:30:50     87s] <CMD> deselectAll
+[07/16 14:30:50     87s] <CMD> selectInst external/add_94_37_I3/g703
+[07/16 14:31:52     90s] <CMD> report_instance_power add_94_37_I3/g703 -file inst_pwr.rpt
+[07/16 14:32:02     90s] <CMD> report_instance_power add_94_37_l3/g703 -file inst_pwr.rpt
+[07/16 14:32:06     91s] <CMD> report_instance_power add_94_37_13/g703 -file inst_pwr.rpt
+[07/16 14:32:25     91s] <CMD> report_instance_power external/add_94_37_I3/g703 -file inst_pwr.rpt
+[07/16 14:32:59     93s] <CMD> deselectAll
+[07/16 14:32:59     93s] <CMD> selectInst ring/SUM_reg_1_14
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM1 -isVisible 0
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM2Cont -isVisible 0
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM3Cont -isVisible 1
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM4Cont -isVisible 1
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM5Cont -isVisible 1
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM6Cont -isVisible 1
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM7Cont -isVisible 1
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM8Cont -isVisible 1
+[07/16 14:33:00     93s] <CMD> setLayerPreference allM9Cont -isVisible 1
+[07/16 14:33:05     93s] <CMD> deselectAll
+[07/16 14:33:05     93s] <CMD> selectInst ring/MULT16_reg_2_10
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM1 -isVisible 1
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM2Cont -isVisible 1
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM3Cont -isVisible 1
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM4Cont -isVisible 1
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM5Cont -isVisible 1
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM6Cont -isVisible 1
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM7Cont -isVisible 1
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM8Cont -isVisible 1
+[07/16 14:33:05     93s] <CMD> setLayerPreference allM9Cont -isVisible 1
+[07/16 14:33:06     94s] <CMD> deselectAll
+[07/16 14:33:06     94s] <CMD> selectInst ring/add_94_37_I4/g696
+[07/16 14:34:07     97s] 
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Thu Jul 16 14:34:07 2026
+  Total CPU time:     0:01:37
+  Total real time:    0:26:14
+  Peak memory (main): 3336.40MB
+

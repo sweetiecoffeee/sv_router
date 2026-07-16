@@ -1,0 +1,239 @@
+INFO (PRL-725): EDP: start server on train15:52327
+
+INFO (PRL-756): Thu Jul 16 16:32:57 2026: Successfully connected to the master.
+
+INFO (PRL-760): sending server data to client train15 52327 0 20953 
+
+Invoking: "/tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd ./dynamic_rail/ALL_125C_dynamic_1/voltus_rail_smg.VSS.cmd -l ./dynamic_rail/ALL_125C_dynamic_1/voltus_rail_smg.VSS.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VSS:
+- NODE
+  Total node: 6389
+    Top Level grid node: 6349
+      Top level interface node: 3667
+    Missing interface node: 0
+    Cell internal node: 40
+- ELEM
+  Total element: 6550
+    Top Level grid element: 6500
+    Cell internal element: 50
+- INST
+  Instance logically connected: 2678
+    Tech: 4
+    StdCell: 2445
+    Macro:
+      Early: 228
+      IR: 1
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 3746
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=40.89MB/7581.79MB/3017.92MB)
+
+Analysis_Output_Directory is ./dynamic_rail/ALL_125C_dynamic_1//VSS
+Analysis_Power_Domain is ALL
+
+
+
+Begin Report Generation
+
+
+Net VSS:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     METAL_7                        3           2          0          0
+1     VIA_6                          0           2          0          0
+2     METAL_6                       68          50          0          0
+3     VIA_5                          0          48          0          0
+4     METAL_5                       69          31          0          1
+5     VIA_4                          0          45          0          0
+6     METAL_4                      240         203          0          0
+7     VIA_3                          0         215          0          0
+8     METAL_3                      216           1          0          0
+9     VIA_2                          0         215          0          0
+10    METAL_2                      238           5          0          0
+11    VIA_1                          0         218          0          0
+12    METAL_1                     5552        5465       3579          0
+13    SOURCE_DRAIN                   3           0          3          0
+14    REDUCED                        0          50          0          0
+                            ----------  ----------  ---------  ---------
+15    Circuit total               6390        6550       3582          1
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=348.33MB/14773.39MB/3364.75MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=348.33MB/14773.39MB/3366.75MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0
+  Threshold: 0.09
+  Minimum, Average, Maximum IR Drop: 0.000V, 60.585mV, 76.569mV
+    Range 1(  66.998mV  -    76.576mV ):      1386 ( 26.62%)
+    Range 2(  57.427mV  -    66.998mV ):      2785 ( 53.49%)
+    Range 3(  47.855mV  -    57.427mV ):       169 (  3.25%)
+    Range 4(  38.284mV  -    47.855mV ):        22 (  0.42%)
+    Range 5(  28.713mV  -    38.284mV ):       524 ( 10.06%)
+    Range 6(  19.142mV  -    28.713mV ):       288 (  5.53%)
+    Range 7(   9.571mV  -    19.142mV ):        30 (  0.58%)
+    Range 8(    0.000V  -     9.571mV ):         3 (  0.06%)
+*** Note : 2 disconnected nodes are excluded from the report.
+*** Note : 1180 powergate instance nodes are excluded from the report.
+    Layer with maximum IR Drop:  METAL_5
+      METAL_7: 0.00022215 [0.029525 - 0.029747]
+      METAL_6: 0.067987 [0.00049484 - 0.068482]
+      METAL_5: 0.070858 [0 - 0.070858]
+      METAL_4: 0.064438 [0.010796 - 0.075234]
+      METAL_3: 0.062006 [0.013319 - 0.075325]
+      METAL_2: 0.061874 [0.013541 - 0.075416]
+      METAL_1: 0.062805 [0.013764 - 0.076569]
+      SOURCE_DRAIN: 0.00057557 [0.059026 - 0.059602]
+  Worst case interval: 12
+  IR Report: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/VSS.main.rpt
+  GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=393.29MB/14773.39MB/3502.84MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0
+  Threshold: 0.09
+  Minimum, Average, Maximum IR Drop: 0.000V, 60.585mV, 76.569mV
+    Range 1(  90.000mV  -    90.009mV ):         0 (  0.00%)
+    Range 2(  82.500mV  -    90.000mV ):         0 (  0.00%)
+    Range 3(  75.000mV  -    82.500mV ):       270 (  5.19%)
+    Range 4(  67.500mV  -    75.000mV ):      1037 ( 19.92%)
+    Range 5(  60.000mV  -    67.500mV ):      2670 ( 51.28%)
+    Range 6(  52.500mV  -    60.000mV ):       327 (  6.28%)
+    Range 7(  45.000mV  -    52.500mV ):        43 (  0.83%)
+    Range 8(  -1.000uV  -    45.000mV ):       860 ( 16.52%)
+*** Note : 2 disconnected nodes are excluded from the report.
+*** Note : 1180 powergate instance nodes are excluded from the report.
+    Layer with maximum IR Drop:  METAL_5
+      METAL_7: 0.00022215 [0.029525 - 0.029747]
+      METAL_6: 0.067987 [0.00049484 - 0.068482]
+      METAL_5: 0.070858 [0 - 0.070858]
+      METAL_4: 0.064438 [0.010796 - 0.075234]
+      METAL_3: 0.062006 [0.013319 - 0.075325]
+      METAL_2: 0.061874 [0.013541 - 0.075416]
+      METAL_1: 0.062805 [0.013764 - 0.076569]
+      SOURCE_DRAIN: 0.00057557 [0.059026 - 0.059602]
+  Worst case interval: 12
+  IR Report: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/VSS.main.rpt
+  GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=395.29MB/14773.39MB/3508.84MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: -1.423mA, -33.743uA, 0.000A
+  Total Current: -0.121A
+    Range 1(  -1.000GA  -    -1.000mA ):        10 (  0.28%)
+    Range 2(  -1.000mA  -  -100.000uA ):        62 (  1.73%)
+    Range 3(-100.000uA  -   -10.000uA ):      2284 ( 63.76%)
+    Range 4( -10.000uA  -    -1.000uA ):       949 ( 26.49%)
+    Range 5(  -1.000uA  -  -100.000nA ):       273 (  7.62%)
+    Range 6(-100.000nA  -   -10.000nA ):         0 (  0.00%)
+    Range 7( -10.000nA  -    -1.000nA ):         0 (  0.00%)
+    Range 8(  -1.000nA  -      0.000A ):         4 (  0.11%)
+  GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=395.29MB/14773.39MB/3509.48MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 18.924mV, 61.964mV, 76.569mV
+    Range 1(  90.000mV  -    90.009mV ):         0 (  0.00%)
+    Range 2(  82.500mV  -    90.000mV ):         0 (  0.00%)
+    Range 3(  75.000mV  -    82.500mV ):       216 (  6.03%)
+    Range 4(  67.500mV  -    75.000mV ):       664 ( 18.54%)
+    Range 5(  60.000mV  -    67.500mV ):      1996 ( 55.72%)
+    Range 6(  52.500mV  -    60.000mV ):       220 (  6.14%)
+    Range 7(  45.000mV  -    52.500mV ):        19 (  0.53%)
+    Range 8(  -1.000uV  -    45.000mV ):       467 ( 13.04%)
+  GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=395.29MB/14773.39MB/3521.48MB)
+
+
+Begin Effective Instance Voltage Report Generation
+Ended Effective Instance Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=395.29MB/14773.39MB/3521.48MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: 26.642mA, 26.642mA, 26.642mA
+  Total Current: 26.642mA
+    Range 1(  26.642mA  -    26.644mA ):         1 (100.00%)
+    Range 2(  26.642mA  -    26.642mA ):         0 (  0.00%)
+    Range 3(  26.642mA  -    26.642mA ):         0 (  0.00%)
+    Range 4(  26.642mA  -    26.642mA ):         0 (  0.00%)
+    Range 5(  26.642mA  -    26.642mA ):         0 (  0.00%)
+    Range 6(  26.642mA  -    26.642mA ):         0 (  0.00%)
+    Range 7(  26.642mA  -    26.642mA ):         0 (  0.00%)
+    Range 8(  26.639mA  -    26.642mA ):         0 (  0.00%)
+  GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=397.29MB/14773.39MB/3539.48MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=397.29MB/14773.39MB/3539.48MB)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=397.29MB/14773.39MB/3539.48MB)
+
+
+Begin Decoupling Cap Density Report Generation
+  Minimum, Average, Maximum Decoupling Cap Density: 0.000F/um^2, 335.589aF/um^2, 810.796aF/um^2
+    Range 1( 709.446aF/um^2  -   810.877aF/um^2 ):        58 (  0.91%)
+    Range 2( 608.097aF/um^2  -   709.446aF/um^2 ):       242 (  3.79%)
+    Range 3( 506.747aF/um^2  -   608.097aF/um^2 ):       711 ( 11.13%)
+    Range 4( 405.398aF/um^2  -   506.747aF/um^2 ):      1158 ( 18.12%)
+    Range 5( 304.048aF/um^2  -   405.398aF/um^2 ):      1586 ( 24.82%)
+    Range 6( 202.699aF/um^2  -   304.048aF/um^2 ):      1056 ( 16.53%)
+    Range 7( 101.349aF/um^2  -   202.699aF/um^2 ):      1110 ( 17.37%)
+    Range 8(    0.000F/um^2  -   101.349aF/um^2 ):       468 (  7.33%)
+  GIF plot: ./dynamic_rail/ALL_125C_dynamic_1/Reports/VSS/dd.gif
+Ended Decoupling Cap Density Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=399.29MB/14773.39MB/3545.48MB)
+
+
+Begin Capacitance Report Generation
+	Type                  disconnected          connected             used                
+	Intrinsic-decap/filler  0.000F                0.000F                0.000F              
+	Intrinsic-standard    0.000F                28.642pF              28.642pF            
+	Intrinsic-macro       0.000F                87.581fF              87.581fF            
+	Load Cap              0.000F                18.381pF              18.381pF            
+	Grid Cap              0.000F                2.072pF               2.072pF             
+	Total Cap             0.000F                49.182pF              49.182pF            
+Ended Capacitance Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=399.29MB/14773.39MB/3545.48MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=399.29MB/14773.39MB/3545.48MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=399.29MB/14773.39MB/3545.48MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 0
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 2
+  # Weakly Connected Metal Segments: 9
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=399.29MB/14773.39MB/3545.48MB)
+
+Ended Report Generation: (cpu=0:00:02, real=0:00:02, mem(process/total/peak)=399.29MB/14773.39MB/3545.48MB)
+
+INFO (PRL-700): EDP: Close channel handler 14 when receive message in connection server side
+
+INFO (PRL-701): EDP: Close channel handler 14 when meet event 25 in connection server side
+

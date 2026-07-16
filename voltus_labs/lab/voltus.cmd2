@@ -1,0 +1,171 @@
+#######################################################
+#                                                     
+#  Voltus IC Power Integrity Solution Command Logging File                     
+#  Created on Thu Jul 16 15:06:50 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Voltus IC Power Integrity Solution v22.10-p001_1 (64bit) 08/09/2022 17:51 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.10-p001_1 NR220728-0225/22_10-UB (database version 18.20.589) {superthreading v2.19}
+#@(#)CDS: AAE 22.10-p001 (64bit) 08/09/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.10-p001_1 () Aug  8 2022 14:54:03 ( )
+#@(#)CDS: SYNTECH 22.10-p001_1 () Aug  8 2022 11:26:34 ( )
+#@(#)CDS: CPE v22.10-p001
+
+setLayerPreference net -isVisible 0
+setLayerPreference clock -isVisible 0
+read_lib -lef {../data/lef/gsclib090_tech.lef ../data/lef/gsclib090_macro.lef ../data/lef/decap.lef ../data/lef/pll.lef ../data/lef/pso_header.lef ../data/lef/pso_ring.lef ../data/lef/buf_ao.lef}
+read_view_definition ../design/viewDefinition.tcl
+read_verilog ../design/postRouteOpt.design.dat/super_filter.v.gz
+set_top_module super_filter -ignore_undefined_cell
+read_def ../design/super_filter.def.gz
+read_power_domain -cpf ../design/super_filter.cpf
+read_spef -rc_corner RC_wc_125 -decoupled ../design/postRouteOpt_RC_wc_125.spef.gz
+set_rail_analysis_mode -method static -accuracy hd -analysis_view AV_wc_on -power_grid_library {  ../pgv_gen/techonly_pgv/techonly.cl  ../pgv_gen/stdcells_pgv/stdcells.cl  ../pgv_gen/macro_pgv/macros_pll.cl  } -enable_rlrp_analysis true -verbosity true -temperature 125
+set_power_pads -reset
+set_power_pads -net VDD_AO -format xy -file ../design/super_filter_VDD_AO.pp
+set_power_pads -net VDD_external -format xy -file ../design/super_filter_VDD_external.pp
+set_power_pads -net VSS -format xy -file ../design/super_filter_VSS.pp
+set_power_data -reset
+set_power_data -format current {  static_power/static_VDD_AO.ptiavg  static_power/static_VDD_column.ptiavg  static_power/static_VDD_ring.ptiavg  static_power/static_VDD_external.ptiavg  static_power/static_VSS.ptiavg  }
+analyze_rail -output ./static_rail -type domain ALL
+read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1
+set_power_rail_display -plot ir
+set_power_rail_display -plot tc
+set_power_rail_display -plot pv
+set_power_rail_display -plot pi
+fit
+set_power_rail_display -plot ir
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -enable_result_browser 1
+set_power_rail_display -enable_result_browser 0
+set_power_rail_display -enable_result_browser 1
+set_power_rail_display -enable_result_browser 0
+set_power_rail_display -enable_result_browser 1
+set_power_rail_display -range_min 0 -range_max 14.84 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0 -range_max 14.8400001526 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0 -range_max 14.8400001526 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0 -range_max 14.378 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0 -range_max 14.378 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0 -range_max 14.3780002594 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+selectObject Resistor R2192
+set_power_rail_display -plot ivdd
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdn
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdd
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdn
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets VDD_AO -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets {VDD_external VSS} -node_size 1 -vsrc_size 1
+set_power_rail_display -range_min -0 -range_max 8.653820037839999 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min -0 -range_max 14.378 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min -0 -range_max 14.378 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min -0 -range_max 14.3780002594 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets VSS -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets {VDD_AO VDD_external} -node_size 1 -vsrc_size 1
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets {VDD_AO VSS} -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets VDD_external -node_size 1 -vsrc_size 1
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets {VDD_AO VSS} -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets VDD_external -node_size 1 -vsrc_size 1
+set_power_rail_display -plot ivdd
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0.429213047028 -range_max 8.653820037839999 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets {VDD_AO VSS} -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets VDD_external -node_size 1 -vsrc_size 1
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets {VDD_AO VSS} -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets VDD_external -node_size 1 -vsrc_size 1
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets {VDD_AO VSS} -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets VDD_external -node_size 1 -vsrc_size 1
+set_power_rail_display -range_min 0.429213047028 -range_max 8.653820037839999 -advance_mode false -filter_min 0.429213047028
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0.429213047028 -range_max 8.653820037839999 -advance_mode false -filter_max 8.653820037839999 -filter_min 0.429213047028
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0.429213047028 -range_max 8.653820037839999 -advance_mode false -filter_min 0.429213047028
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min 0.429213047028 -range_max 8.653820037839999 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdn
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets VDD_AO -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets {VDD_external VSS} -node_size 1 -vsrc_size 1
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets VDD_AO -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets {VDD_external VSS} -node_size 1 -vsrc_size 1
+zoomBox -2.81750 62.39150 201.02600 340.00700
+zoomBox 7.94700 134.58700 114.35450 279.50400
+zoomBox 29.29800 163.13350 94.64550 252.13050
+selectInst ring/COEF_reg_3_3
+deselectAll
+selectInst ring/COEF_reg_3_1
+zoomBox 7.41450 123.01350 132.60000 293.50400
+zoomBox -10.07800 90.41000 163.18900 326.38300
+zoomBox -34.28900 45.28300 205.52700 371.88950
+set_power_rail_display -plot ir
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdd
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdn
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdd
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+zoomBox -79.20350 -35.50350 252.72200 416.54750
+pan 74.60400 43.70000
+set_power_rail_display -plot ivdn
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_layers_nets -enable_visible_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_report_layers {Metal9 Metal7 Via6 Metal6 Via5 Metal5 Via4 Metal4 Via3 Metal3 Via2 Metal2 Via1 Metal1 SOURCE_DRAIN REDUCED} -enable_nets VDD_AO -enable_visible_sem_layers {Oxide Poly Nhvt Nimp Phvt Pimp Nzvt SiProt Cont Metal1 Via1 Metal2 Via2 Metal3 Via3 Metal4 Via4 Metal5 Via5 Metal6 Via6 Metal7 Via7 Metal8 Via8 Metal9 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+set_power_rail_layers_nets -disable_visible_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_report_layers {Via8 Metal8 Via7 Cont Poly CSUBSTRATE} -disable_visible_sem_layers {} -disable_nets {VDD_external VSS} -node_size 1 -vsrc_size 1
+set_power_rail_display -enable_result_browser 0
+setLayerPreference powerNet -color {#0000ff #00486d #249100 #b6da00 #ffe500 #ffb200 #ff5e00 #ff0000}
+set_power_rail_display -advance_mode true
+setLayerPreference powerNet -color {#0000ff #00486d #249100 #b6da00 #ffe500 #ffb200 #ff5e00 #ff0000}
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -range_min -0.0 -range_max 14.3780002594 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdn -reset_color_scale
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdn -reset_color_scale
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdd
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -plot ivdn
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+zoomBox 21.36650 32.04300 261.18300 358.65000
+zoomBox 31.50750 58.42250 235.35150 336.03850
+zoomBox 40.12700 80.84500 213.39450 316.81900
+zoomBox 9.43550 1.00600 291.57400 385.25200
+zoomBox 7.25400 -14.73700 339.18200 437.31750
+::read_power_rail_results -rail_directory static_rail/ALL_125C_avg_1 -instance_voltage_window { timing  whole  } -instance_voltage_method {  worst  best  avg  worstavg worstslidingavg bestslidingavg }
+zoomBox -14.94900 -55.90700 375.55450 475.92150
+set_power_rail_display -enable_result_browser 1
+set_power_rail_display -enable_rlrp 1 -plot rlrp
+set_power_rail_display -plot rlrp -enable_rlrp 1
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -enable_result_browser 0
+exit

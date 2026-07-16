@@ -1,0 +1,44 @@
+
+#================================================
+# Matrix Solver Manager run time performance profile:
+	Stamp Matrix (1): 0.0005 user, 0.0001 system, 0.0006 real seconds
+	Factorize Matrix (1): 0.0096 user, 0.0019 system, 0.0062 real seconds
+	Solve Matrix (1): 0.0005 user, 0.0001 system, 0.0003 real seconds
+		Direct Solve (1): 0.0000 user, 0.0000 system, 0.0000 real seconds
+
+# Matrix Solver Manager memory performance profile:
+	Before DC Factorization: 2796.8520 peak virtual, 2796.8520 current virtual, 609.0280 peak resident, 135.9000 current resident mbytes
+	After DC Factorization: 2796.8520 peak virtual, 2796.8520 current virtual, 609.0280 peak resident, 141.8600 current resident mbytes
+#================================================
+
+#================================================
+# super_filter_VSS:0 performance profile:
+	Stamping Stimulus:       0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping DC:             0.0001 user, 0.0000 system, 0.0002 real seconds
+	Stamping Transient:      0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Transient Step: 0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Matrix Change:  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Resistor             (6354      ,	0.1017    M):  0.0001 user, 0.0000 system, 0.0001 real seconds
+		VSource              (1         ,	0.0000    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Node                 (6203      ,	0.0744    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+	Equation Solver:        reff
+	Factorization Time:     0.0042 user, 0.0009 system, 0.0027 real seconds
+	Forward Solve Time:     0.0000 user, 0.0000 system, 0.0000 real seconds
+	Backward Solve Time:    0.0002 user, 0.0000 system, 0.0002 real seconds
+#================================================
+
+#================================================
+# super_filter_VDD_AO:0 performance profile:
+	Stamping Stimulus:       0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping DC:             0.0001 user, 0.0000 system, 0.0002 real seconds
+	Stamping Transient:      0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Transient Step: 0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Matrix Change:  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Resistor             (8557      ,	0.1369    M):  0.0001 user, 0.0000 system, 0.0001 real seconds
+		VSource              (1         ,	0.0000    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Node                 (6991      ,	0.0839    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+	Equation Solver:        reff
+	Factorization Time:     0.0052 user, 0.0010 system, 0.0033 real seconds
+	Forward Solve Time:     0.0000 user, 0.0000 system, 0.0000 real seconds
+	Backward Solve Time:    0.0002 user, 0.0000 system, 0.0001 real seconds
+#================================================

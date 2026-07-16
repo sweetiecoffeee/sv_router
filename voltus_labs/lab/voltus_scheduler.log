@@ -1,0 +1,74 @@
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+*  Voltus Scheduler (RC extraction scheduler)
+*  Copyright 2013 Cadence Design Systems, Inc.
+*  Version: v22.10-p001_1 (08/08/2022 15:03:10)
+*  Excecutable: /tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler
+*  Command Line: -nt 6 -usecellid -reextract -session_file ./work/sfe.session -prev_session_file ./work/sfe.session.prev -cmd ./work/voltus_scheduler.cmd 
+*  Run by idec on Thu Jul 16 16:33:05 2026
+*  Hostname: train15
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+
+Started Voltus Scheduler at 16:33:03 07/16/2026
+
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Preparing Data for Parasitic Extraction
+ * Begin Load cell library
+ * Ended Load cell library: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=30.36MB/7639.96MB/2479.67MB) TimeFromStart: 2.78s Mem: 30.36MB
+
+ * Begin Pre-parse DEF and build hierachy
+Number of cell instances that miss model definition from library (.cl): 7
+Please see ./work/missingLibModelCell.out for model names. Those cells will be ignored in analysis.
+ * Ended Pre-parse DEF and build hierachy: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=52.68MB/7659.96MB/2501.99MB) TimeFromStart: 3.12s Mem: 52.68MB
+
+ * Begin Flatten, partition and dump design
+ * Begin Create cell name DB
+ * Ended Create cell name DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=568.61MB/9198.38MB/3017.92MB) TimeFromStart: 3.17s Mem: 568.61MB
+
+ * Begin Write cell name DB
+ * Ended Write cell name DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=568.61MB/9198.38MB/3017.92MB) TimeFromStart: 3.17s Mem: 568.61MB
+
+ * Ended Flatten, partition and dump design: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=567.09MB/9198.38MB/3017.92MB) TimeFromStart: 3.21s Mem: 567.09MB
+
+Extracting following DFM effects:
+MetalFill        : n/a
+WEE Effects      : n/a
+Erosion Effects  : n/a
+T/B Enlargements : n/a
+R(w) Effects     : n/a
+R(w,s) Effects   : n/a
+R(sw,st) Effects : n/a
+TC(w) Effects    : n/a
+Some effects indicate n/a because of non-availability of relevant input data (or) requested to be off.
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=37.86MB/9198.38MB/3017.92MB)
+
+Finished Voltus Scheduler at 16:33:06 07/16/2026 (cpu=0:00:01, real=0:00:03, peak mem=3017.92MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:37, real=0:06:27, mem=2487.17MB)
+
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+*  Voltus Scheduler (RC extraction scheduler)
+*  Copyright 2013 Cadence Design Systems, Inc.
+*  Version: v22.10-p001_1 (08/08/2022 15:03:10)
+*  Excecutable: /tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler
+*  Command Line: -skip_prep -nt 6 -reextract -usecellid -session_file ./work/sfe.session -prev_session_file ./work/sfe.session.prev -cmd ./work/voltus_scheduler.cmd -zx /tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_extractor 
+*  Run by idec on Thu Jul 16 16:33:06 2026
+*  Hostname: train15
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+
+Started Voltus Scheduler at 16:33:05 07/16/2026
+
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Parasitic Extraction
+Extracting Progress:
+    0% at 16:33:06 07/16/2026
+Extraction command for partition 0: /tools/CADENCE/VOLTUS/tools.lnx86/ssvtools/bin/64bit/voltus_extractor -vstorm -partition 0 -partition_bbox 0 -2147483648 3550000 2147483647 -sfedb ./work/SFEDB -cachedir /tmp/ssv_tmpdir_20128_NPCW0n/zx_tmp_train15_20844/VTQfwL -cmd ./work/voltus_extractor.cmd
+  100% at 16:33:11 07/16/2026
+Ended Parasitic Extraction: (cpu=0:00:07, real=0:00:05, mem(process/total/peak)=21.02MB/7626.95MB/3017.92MB)
+
+Finished Voltus Scheduler at 16:33:11 07/16/2026 (cpu=0:00:07, real=0:00:06, peak mem=2678.14MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:42, real=0:06:32, mem=2470.32MB)

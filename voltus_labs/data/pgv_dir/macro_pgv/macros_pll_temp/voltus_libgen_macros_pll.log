@@ -1,0 +1,84 @@
+
+** INFO:  (VOLTUS_LGEN-3449): Layer(s) CSUBSTRATE, SOURCE_DRAIN defined in
+technology file are neither present in lefdef layer map nor in gds layer
+map files.
+
+*** Command file: /tmp/ssv_tmpdir_4179_0cBdPY/voltus_libgen_pll_4179.cmd ***
+input_type pr_lef
+setvar include_all_netlists true
+setvar output_directory_path ./macro_pgv
+setvar generate_port_powerview true
+setvar library_name macros_pll
+setvar tech_file /servers/esd_noida/sakshin/voltus_labs/data/qrc/gpdk090_9l.tch
+include /servers/esd_noida/sakshin/voltus_labs/data/voltus/lefdef.layermap
+generic_power_names 0.9 {VDD}
+generic_ground_names 0.0 {VSS}
+spice_model_file /servers/esd_noida/sakshin/voltus_labs/data/netlists/spectre_load.sp {}
+current_region_default CONT 1uA
+setvar device_recognition_required false
+netlist_file_list {/servers/esd_noida/sakshin/voltus_labs/data/netlists/pll.sp}
+gds_file_list {/servers/esd_noida/sakshin/voltus_labs/data/gds/pll.gds}
+include /servers/esd_noida/sakshin/voltus_labs/data/voltus/gds.layermap
+cell_list {pll}
+detailed_dynamic_powerview_cell_list {pll}
+setvar generate_detailed_powerview true
+setvar generate_collapsed_powerview true
+setvar default_frequency 200e+06
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_tech.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_macro.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pll.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/decap.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_header.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_ring.lef}
+lef_file_list {/servers/esd_noida/sakshin/voltus_labs/data/lef/buf_ao.lef}
+
+***End of command file.***
+Started PGV Library Generator at 12:16:35 03/19/2019
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: allcells 
+	Capacitance: simulation_based 
+	Current Distribution: estimation 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: CONT 
+	Power Gate: no
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_tech.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/gsclib090_macro.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pll.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/decap.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_header.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/pso_ring.lef
+/servers/esd_noida/sakshin/voltus_labs/data/lef/buf_ao.lef
+
+** INFO:  (VOLTUS_LGEN-3597): Processing GDS files: 
+/servers/esd_noida/sakshin/voltus_labs/data/gds/pll.gds
+
+** INFO:  (VOLTUS_LGEN-3258): Extracting pll, 0 more cells to extract.
+
+** INFO:  (VOLTUS_LGEN-3718): Using up to 1 cpus for parallel processing.
+
+** WARN:  (VOLTUS_LGEN-3591): Coordinates in spice netlist do not match the
+coordinates in the layout. This may result in improper current taps
+creation. Check the coordinates in spice netlist and set
+-spice_subckts_xyscaling option in set_pg_library_mode command.
+
+** WARN:  (VOLTUS_LGEN-3591): Coordinates in spice netlist do not match the
+coordinates in the layout. This may result in improper current taps
+creation. Check the coordinates in spice netlist and set
+-spice_subckts_xyscaling option in set_pg_library_mode command.
+
+** INFO:  (VOLTUS_LGEN-3430): Using VMOR reducer for creating reduced view.
+
+** INFO:  (VOLTUS_LGEN-3430): Using VMOR reducer for creating reduced view.
+
+** INFO:  (VOLTUS_LGEN-3265): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 1 
+        # EARLY view created: 1 (100%)
+        # IR view created: 1 (100%)
+        # EM view created: 1 (100%)
+
+Finished PGV Library Generator at 12:18:38 03/19/2019 (cpu=0:00:05, real=0:02:03, peak mem=699.21MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:07:24, real=0:54:42, mem=518.87MB)

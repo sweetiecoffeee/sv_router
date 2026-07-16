@@ -1,0 +1,67 @@
+* The organization, structure, and layout of this file are copyrights and
+* confidential and proprietary trade secrets of Cadence Design Systems, Inc.,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc. This file and its information
+* may not be disclosed, sold, or otherwise transferred to any third party
+* without the express written consent of Cadence Design Systems, Inc. Export
+* of any or all of this file in violation of any statute or regulation is
+* strictly prohibited.
+* 
+
+FORMAT: 11.0
+PROJECT: super_filter
+NET: VDD_AO 
+CREATOR: MergeNet
+
+CREATED: 2026-Jul-16 16:33:12 (2026-Jul-16 07:33:12 GMT)
+
+LAYOUT_XMIN: 0
+LAYOUT_YMIN: 0
+LAYOUT_XMAX: 710000
+LAYOUT_YMAX: 760000
+
+NODES: 7413
+NODE_FILE: VDD_AO.mnode
+RESISTORS: 9032
+INDUCTORS: 0
+
+LAYERS: 22
+LAYER: METAL_9 M 0 VDD_AO.ml00
+LAYER: VIA_8 V 0 VDD_AO.ml01
+LAYER: METAL_8 M 0 VDD_AO.ml02
+LAYER: VIA_7 V 0 VDD_AO.ml03
+LAYER: METAL_7 M 0 VDD_AO.ml04
+LAYER: VIA_6 V 0 VDD_AO.ml05
+LAYER: METAL_6 M 52 VDD_AO.ml06
+LAYER: VIA_5 V 50 VDD_AO.ml07
+LAYER: METAL_5 M 22 VDD_AO.ml08
+LAYER: VIA_4 V 54 VDD_AO.ml09
+LAYER: METAL_4 M 235 VDD_AO.ml10
+LAYER: VIA_3 V 253 VDD_AO.ml11
+LAYER: METAL_3 M 60 VDD_AO.ml12
+LAYER: VIA_2 V 313 VDD_AO.ml13
+LAYER: METAL_2 M 7 VDD_AO.ml14
+LAYER: VIA_1 V 314 VDD_AO.ml15
+LAYER: METAL_1 M 5538 VDD_AO.ml16
+LAYER: CONT V 0 VDD_AO.ml17
+LAYER: POLYCIDE P 0 VDD_AO.ml18
+LAYER: SOURCE_DRAIN D 0 VDD_AO.ml19
+LAYER: CSUBSTRATE M 0 VDD_AO.ml20
+LAYER: REDUCED V 2134 VDD_AO.ml21
+
+CUT_LAYER: none
+GRID_CAP: true
+DIFF_CAP: false
+NUM_PINS: 3647
+PINS: VDD_AO.bmpin
+NUM_INSTANCE_TAPS: 3748
+INSTANCES: VDD_AO.bminst
+NUM_INSTANCES: 2198
+I_LOADS:
+NODE_MAP:
+RESISTOR_MAP:
+OUTPUT_WLT: drawn
+LAYOUT_SCALE_FACTOR: 1
+TEMPERATURE: 125
+BINARY_INST: true
+MICRON_UNITS: 2000

@@ -1,0 +1,11 @@
+* The organization, structure, and layout of this file are copyrights
+* and confidential and proprietary trade secrets of Cadence Design Systems,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc.
+Library Name             : macros_pll
+Library Major Version    : 4
+Application Name         : voltus
+Application Version      : Voltus Version: 22.10-p001_1 voltus_libGen Version 22.10-XP-2022-08-01.adrian (08/01/2022 14:53:57)
+Date Created             : 2026-Jul-15 16:37:49 (2026-Jul-15 07:37:49 GMT)
+Date Modified            : 2026-Jul-15 16:38:30 (2026-Jul-15 07:38:30 GMT)
+Custom Label             : 

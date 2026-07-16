@@ -1,0 +1,53 @@
+{
+    "num_nets": "2",
+    "net_info": [
+        {
+            "die": "",
+            "net": "VSS",
+            "power_or_ground": "ground"
+        },
+        {
+            "die": "",
+            "net": "VDD_AO",
+            "power_or_ground": "power"
+        }
+    ],
+    "reff_results": [
+        {
+            "analysis_mode": "Best",
+            "node_type": "Interface",
+            "min": "3.38987422",
+            "max": "33.9740181",
+            "size": "2430",
+            "die": "",
+            "net": "VDD_AO"
+        },
+        {
+            "analysis_mode": "Worst",
+            "node_type": "Interface",
+            "min": "3.38987422",
+            "max": "33.9740181",
+            "size": "2430",
+            "die": "",
+            "net": "VDD_AO"
+        },
+        {
+            "analysis_mode": "Best",
+            "node_type": "Interface",
+            "min": "2.80053997",
+            "max": "18.3523903",
+            "size": "2678",
+            "die": "",
+            "net": "VSS"
+        },
+        {
+            "analysis_mode": "Worst",
+            "node_type": "Interface",
+            "min": "2.80053997",
+            "max": "18.3523903",
+            "size": "2678",
+            "die": "",
+            "net": "VSS"
+        }
+    ]
+}
