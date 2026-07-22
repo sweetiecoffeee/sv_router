@@ -79,3 +79,4 @@ setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #005
 uiSetTool defineArea ps::measure_region
 set_power_rail_display -enable_result_browser 1
 set_power_rail_display -enable_result_browser 0
+exit

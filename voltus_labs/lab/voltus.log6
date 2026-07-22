@@ -2990,3 +2990,10 @@ Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem
 <CMD> uiSetTool defineArea ps::measure_region
 <CMD> set_power_rail_display -enable_result_browser 1
 <CMD> set_power_rail_display -enable_result_browser 0
+
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Thu Jul 16 17:06:42 2026
+  Total CPU time:     0:02:39
+  Total real time:    0:40:03
+  Peak memory (main): 3549.01MB
+
