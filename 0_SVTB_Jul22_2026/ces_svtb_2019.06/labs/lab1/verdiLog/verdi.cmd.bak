@@ -1,0 +1,755 @@
+simSetSimulator "-vcssv" -exec \
+           "/home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1/simv" \
+           -args
+debImport "-dbdir" \
+          "/home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1/simv.daidir"
+debLoadSimResult \
+           /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1/novas.fsdb
+wvCreateWindow
+verdiSetActWin -win $_nWave2
+verdiWindowResize -win $_Verdi_1 "510" "153" "900" "700"
+verdiWindowResize -win $_Verdi_1 "510" "153" "900" "700"
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+wvSetCursor -win $_nWave2 580.196016
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+verdiSetActWin -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/rtslicef"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvSetPosition -win $_nWave2 {("G1" 9)}
+wvSetPosition -win $_nWave2 {("G1" 9)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"G1" \
+{/router_test_top/top_io/busy_n\[15:0\]} \
+{/router_test_top/top_io/clock} \
+{/router_test_top/top_io/din\[15:0\]} \
+{/router_test_top/top_io/dout\[15:0\]} \
+{/router_test_top/top_io/frame_n\[15:0\]} \
+{/router_test_top/top_io/frameo_n\[15:0\]} \
+{/router_test_top/top_io/reset_n} \
+{/router_test_top/top_io/valid_n\[15:0\]} \
+{/router_test_top/top_io/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+}
+wvSelectSignal -win $_nWave2 {( "G1" 1 2 3 4 5 6 7 8 9 )} 
+wvSetPosition -win $_nWave2 {("G1" 9)}
+wvSetPosition -win $_nWave2 {("G1" 9)}
+wvSetPosition -win $_nWave2 {("G1" 9)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"G1" \
+{/router_test_top/top_io/busy_n\[15:0\]} \
+{/router_test_top/top_io/clock} \
+{/router_test_top/top_io/din\[15:0\]} \
+{/router_test_top/top_io/dout\[15:0\]} \
+{/router_test_top/top_io/frame_n\[15:0\]} \
+{/router_test_top/top_io/frameo_n\[15:0\]} \
+{/router_test_top/top_io/reset_n} \
+{/router_test_top/top_io/valid_n\[15:0\]} \
+{/router_test_top/top_io/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+}
+wvSelectSignal -win $_nWave2 {( "G1" 1 2 3 4 5 6 7 8 9 )} 
+wvSetPosition -win $_nWave2 {("G1" 9)}
+wvGetSignalClose -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvSelectGroup -win $_nWave2 {G2}
+wvSetPosition -win $_nWave2 {("G2" 0)}
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"G1" \
+{/router_test_top/top_io/busy_n\[15:0\]} \
+{/router_test_top/top_io/clock} \
+{/router_test_top/top_io/din\[15:0\]} \
+{/router_test_top/top_io/dout\[15:0\]} \
+{/router_test_top/top_io/frame_n\[15:0\]} \
+{/router_test_top/top_io/frameo_n\[15:0\]} \
+{/router_test_top/top_io/reset_n} \
+{/router_test_top/top_io/valid_n\[15:0\]} \
+{/router_test_top/top_io/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvSelectSignal -win $_nWave2 {( "G2" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"G1" \
+{/router_test_top/top_io/busy_n\[15:0\]} \
+{/router_test_top/top_io/clock} \
+{/router_test_top/top_io/din\[15:0\]} \
+{/router_test_top/top_io/dout\[15:0\]} \
+{/router_test_top/top_io/frame_n\[15:0\]} \
+{/router_test_top/top_io/frameo_n\[15:0\]} \
+{/router_test_top/top_io/reset_n} \
+{/router_test_top/top_io/valid_n\[15:0\]} \
+{/router_test_top/top_io/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvSelectSignal -win $_nWave2 {( "G2" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvGetSignalClose -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvScrollDown -win $_nWave2 0
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvSelectSignal -win $_nWave2 {( "G2" 2 )} 
+wvSelectSignal -win $_nWave2 {( "G2" 1 )} 
+wvSelectSignal -win $_nWave2 {( "G2" 3 )} 
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvSelectGroup -win $_nWave2 {G1}
+wvSelectGroup -win $_nWave2 {G1}
+wvSelectAll -win $_nWave2
+wvCut -win $_nWave2
+wvSetPosition -win $_nWave2 {("G2" 0)}
+wvSelectGroup -win $_nWave2 {G1}
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvSetPosition -win $_nWave2 {("G1" 8)}
+wvSetPosition -win $_nWave2 {("G1" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"G1" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvSelectSignal -win $_nWave2 {( "G1" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("G1" 8)}
+wvSetPosition -win $_nWave2 {("G1" 8)}
+wvSetPosition -win $_nWave2 {("G1" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"G1" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvSelectSignal -win $_nWave2 {( "G1" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("G1" 8)}
+wvGetSignalClose -win $_nWave2
+wvSelectSignal -win $_nWave2 {( "G1" 1 2 3 4 5 6 7 8 )} 
+wvSelectGroup -win $_nWave2 {G1}
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvSelectGroup -win $_nWave2 {G1}
+wvRenameGroup -win $_nWave2 {G1} {cb}
+wvSelectGroup -win $_nWave2 {G2}
+wvSetPosition -win $_nWave2 {("G2" 0)}
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/dut"
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+{/router_test_top/dut/busy_n\[15:0\]} \
+{/router_test_top/dut/din\[15:0\]} \
+{/router_test_top/dut/dout\[15:0\]} \
+{/router_test_top/dut/frame_n\[15:0\]} \
+{/router_test_top/dut/frameo_n\[15:0\]} \
+{/router_test_top/dut/reset_n} \
+{/router_test_top/dut/valid_n\[15:0\]} \
+{/router_test_top/dut/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvSelectSignal -win $_nWave2 {( "G2" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+{/router_test_top/dut/busy_n\[15:0\]} \
+{/router_test_top/dut/din\[15:0\]} \
+{/router_test_top/dut/dout\[15:0\]} \
+{/router_test_top/dut/frame_n\[15:0\]} \
+{/router_test_top/dut/frameo_n\[15:0\]} \
+{/router_test_top/dut/reset_n} \
+{/router_test_top/dut/valid_n\[15:0\]} \
+{/router_test_top/dut/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvSelectSignal -win $_nWave2 {( "G2" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("G2" 8)}
+wvGetSignalClose -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvSelectGroup -win $_nWave2 {G2}
+wvRenameGroup -win $_nWave2 {G2} {DUT}
+wvSetCursor -win $_nWave2 501.028433 -snap {("DUT" 1)}
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvSetCursor -win $_nWave2 1503.085299 -snap {("DUT" 6)}
+wvSelectGroup -win $_nWave2 {G3}
+wvSetPosition -win $_nWave2 {("G3" 0)}
+wvScrollDown -win $_nWave2 0
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/dut"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/dut"
+wvSetPosition -win $_nWave2 {("G3" 1)}
+wvSetPosition -win $_nWave2 {("G3" 1)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+{/router_test_top/dut/busy_n\[15:0\]} \
+{/router_test_top/dut/din\[15:0\]} \
+{/router_test_top/dut/dout\[15:0\]} \
+{/router_test_top/dut/frame_n\[15:0\]} \
+{/router_test_top/dut/frameo_n\[15:0\]} \
+{/router_test_top/dut/reset_n} \
+{/router_test_top/dut/valid_n\[15:0\]} \
+{/router_test_top/dut/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+{/router_test_top/dut/clock} \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "G3" 1 )} 
+wvSetPosition -win $_nWave2 {("G3" 1)}
+wvSetPosition -win $_nWave2 {("G3" 1)}
+wvSetPosition -win $_nWave2 {("G3" 1)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+{/router_test_top/dut/busy_n\[15:0\]} \
+{/router_test_top/dut/din\[15:0\]} \
+{/router_test_top/dut/dout\[15:0\]} \
+{/router_test_top/dut/frame_n\[15:0\]} \
+{/router_test_top/dut/frameo_n\[15:0\]} \
+{/router_test_top/dut/reset_n} \
+{/router_test_top/dut/valid_n\[15:0\]} \
+{/router_test_top/dut/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+{/router_test_top/dut/clock} \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "G3" 1 )} 
+wvSetPosition -win $_nWave2 {("G3" 1)}
+wvGetSignalClose -win $_nWave2
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvSelectGroup -win $_nWave2 {cb}
+wvSelectAll -win $_nWave2
+wvCut -win $_nWave2
+wvSetPosition -win $_nWave2 {("G3" 0)}
+wvSelectGroup -win $_nWave2 {cb}
+wvSetPosition -win $_nWave2 {("cb" 0)}
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/dut"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/dut"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/t"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/t/rtr_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/TB"
+wvGetSignalSetScope -win $_nWave2 "/rtslicef"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/TB"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvSetPosition -win $_nWave2 {("cb" 8)}
+wvSetPosition -win $_nWave2 {("cb" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "cb" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("cb" 8)}
+wvSetPosition -win $_nWave2 {("cb" 8)}
+wvSetPosition -win $_nWave2 {("cb" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "cb" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("cb" 8)}
+wvGetSignalClose -win $_nWave2
+wvSelectGroup -win $_nWave2 {DUT}
+wvSetPosition -win $_nWave2 {("DUT" 0)}
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/t"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/dut"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/dut"
+wvSelectGroup -win $_nWave2 {G4}
+wvSetPosition -win $_nWave2 {("G4" 0)}
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvSetPosition -win $_nWave2 {("DUT" 1)}
+wvSetPosition -win $_nWave2 {("DUT" 1)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+{/router_test_top/SystemClock} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "DUT" 1 )} 
+wvSetPosition -win $_nWave2 {("DUT" 1)}
+wvSelectGroup -win $_nWave2 {G3}
+wvSetPosition -win $_nWave2 {("G3" 0)}
+wvSetPosition -win $_nWave2 {("DUT" 2)}
+wvSetPosition -win $_nWave2 {("DUT" 2)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+{/router_test_top/SystemClock} \
+{/router_test_top/SystemClock} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "DUT" 2 )} 
+wvSetPosition -win $_nWave2 {("DUT" 2)}
+wvSetPosition -win $_nWave2 {("DUT" 2)}
+wvSetPosition -win $_nWave2 {("DUT" 2)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+{/router_test_top/SystemClock} \
+{/router_test_top/SystemClock} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "DUT" 2 )} 
+wvSetPosition -win $_nWave2 {("DUT" 2)}
+wvGetSignalClose -win $_nWave2
+wvSetPosition -win $_nWave2 {("G3" 0)}
+wvMoveSelected -win $_nWave2
+wvSetPosition -win $_nWave2 {("G3" 1)}
+wvSelectSignal -win $_nWave2 {( "DUT" 1 )} 
+wvCut -win $_nWave2
+wvSetPosition -win $_nWave2 {("G4" 0)}
+wvSetPosition -win $_nWave2 {("G3" 1)}
+wvSelectGroup -win $_nWave2 {DUT}
+wvSetPosition -win $_nWave2 {("DUT" 0)}
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/t"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/top_io/cb"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top"
+wvGetSignalSetScope -win $_nWave2 "/router_test_top/dut"
+wvSetPosition -win $_nWave2 {("DUT" 8)}
+wvSetPosition -win $_nWave2 {("DUT" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+{/router_test_top/dut/busy_n\[15:0\]} \
+{/router_test_top/dut/din\[15:0\]} \
+{/router_test_top/dut/dout\[15:0\]} \
+{/router_test_top/dut/frame_n\[15:0\]} \
+{/router_test_top/dut/frameo_n\[15:0\]} \
+{/router_test_top/dut/reset_n} \
+{/router_test_top/dut/valid_n\[15:0\]} \
+{/router_test_top/dut/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+{/router_test_top/SystemClock} \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "DUT" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("DUT" 8)}
+wvSetPosition -win $_nWave2 {("DUT" 8)}
+wvSetPosition -win $_nWave2 {("DUT" 8)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"cb" \
+{/router_test_top/top_io/cb/busy_n\[15:0\]} \
+{/router_test_top/top_io/cb/din\[15:0\]} \
+{/router_test_top/top_io/cb/dout\[15:0\]} \
+{/router_test_top/top_io/cb/frame_n\[15:0\]} \
+{/router_test_top/top_io/cb/frameo_n\[15:0\]} \
+{/router_test_top/top_io/cb/reset_n} \
+{/router_test_top/top_io/cb/valid_n\[15:0\]} \
+{/router_test_top/top_io/cb/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"DUT" \
+{/router_test_top/dut/busy_n\[15:0\]} \
+{/router_test_top/dut/din\[15:0\]} \
+{/router_test_top/dut/dout\[15:0\]} \
+{/router_test_top/dut/frame_n\[15:0\]} \
+{/router_test_top/dut/frameo_n\[15:0\]} \
+{/router_test_top/dut/reset_n} \
+{/router_test_top/dut/valid_n\[15:0\]} \
+{/router_test_top/dut/valido_n\[15:0\]} \
+}
+wvAddSignal -win $_nWave2 -group {"G3" \
+{/router_test_top/SystemClock} \
+}
+wvAddSignal -win $_nWave2 -group {"G4" \
+}
+wvSelectSignal -win $_nWave2 {( "DUT" 1 2 3 4 5 6 7 8 )} 
+wvSetPosition -win $_nWave2 {("DUT" 8)}
+wvGetSignalClose -win $_nWave2
+wvSetCursor -win $_nWave2 3006.170599 -snap {("G4" 0)}
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvSetCursor -win $_nWave2 1038.717483 -snap {("DUT" 3)}
+wvSelectSignal -win $_nWave2 {( "DUT" 3 )} 
+wvSelectSignal -win $_nWave2 {( "cb" 3 )} 
+wvSelectSignal -win $_nWave2 {( "DUT" 3 )} 
+wvSetCursor -win $_nWave2 18.330309 -snap {("G4" 0)}
+wvSetCursor -win $_nWave2 30.550514 -snap {("G3" 1)}
+wvSetCursor -win $_nWave2 30.550514 -snap {("G3" 1)}
+wvSetCursor -win $_nWave2 30.550514 -snap {("G3" 1)}
+wvSetCursor -win $_nWave2 574.349667 -snap {("G3" 1)}
+wvSearchPrev -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSelectSignal -win $_nWave2 {( "G3" 1 )} 
+wvSearchNext -win $_nWave2
+wvSearchPrev -win $_nWave2
+wvSearchPrev -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchPrev -win $_nWave2
+wvSearchPrev -win $_nWave2
+wvSearchPrev -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchNext -win $_nWave2
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvSetCursor -win $_nWave2 1472.576656 -snap {("DUT" 6)}
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvSetCursor -win $_nWave2 1495.152321 -snap {("G3" 1)}
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvZoomIn -win $_nWave2
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvSetCursor -win $_nWave2 1507.739938 -snap {("DUT" 6)}
+wvSetCursor -win $_nWave2 1498.452012 -snap {("DUT" 6)}
+wvSetCursor -win $_nWave2 1482.972136 -snap {("DUT" 6)}
+wvSetCursor -win $_nWave2 1479.876161 -snap {("DUT" 6)}
+wvSetCursor -win $_nWave2 1489.164087 -snap {("DUT" 7)}
+wvSetCursor -win $_nWave2 1492.260062 -snap {("DUT" 7)}
+wvSetCursor -win $_nWave2 1492.260062 -snap {("G3" 1)}
+wvSearchPrev -win $_nWave2
+wvSearchPrev -win $_nWave2
+wvSearchPrev -win $_nWave2
+wvSearchNext -win $_nWave2
+wvSearchPrev -win $_nWave2
+wvSearchNext -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvSetCursor -win $_nWave2 1500.312449 -snap {("G3" 1)}
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvSetCursor -win $_nWave2 479.876161 -snap {("G3" 1)}
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvSetCursor -win $_nWave2 509.287926 -snap {("DUT" 4)}
+wvSetCursor -win $_nWave2 500.000000 -snap {("G3" 1)}
+wvSetCursor -win $_nWave2 1497.077237 -snap {("G3" 1)}
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+debExit

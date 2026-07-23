@@ -1,0 +1,97 @@
+@verdi rc file Version 1.0
+[General]
+saveDB = TRUE
+relativePath = FALSE
+saveSingleView = FALSE
+saveNWaveWinId = 
+VerdiVersion = Verdi_W-2024.09-SP2
+[KeyNote]
+Line1 = Automatic Backup 0
+Line2 = Save Open Database Information: Yes
+Line3 = Path Option: Absolute Paths
+Line4 = Windows Option: All Windows
+[OneSearch]
+isExisted = TRUE
+[TestBench]
+ConstrViewShow = 0
+InherViewShow = 0
+FSDBMsgShow = 0
+AnnotationShow = 0
+Console = FALSE
+powerDumped = 0
+[fusa]
+fdb_server = 
+fdb_proj = 
+fdb_campaign = 
+fdb_tool = 
+[hb]
+postSimFile = /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1/novas.fsdb
+syncTime = 150
+viewport = 0 27 1920 1016 0 0 426 1918
+activeNode = "router_test_top.t.reset"
+activeScope = "router_test_top.t.reset"
+activeFile = "test.sv"
+interactiveMode = False
+viewType = Source
+simulatorMode = False
+sourceBeginLine = 9
+baMode = False
+srcLineNum = True
+AutoWrap = True
+IdentifyFalseLogic = False
+syncSignal = False
+traceMode = Hierarchical
+showTraceInSchema = True
+paMode = False
+funcMode = False
+powerAwareAnnot = True
+safetyAwareAnnot = True
+amsAnnot = True
+DnDtraceCrossHierOnly = True
+leadingZero = False
+signalPane = False
+SourceVerticalScrollLines = 5
+Scope1 = "router_test_top.t.reset"
+Scope2 = "router_test_top"
+multipleSelection = 1 22 1 0 0
+sdfCheckUndef = FALSE
+simFlow = FALSE
+[hb.design]
+importCmd = "-dbdir" "/home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1/simv.daidir" 
+invokeDir = /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1
+[hb.sourceTab.1]
+scope = router_test_top.t.reset
+File = /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1/test.sv
+Line = 10
+[nMemoryManager]
+WaveformFile = /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1/novas.fsdb
+UserActionNum = 0
+nMemWindowNum = 0
+[wave.0]
+viewPort = 0 25 1920 767 190 103
+primaryWindow = TRUE
+SessionFile = /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab1/verdiLog/novas_autosave.ses.wave.0
+displayGrid = FALSE
+hierarchicalName = FALSE
+waveformToolTip = FALSE
+snap = TRUE
+displayLeadingZeros = FALSE
+displayGridLine = FALSE
+fixDelta = FALSE
+displayCursorMarker = FALSE
+autoUpdate = FALSE
+highlightGlitchs = FALSE
+waveformSyncCursorMarker = FALSE
+waveformSyncHorizontalRange = FALSE
+waveformSyncVerticalscroll = FALSE
+displayErrors = TRUE
+displayMsgSymbols = TRUE
+showMsgDescriptions = TRUE
+autoFit = FALSE
+displayDeltaY = FALSE
+centerCursor = FALSE
+fsaRegMask = TRUE
+fsaCoreMask = TRUE
+fsaSfsmMask = TRUE
+fsaEcrMask = TRUE
+tPropMask = TRUE

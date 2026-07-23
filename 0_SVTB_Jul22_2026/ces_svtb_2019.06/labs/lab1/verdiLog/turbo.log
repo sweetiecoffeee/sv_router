@@ -1,0 +1,3 @@
+Command Line: /tools/synopsys/Verdi/W-2024.09-SP2/platform/LINUXAMD64/bin/Novas -ssf novas.fsdb
+uname(Linux train15 4.18.0-553.el8_10.x86_64 #1 SMP Fri May 24 13:05:10 UTC 2024 x86_64)
+au time 715.976306 7.330090 1.247096 delta 323796992 323796992 total 1343635456 1343635456
