@@ -1,0 +1,5 @@
+../../rtl/bad/router.v
+./router_io.sv
+./router_test_top.sv
+./test.sv
+Packet.sv

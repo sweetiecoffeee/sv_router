@@ -12,7 +12,7 @@ program automatic test(router_io.TB rtr_io);
     //Send 2000 packets
 
     //ToDo Caution!! Do only in Task 6
-    run_for_n_packets = 21;
+    run_for_n_packets = 2000;
     reset();
     repeat(run_for_n_packets) begin
     	gen();
@@ -41,8 +41,8 @@ program automatic test(router_io.TB rtr_io);
     //Randomly generate sa and da
 
     //ToDo Caution!! Do only in Task 6
-    sa = 3;
-    da = 7;
+    sa = $urandom;
+    da = $urandom;
     payload.delete(); //clear previous data
     repeat($urandom_range(4,2))
       payload.push_back($urandom);
@@ -94,8 +94,9 @@ program automatic test(router_io.TB rtr_io);
   task get_payload();
 	pkt2cmp_payload.delete();
 	
+	//fork begin, end join are just enclosing. separate for naming.
 	fork
-	begin:	wd_timer_fork
+       	begin:	wd_timer_fork
 		fork:		frameo_wd_timer
 		begin
 			wait (rtr_io.cb.frameo_n[da] !==1'b0);
@@ -111,62 +112,51 @@ program automatic test(router_io.TB rtr_io);
 	end:	wd_timer_fork
 	join
 
-	
+	forever begin
+		logic[7:0] datum;
+		for (int i=0; i<8; i=i) begin
+			if(!rtr_io.cb.valido_n[da])
+				datum[i++] = rtr_io.cb.dout[da];
+			if(rtr_io.cb.frameo_n[da])
+				if(i==8) begin
+					pkt2cmp_payload.push_back(datum);
+					return;		//finish task
+				end
+				else begin
+					$display("\n%m\n[ERROR]%t Payload is not byte aligned!\n", $realtime);
+					$finish;
+				end
+			@rtr_io.cb;
+		end
+		pkt2cmp_payload.push_back(datum);
+	end
   endtask: get_payload
-    //Continuing in get_payload() sample output of the router:
-    //Loop until end of frame is detected.
-    //Within the loop, assemble a byte of data at a time(8 clocks)
-    //Store each byte in pkt2cmp_payload[$]
 
-    //ToDo
+  function bit compare(ref string message);
+	  if(payload.size() != pkt2cmp_payload.size()) begin
+		  message = "[ERROR] Size mismatch : payload, pkt2cmp_payload";
+		  message = {message, $sformatf("payload.size() = %0d, pkt2cmp_payload.size() = %0d\n", payload.size(), pkt2cmp_payload.size())};
+		  return 0;
+	  end
+	  if(payload == pkt2cmp_payload) begin
+		  message = "[SUCCESS] Data match : payload, pkt2cmp_payload";
+		  return 1;
+	  end else begin
+		  message = "[ERROR] Data mismatch : payload, pkt2cmp_payload";
+		  message = {message, $sformatf("payload.size() = %0d, pkt2cmp_payload.size() = %0d\n", payload.size(), pkt2cmp_payload.size())};
+		  return 0;
+	  end
+  endfunction: compare
 
-          //Lab 3 - Task 3, Step 7
-          //
-          //If payload is not byte aligned, print message and end simulation
+  function void check();
+	  string message;
+	  static int pkts_checked = 0;
 
-          //ToDo
-
-  //Lab 3 - Task 4, Step 1
-  //
-  //Create function compare() which returns single bit
-  //and has pass-by-reference string argument
-
-  //ToDo
-
-    //Lab 3 - Task 4, Step 2
-    //
-    //In compare() compare data payload[$] with pkt2cmp_payload[$]
-    //If sizes do not match
-    //   set string argument with description of error
-    //   terminate subroutine by returning a 0
-    //If data matches (you can directly compare arrays using ==)
-    //   set string argument with description of success
-    //   terminate subroutine successfully by returning a 1
-    //If data does not match
-    //   set string argument with description of error
-    //   terminate subroutine by returning a 0
-
-    //ToDo
-
-  //Lab 3 - Task 4, Step 3
-  //
-  //Create function called check()
-
-  //ToDo
-
-    //Lab 3 - Task 4, Step 4
-    //
-    //In check() declare a string variable message
-    //keep a count of packets checked with variable pkts_checked
-
-    //ToDo
-
-    //Lab 3 - Task 4, Step 4
-    //
-    //In check() call compare() to check the packet received
-    //If error detected print error message and end simulation
-    //If successful print message indicating number of packets checked
-
-    //ToDo
+	  if(compare(message)) $display("[NOTE]%t Packet #%0d %s", $realtime, pkts_checked++, message);
+	  else begin
+		  $display("\n%m\n[ERROR]%t Packet #%0d %s\n", $realtime, pkts_checked, message);
+		  $finish;
+	  end
+  endfunction: check
 
 endprogram: test

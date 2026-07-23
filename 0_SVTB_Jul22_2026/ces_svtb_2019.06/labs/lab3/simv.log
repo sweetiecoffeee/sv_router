@@ -1,0 +1,62 @@
+Command: /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab3/./simv -l simv.log +ntb_random_seed=1
+Chronologic VCS simulator copyright 1991-2024
+Contains Synopsys proprietary information.
+Compiler version W-2024.09-SP2; Runtime version W-2024.09-SP2;  Jul 23 13:26 2026
+*Verdi* Loading libsscore_vcs202409.so
+FSDB Dumper for VCS, Release Verdi_W-2024.09-SP2, Linux, 03/03/2025
+(C) 1996 - 2025 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'novas.fsdb'
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : End of traversing.
+VCD+ Writer W-2024.09-SP2 Copyright (c) 1991-2024 by Synopsys Inc.
+[NOTE]  5150.0ns Packet #0 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]  9450.0ns Packet #1 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 13750.0ns Packet #2 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 16450.0ns Packet #3 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 19150.0ns Packet #4 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 21850.0ns Packet #5 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 25350.0ns Packet #6 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 29650.0ns Packet #7 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 33950.0ns Packet #8 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 37450.0ns Packet #9 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 40950.0ns Packet #10 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 43650.0ns Packet #11 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 46350.0ns Packet #12 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 49050.0ns Packet #13 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 53350.0ns Packet #14 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 56050.0ns Packet #15 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 60350.0ns Packet #16 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 63850.0ns Packet #17 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 67350.0ns Packet #18 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 71650.0ns Packet #19 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 75950.0ns Packet #20 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 80250.0ns Packet #21 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 84550.0ns Packet #22 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 88050.0ns Packet #23 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 91550.0ns Packet #24 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 95850.0ns Packet #25 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE] 98550.0ns Packet #26 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]101250.0ns Packet #27 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]103950.0ns Packet #28 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]108250.0ns Packet #29 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]111750.0ns Packet #30 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]114450.0ns Packet #31 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]117150.0ns Packet #32 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]120650.0ns Packet #33 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]124150.0ns Packet #34 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]126850.0ns Packet #35 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]131150.0ns Packet #36 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]134650.0ns Packet #37 [SUCCESS] Data match : payload, pkt2cmp_payload
+[NOTE]137350.0ns Packet #38 [SUCCESS] Data match : payload, pkt2cmp_payload
+
+router_test_top.t.check
+[ERROR]141650.0ns Packet #39 [ERROR] Data mismatch : payload, pkt2cmp_payloadpayload.size() = 4, pkt2cmp_payload.size() = 4
+
+
+$finish called from file "./test.sv", line 158.
+$finish at simulation time 141650.0ns
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 141650000 ps
+CPU Time:      0.180 seconds;       Data structure size:   0.0Mb
+Thu Jul 23 13:26:34 2026
