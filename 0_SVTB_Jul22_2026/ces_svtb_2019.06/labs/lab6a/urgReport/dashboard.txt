@@ -1,0 +1,35 @@
+Dashboard
+
+Date: Fri Jul 24 15:45:59 2026
+
+User: idec
+
+Version: W-2024.09-SP2
+Command line: urg -dir simv.vdb -format text 
+
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   TOGGLE FSM    GROUP  
+ 95.72  94.27  92.89 --     100.00 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   TOGGLE FSM    NAME            
+ 98.66 100.00  97.32 --     router_test_top 
+  0.00   0.00   0.00 --     rtslicef        
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   TOGGLE FSM    
+ 71.62  59.32  83.92 --     
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary 
+SCORE  WEIGHT 
+100.00 1      
+

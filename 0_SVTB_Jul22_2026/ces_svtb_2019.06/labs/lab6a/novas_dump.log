@@ -1,0 +1,253 @@
+#######################################################################################
+# log primitive debug message of FSDB dumping                                         #
+# This is for R&D to analyze when there are issues happening when FSDB dump           #
+#######################################################################################
+ANF: vcsd_get_serial_mode_status('./simv: undefined symbol: vcsd_get_serial_mode_status')
+ANF: vcsd_enable_sva_success_callback('./simv: undefined symbol: vcsd_enable_sva_success_callback')
+ANF: vcsd_disable_sva_success_callback('./simv: undefined symbol: vcsd_disable_sva_success_callback')
+ANF: vcsd_get_power_scope_name('./simv: undefined symbol: vcsd_get_power_scope_name')
+ANF: vcsd_dump_var_vpdg('./simv: undefined symbol: vcsd_dump_var_vpdg')
+ANF: vcsd_begin_no_value_var_info('./simv: undefined symbol: vcsd_begin_no_value_var_info')
+ANF: vcsd_end_no_value_var_info('./simv: undefined symbol: vcsd_end_no_value_var_info')
+ANF: vcsd_remove_xprop_merge_mode_callback('./simv: undefined symbol: vcsd_remove_xprop_merge_mode_callback')
+ANF: vhpi_get_cb_info('./simv: undefined symbol: vhpi_get_cb_info')
+ANF: vhpi_free_handle('./simv: undefined symbol: vhpi_free_handle')
+ANF: vhpi_fetch_vcsd_handle('./simv: undefined symbol: vhpi_fetch_vcsd_handle')
+ANF: vhpi_fetch_vpi_handle('./simv: undefined symbol: vhpi_fetch_vpi_handle')
+ANF: vhpi_has_verilog_parent('./simv: undefined symbol: vhpi_has_verilog_parent')
+ANF: vhpi_is_verilog_scope('./simv: undefined symbol: vhpi_is_verilog_scope')
+ANF: scsd_xprop_is_enabled('./simv: undefined symbol: scsd_xprop_is_enabled')
+ANF: scsd_xprop_sig_is_promoted('./simv: undefined symbol: scsd_xprop_sig_is_promoted')
+ANF: scsd_xprop_int_xvalue('./simv: undefined symbol: scsd_xprop_int_xvalue')
+ANF: scsd_xprop_bool_xvalue('./simv: undefined symbol: scsd_xprop_bool_xvalue')
+ANF: scsd_xprop_enum_xvalue('./simv: undefined symbol: scsd_xprop_enum_xvalue')
+ANF: scsd_xprop_register_merge_mode_cb('./simv: undefined symbol: scsd_xprop_register_merge_mode_cb')
+ANF: scsd_xprop_delete_merge_mode_cb('./simv: undefined symbol: scsd_xprop_delete_merge_mode_cb')
+ANF: scsd_xprop_get_merge_mode('./simv: undefined symbol: scsd_xprop_get_merge_mode')
+ANF: scsd_thread_get_info('./simv: undefined symbol: scsd_thread_get_info')
+ANF: scsd_thread_vc_init('./simv: undefined symbol: scsd_thread_vc_init')
+ANF: scsd_master_set_delta_sync_cbk('./simv: undefined symbol: scsd_master_set_delta_sync_cbk')
+ANF: scsd_fgp_get_fsdb_cores('./simv: undefined symbol: scsd_fgp_get_fsdb_cores')
+ANF: scsd_fgp_get_is_cpu_affinity_disabled('./simv: undefined symbol: scsd_fgp_get_is_cpu_affinity_disabled')
+ANF: vhdi_dt_get_type('./simv: undefined symbol: vhdi_dt_get_type')
+ANF: vhdi_dt_get_key('./simv: undefined symbol: vhdi_dt_get_key')
+ANF: vhdi_dt_get_vhdl_enum_info('./simv: undefined symbol: vhdi_dt_get_vhdl_enum_info')
+ANF: vhdi_dt_get_vhdl_physical_info('./simv: undefined symbol: vhdi_dt_get_vhdl_physical_info')
+ANF: vhdi_dt_get_vhdl_array_info('./simv: undefined symbol: vhdi_dt_get_vhdl_array_info')
+ANF: vhdi_dt_get_vhdl_record_info('./simv: undefined symbol: vhdi_dt_get_vhdl_record_info')
+ANF: vhdi_dt_get_vhdl_integer_range_info('./simv: undefined symbol: vhdi_dt_get_vhdl_integer_range_info')
+ANF: vhdi_def_traverse_module('./simv: undefined symbol: vhdi_def_traverse_module')
+ANF: vhdi_def_traverse_scope('./simv: undefined symbol: vhdi_def_traverse_scope')
+ANF: vhdi_def_traverse_variable('./simv: undefined symbol: vhdi_def_traverse_variable')
+ANF: vhdi_def_get_module_id_by_vhpi('./simv: undefined symbol: vhdi_def_get_module_id_by_vhpi')
+ANF: vhdi_def_get_handle_by_module_id('./simv: undefined symbol: vhdi_def_get_handle_by_module_id')
+ANF: vhdi_def_get_variable_info_by_vhpi('./simv: undefined symbol: vhdi_def_get_variable_info_by_vhpi')
+ANF: vhdi_def_free('./simv: undefined symbol: vhdi_def_free')
+ANF: vhdi_ist_traverse_scope('./simv: undefined symbol: vhdi_ist_traverse_scope')
+ANF: vhdi_ist_traverse_variable('./simv: undefined symbol: vhdi_ist_traverse_variable')
+ANF: vhdi_ist_convert_by_vhpi('./simv: undefined symbol: vhdi_ist_convert_by_vhpi')
+ANF: vhdi_ist_clone('./simv: undefined symbol: vhdi_ist_clone')
+ANF: vhdi_ist_free('./simv: undefined symbol: vhdi_ist_free')
+ANF: vhdi_ist_hash_key('./simv: undefined symbol: vhdi_ist_hash_key')
+ANF: vhdi_ist_compare('./simv: undefined symbol: vhdi_ist_compare')
+ANF: vhdi_ist_get_value_addr('./simv: undefined symbol: vhdi_ist_get_value_addr')
+ANF: vhdi_set_scsd_callback('./simv: undefined symbol: vhdi_set_scsd_callback')
+ANF: vhdi_cbk_set_force_callback('./simv: undefined symbol: vhdi_cbk_set_force_callback')
+ANF: vhdi_trigger_init_force('./simv: undefined symbol: vhdi_trigger_init_force')
+ANF: vhdi_ist_check_scsd_callback('./simv: undefined symbol: vhdi_ist_check_scsd_callback')
+ANF: vhdi_ist_add_scsd_callback('./simv: undefined symbol: vhdi_ist_add_scsd_callback')
+ANF: vhdi_ist_remove_scsd_callback('./simv: undefined symbol: vhdi_ist_remove_scsd_callback')
+ANF: vhdi_ist_get_scsd_user_data('./simv: undefined symbol: vhdi_ist_get_scsd_user_data')
+ANF: vhdi_add_time_change_callback('./simv: undefined symbol: vhdi_add_time_change_callback')
+ANF: vhdi_get_real_value_by_value_addr('./simv: undefined symbol: vhdi_get_real_value_by_value_addr')
+ANF: vhdi_get_64_value_by_value_addr('./simv: undefined symbol: vhdi_get_64_value_by_value_addr')
+ANF: vhdi_xprop_inst_is_promoted('./simv: undefined symbol: vhdi_xprop_inst_is_promoted')
+ANF: vdi_ist_convert_by_vhdi('./simv: undefined symbol: vdi_ist_convert_by_vhdi')
+ANF: vhdi_ist_get_module_id('./simv: undefined symbol: vhdi_ist_get_module_id')
+ANF: vhdi_refine_foreign_scope_type('./simv: undefined symbol: vhdi_refine_foreign_scope_type')
+ANF: vhdi_flush_callback('./simv: undefined symbol: vhdi_flush_callback')
+ANF: vhdi_set_orig_name('./simv: undefined symbol: vhdi_set_orig_name')
+ANF: vhdi_set_dump_pt('./simv: undefined symbol: vhdi_set_dump_pt')
+ANF: vhdi_set_int_subtype('./simv: undefined symbol: vhdi_set_int_subtype')
+ANF: vhdi_set_fixed_point('./simv: undefined symbol: vhdi_set_fixed_point')
+ANF: vhdi_get_fsdb_option('./simv: undefined symbol: vhdi_get_fsdb_option')
+ANF: vhdi_fgp_get_mode('./simv: undefined symbol: vhdi_fgp_get_mode')
+ANF: vhdi_node_register_composite_var('./simv: undefined symbol: vhdi_node_register_composite_var')
+ANF: vhdi_node_analysis('./simv: undefined symbol: vhdi_node_analysis')
+ANF: vhdi_node_id('./simv: undefined symbol: vhdi_node_id')
+ANF: vhdi_node_ist_check_scsd_callback('./simv: undefined symbol: vhdi_node_ist_check_scsd_callback')
+ANF: vhdi_node_ist_add_scsd_callback('./simv: undefined symbol: vhdi_node_ist_add_scsd_callback')
+ANF: vhdi_node_ist_get_value_addr('./simv: undefined symbol: vhdi_node_ist_get_value_addr')
+ANF: vhdi_enc_def_traverse_module('./simv: undefined symbol: vhdi_enc_def_traverse_module')
+ANF: vhdi_enc_def_traverse_scope('./simv: undefined symbol: vhdi_enc_def_traverse_scope')
+ANF: vhdi_enc_def_traverse_variable('./simv: undefined symbol: vhdi_enc_def_traverse_variable')
+ANF: vhdi_enc_ist_traverse_scope('./simv: undefined symbol: vhdi_enc_ist_traverse_scope')
+ANF: vhdi_enc_ist_traverse_variable('./simv: undefined symbol: vhdi_enc_ist_traverse_variable')
+ANF: vhdi_enc_ist_get_module_id('./simv: undefined symbol: vhdi_enc_ist_get_module_id')
+ANF: vhdi_enc_def_get_handle_by_module_id('./simv: undefined symbol: vhdi_enc_def_get_handle_by_module_id')
+VCS compile option:
+ option[0]: ./simv
+ option[1]: -l
+ option[2]: simv.log
+ option[3]: +ntb_random_seed=1
+ option[4]: -cm
+ option[5]: line+fsm+tgl
+ option[6]: /tools/synopsys/VCS/W-2024.09-SP2/linux/bin/vcs1
+ option[7]: -Mcc=gcc
+ option[8]: -Mcplusplus=g++
+ option[9]: -Masflags=--32
+ option[10]: -Mcfl= -pipe -m32 -O -I/tools/synopsys/VCS/W-2024.09-SP2/include 
+ option[11]: -Mxllcflags=
+ option[12]: -Mxcflags= -pipe -m32 -I/tools/synopsys/VCS/W-2024.09-SP2/include
+ option[13]: -Mldflags= -m32 -m32 -rdynamic 
+ option[14]: -Mout=simv
+ option[15]: -Mamsrun=
+ option[16]: -Mvcsaceobjs=
+ option[17]: -Mobjects= /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/libvirsim.so /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/liberrorinf.so /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/libsnpsmalloc.so /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/libvfs.so 
+ option[18]: -Mexternalobj=
+ option[19]: -Msaverestoreobj=/tools/synopsys/VCS/W-2024.09-SP2/linux/lib/vcs_save_restore_new.o
+ option[20]: -Mcrt0=
+ option[21]: -Mcrtn=
+ option[22]: -Mcsrc=
+ option[23]: -Msyslibs=/tools/synopsys/Verdi/W-2024.09-SP2//share/PLI/VCS/LINUX/pli.a /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/ctype-stubs_32.a -ldl 
+ option[24]: -l
+ option[25]: vcs.log
+ option[26]: -kdb
+ option[27]: -Xufe=2steps
+ option[28]: -kdb=common_elab
+ option[29]: -Xufe=2steps
+ option[30]: -debug_access+all
+ option[31]: +vpi
+ option[32]: +vcsd1
+ option[33]: +itf+/tools/synopsys/VCS/W-2024.09-SP2/linux/lib/vcsdp_lite.tab
+ option[34]: -cm
+ option[35]: line+fsm+tgl
+ option[36]: -timescale=1ns/100ps
+ option[37]: +vcs+vcdpluson
+ option[38]: -lca
+ option[39]: -kdb=common_elab
+ option[40]: -Xufe=2steps
+ option[41]: -kdb=common_elab
+ option[42]: -Xufe=2steps
+ option[43]: -picarchive
+ option[44]: -P
+ option[45]: /tools/synopsys/Verdi/W-2024.09-SP2//share/PLI/VCS/LINUX/verdi.tab
+ option[46]: -fsdb
+ option[47]: -sverilog
+ option[48]: -gen_obj
+ option[49]: ./router_test_top.sv
+ option[50]: ./router_io.sv
+ option[51]: ./test.sv
+ option[52]: ../../rtl/router.v
+ option[53]: -load
+ option[54]: /tools/synopsys/Verdi/W-2024.09-SP2//share/PLI/VCS/LINUX/libnovas.so:FSDBDumpCmd
+ option[55]: timescale=1ns/100ps
+Chronologic Simulation VCS Release W-2024.09-SP2
+Linux 4.18.0-553.el8_10.x86_64 #1 SMP Fri May 24 13:05:10 UTC 2024 x86_64
+CPU cores: 20
+Limit information:
+======================================
+cputime		unlimited
+filesize		unlimited
+datasize		unlimited
+stacksize		8193 kbytes
+coredumpsize		0 kbytes
+memoryuse		unlimited
+vmemoryuse		unlimited
+descriptors		1024
+memorylocked		64 kbytes
+maxproc		126383
+======================================
+(Special)Runtime environment variables:
+
+Cannot get runtime environment variables: environ is NULL
+Runtime command line arguments:
+argv[0]=./simv
+argv[1]=-l
+argv[2]=simv.log
+argv[3]=+ntb_random_seed=1
+argv[4]=-cm
+argv[5]=line+fsm+tgl
+170 profile - 100
+          CPU/Mem usage: 0.050 sys,  0.150 user,  310.88M mem
+171 Elapsed time:    0:00:00    Fri Jul 24 15:45:59 2026
+172 User CPU time used: 0 seconds
+173 System CPU time used: 0 seconds
+174 pliAppInit
+175 FSDB_GATE is set.
+176 FSDB_RTL is set.
+177 FSDB_DYNAMIC_ALIAS is disabled in 32-bit platform.
+178 FSDB_PACKED_MODE is enabled.
+179 FSDB_GATE_PACKED is enabled.
+180 [SC]Init: MemoryConsumed=0.00MB ElapsedTime=0hour 0min. 0sec.
+181 FSDB_ALIAS_ARRAY_ELEM is set to 4294967295.
+182 Enable Parallel Dumping.
+183 pliAppMiscSet: New Sim Round
+184 pliEntryInit
+185 LIBSSCORE=found /tools/synopsys/Verdi/W-2024.09-SP2//share/PLI/lib/LINUX/libsscore_vcs202409.so through $NOVAS_HOME setting.
+186 FSDB Dumper for VCS, Release Verdi_W-2024.09-SP2, Linux, 03/03/2025
+187 (C) 1996 - 2025 by Synopsys, Inc.
+188 DVDI_is_vir_unload_enabled is enable
+189 FSDB_VCS_ENABLE_VC_TIME_CB is enable
+190 spi_vcs_vd_vlog_vc_enable_vector_strength is skipped since VCS is not support.
+191 sps_call_fsdbDumpvars_vd_main at 0 : ./router_test_top.sv(27)
+192 *Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+193 *Verdi* : Create FSDB file 'novas.fsdb'
+194 [spi_vcs_vd_ppi_create_root]: no upf option
+195 compile option from '/home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab6a/simv.daidir/vcs_rebuild'.
+196   "vcs '-l' 'vcs.log' '-sverilog' '-kdb' '-debug_access+all' '-cm' 'line+fsm+tgl' '-timescale=1ns/100ps' './router_test_top.sv' './router_io.sv' './test.sv' '../../rtl/router.v' '+vcs+vcdpluson' '-lca' 2>&1"
+197 *Verdi* : Begin traversing the scopes, layer (0).
+198 *Verdi* : End of traversing.
+199 pliAppHDL_DumpVarComplete traverse var: profile - 
+          CPU/Mem usage: 0.060 sys,  0.150 user,  404.74M mem
+                   incr: 0.000 sys,  0.000 user,  7.67M mem
+                   accu: 0.000 sys,  0.000 user,  7.67M mem
+              accu incr: 0.000 sys,  0.000 user,  7.67M mem
+
+          Count usage: 478 var,  382 idcode,  242 callback
+                 incr: 478 var,  382 idcode,  242 callback
+                 accu: 478 var,  382 idcode,  242 callback
+            accu incr: 478 var,  382 idcode,  242 callback
+200 Elapsed time:    0:00:00    Fri Jul 24 15:45:59 2026
+201 User CPU time used: 0 seconds
+202 System CPU time used: 0 seconds
+203 pliAppHDL_DumpVarComplete: profile - 
+          CPU/Mem usage: 0.060 sys,  0.150 user,  405.79M mem
+                   incr: 0.000 sys,  0.000 user,  1.05M mem
+                   accu: 0.000 sys,  0.000 user,  8.72M mem
+              accu incr: 0.000 sys,  0.000 user,  1.05M mem
+
+          Count usage: 478 var,  382 idcode,  242 callback
+                 incr: 0 var,  0 idcode,  0 callback
+                 accu: 478 var,  382 idcode,  242 callback
+            accu incr: 0 var,  0 idcode,  0 callback
+204 Elapsed time:    0:00:00    Fri Jul 24 15:45:59 2026
+205 User CPU time used: 0 seconds
+206 System CPU time used: 0 seconds
+207 End of simulation at 4612500
+208 Memory usage: 434.094 M
+209 Maximum resident set size: 228 MB
+210 Hard page faults: 0
+211 Soft page faults: 63109
+212 Elapsed time:    0:00:00    Fri Jul 24 15:45:59 2026
+213 User CPU time used: 0 seconds
+214 System CPU time used: 0 seconds
+215 Begin FSDB profile info:
+216 FSDB Writer : bc1(54159) bcn(106290) mtf/stf(0/0)
+FSDB Writer elapsed time : flush(0.013751) io wait(0.000000) theadpool wait(0.000000)
+FSDB Writer cpu time : MT Compression : 0
+217 End FSDB profile info
+218 FSDB closed. Name: novas.fsdb Size: 661425247001
+219 Parallel profile     - ProducerThread:1 ConsumerThread:1 Buffer:64MB
+220                      - BlockUsed:1 Acquire:0 BufferUsed:1883848
+221                      - Flush:2 Expand:0 ProducerWait:0 ConsumerWait:0
+222                      - MainProducerTime:0.364507419 TotalConsumerTime:0.000000000
+223                      - ElapsedTime:0.187312000
+224 Producer   0 profile - BlockUsed:2 Acquire:0 BufferUsed:1883848
+225 Consumer   0 profile - Affinity:-1 CPUTime:0.000000000 LifeTime:0.000000000 (-nan%)
+226                      - BlockUsed:2 Acquire:0 BufferUsed:1883848
+227 SimExit
+228 Elapsed time:    0:00:00    Fri Jul 24 15:45:59 2026
+229 User CPU time used: 0 seconds
+230 System CPU time used: 0 seconds
+231 Sim process exit

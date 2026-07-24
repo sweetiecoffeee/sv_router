@@ -1,7 +1,7 @@
 Command: vcs -l vcs.log -sverilog -kdb -debug_access+all ./router_test_top.sv ./router_io.sv \
 ./test.sv ../../rtl/bad/router.v +vcs+vcdpluson -lca
                          Chronologic VCS (TM)
-          Version W-2024.09-SP2 -- Thu Jul 23 16:58:52 2026
+          Version W-2024.09-SP2 -- Fri Jul 24 09:49:33 2026
 
                     Copyright (c) 1991 - 2025 Synopsys, Inc.
    This software and the associated documentation are proprietary to Synopsys,
@@ -52,7 +52,7 @@ rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
 if [ -x ../simv ]; then chmod a-x ../simv; fi
 g++  -o ../simv      -m32 -m32 -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir \
 -Wl,-rpath=/tools/synopsys/VCS/W-2024.09-SP2/linux/lib -L/tools/synopsys/VCS/W-2024.09-SP2/linux/lib \
--Wl,-rpath-link=./   objs/amcQw_d.o   _33560_archive_1.so _prev_archive_1.so   SIM_l.o \
+-Wl,-rpath-link=./   objs/amcQw_d.o   _4398_archive_1.so _prev_archive_1.so   SIM_l.o \
 rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o        \
 -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/vcs_tls.o \
 -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   \
@@ -62,5 +62,5 @@ rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o       
 ../simv up to date
 make[1]: Leaving directory '/home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab4/csrc' \
 
-CPU time: .209 seconds to compile + .141 seconds to elab + .115 seconds to link
+CPU time: .207 seconds to compile + .138 seconds to elab + .117 seconds to link
 Verdi KDB elaboration done and the database successfully generated

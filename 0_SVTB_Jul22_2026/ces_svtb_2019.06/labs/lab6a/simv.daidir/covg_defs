@@ -1,0 +1,86 @@
+global coverage_group 0 0 test::Scoreboard::router_cov __coverage_Scoreboard.router_cov unused_Scoreboard_router_cov_loop_label test 0 1 0 0 0  ( 0 
+)
+ 1 1
+ 0 70 /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab6a/Scoreboard.sv
+ 20 0 0 0 1 0 0 0 0  1
+0
+0
+0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+0
+0
+0
+64
+0
+ 0
+
+2
+0
+1
+0
+ 2 sa 21 0 0 0 0 0 0 41 Scoreboard::test_Scoreboard_router_cov_fn 41 Scoreboard::test_Scoreboard_router_cov_fn 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 4 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 da 22 0 0 0 0 0 0 43 Scoreboard::test_Scoreboard_router_cov_fn_0 43 Scoreboard::test_Scoreboard_router_cov_fn_0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 4 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 13 router_cov_cc 0 23 0 0 -1 0 0 0 0 2 0 1 0 -1 0 0 0
+ 0
+ 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+end_coverage_group

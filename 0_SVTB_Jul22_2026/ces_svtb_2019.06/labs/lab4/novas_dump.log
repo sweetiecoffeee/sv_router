@@ -161,8 +161,8 @@ argv[1]=-l
 argv[2]=simv.log
 argv[3]=+ntb_random_seed=1
 162 profile - 100
-          CPU/Mem usage: 0.050 sys,  0.120 user,  198.77M mem
-163 Elapsed time:    0:00:00    Thu Jul 23 16:58:53 2026
+          CPU/Mem usage: 0.040 sys,  0.130 user,  198.82M mem
+163 Elapsed time:    0:00:01    Fri Jul 24 09:49:35 2026
 164 User CPU time used: 0 seconds
 165 System CPU time used: 0 seconds
 166 pliAppInit
@@ -191,55 +191,55 @@ argv[3]=+ntb_random_seed=1
 189 *Verdi* : Begin traversing the scopes, layer (0).
 190 *Verdi* : End of traversing.
 191 pliAppHDL_DumpVarComplete traverse var: profile - 
-          CPU/Mem usage: 0.050 sys,  0.130 user,  292.76M mem
-                   incr: 0.000 sys,  0.010 user,  7.67M mem
-                   accu: 0.000 sys,  0.010 user,  7.67M mem
-              accu incr: 0.000 sys,  0.010 user,  7.67M mem
+          CPU/Mem usage: 0.040 sys,  0.130 user,  292.77M mem
+                   incr: 0.000 sys,  0.000 user,  7.66M mem
+                   accu: 0.000 sys,  0.000 user,  7.66M mem
+              accu incr: 0.000 sys,  0.000 user,  7.66M mem
 
           Count usage: 454 var,  360 idcode,  223 callback
                  incr: 454 var,  360 idcode,  223 callback
                  accu: 454 var,  360 idcode,  223 callback
             accu incr: 454 var,  360 idcode,  223 callback
-192 Elapsed time:    0:00:00    Thu Jul 23 16:58:53 2026
+192 Elapsed time:    0:00:01    Fri Jul 24 09:49:35 2026
 193 User CPU time used: 0 seconds
 194 System CPU time used: 0 seconds
 195 pliAppHDL_DumpVarComplete: profile - 
-          CPU/Mem usage: 0.050 sys,  0.130 user,  293.81M mem
+          CPU/Mem usage: 0.040 sys,  0.130 user,  293.83M mem
                    incr: 0.000 sys,  0.000 user,  1.05M mem
-                   accu: 0.000 sys,  0.010 user,  8.72M mem
+                   accu: 0.000 sys,  0.000 user,  8.72M mem
               accu incr: 0.000 sys,  0.000 user,  1.05M mem
 
           Count usage: 454 var,  360 idcode,  223 callback
                  incr: 0 var,  0 idcode,  0 callback
                  accu: 454 var,  360 idcode,  223 callback
             accu incr: 0 var,  0 idcode,  0 callback
-196 Elapsed time:    0:00:00    Thu Jul 23 16:58:53 2026
+196 Elapsed time:    0:00:01    Fri Jul 24 09:49:35 2026
 197 User CPU time used: 0 seconds
 198 System CPU time used: 0 seconds
 199 End of simulation at 15462500
-200 Memory usage: 306.700 M
+200 Memory usage: 306.717 M
 201 Maximum resident set size: 152 MB
-202 Hard page faults: 0
-203 Soft page faults: 48256
-204 Elapsed time:    0:00:00    Thu Jul 23 16:58:53 2026
+202 Hard page faults: 1
+203 Soft page faults: 48247
+204 Elapsed time:    0:00:01    Fri Jul 24 09:49:35 2026
 205 User CPU time used: 0 seconds
 206 System CPU time used: 0 seconds
 207 Begin FSDB profile info:
 208 FSDB Writer : bc1(42794) bcn(93450) mtf/stf(0/0)
-FSDB Writer elapsed time : flush(0.010915) io wait(0.000000) theadpool wait(0.000000)
+FSDB Writer elapsed time : flush(0.011309) io wait(0.000000) theadpool wait(0.000000)
 FSDB Writer cpu time : MT Compression : 0
 209 End FSDB profile info
 210 FSDB closed. Name: novas.fsdb Size: 661425131427
 211 Parallel profile     - ProducerThread:1 ConsumerThread:1 Buffer:64MB
 212                      - BlockUsed:1 Acquire:0 BufferUsed:1972198
 213                      - Flush:2 Expand:0 ProducerWait:0 ConsumerWait:0
-214                      - MainProducerTime:0.256654575 TotalConsumerTime:0.000000000
-215                      - ElapsedTime:0.096554000
+214                      - MainProducerTime:0.251275210 TotalConsumerTime:0.000000000
+215                      - ElapsedTime:0.096871000
 216 Producer   0 profile - BlockUsed:2 Acquire:0 BufferUsed:1972198
 217 Consumer   0 profile - Affinity:-1 CPUTime:0.000000000 LifeTime:0.000000000 (-nan%)
 218                      - BlockUsed:2 Acquire:0 BufferUsed:1972198
 219 SimExit
-220 Elapsed time:    0:00:00    Thu Jul 23 16:58:53 2026
+220 Elapsed time:    0:00:01    Fri Jul 24 09:49:35 2026
 221 User CPU time used: 0 seconds
 222 System CPU time used: 0 seconds
 223 Sim process exit

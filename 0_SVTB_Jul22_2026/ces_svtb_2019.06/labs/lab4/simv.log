@@ -1,7 +1,7 @@
 Command: /home/idec/0_SVTB_Jul22_2026/ces_svtb_2019.06/labs/lab4/./simv -l simv.log +ntb_random_seed=1
 Chronologic VCS simulator copyright 1991-2024
 Contains Synopsys proprietary information.
-Compiler version W-2024.09-SP2; Runtime version W-2024.09-SP2;  Jul 23 16:58 2026
+Compiler version W-2024.09-SP2; Runtime version W-2024.09-SP2;  Jul 24 09:49 2026
 *Verdi* Loading libsscore_vcs202409.so
 FSDB Dumper for VCS, Release Verdi_W-2024.09-SP2, Linux, 03/03/2025
 (C) 1996 - 2025 by Synopsys, Inc.
@@ -465,5 +465,5 @@ $finish called from file "./test.sv", line 141.
 $finish at simulation time 1546250.0ns
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 1546250000 ps
-CPU Time:      0.250 seconds;       Data structure size:   0.0Mb
-Thu Jul 23 16:58:53 2026
+CPU Time:      0.240 seconds;       Data structure size:   0.0Mb
+Fri Jul 24 09:49:35 2026

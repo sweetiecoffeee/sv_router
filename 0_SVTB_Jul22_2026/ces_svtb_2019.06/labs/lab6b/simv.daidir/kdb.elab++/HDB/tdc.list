@@ -1,0 +1,14 @@
+../../rtl/router.v
+./router_io.sv
+./router_test_pkg.sv
+./router_test_top.sv
+./test.sv
+Driver.sv
+DriverBase.sv
+Environment.sv
+Generator.sv
+Packet.sv
+Receiver.sv
+ReceiverBase.sv
+Scoreboard.sv
+router_test.h

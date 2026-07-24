@@ -44,9 +44,9 @@ vcs.log
 ./router_io.sv
 ./test.sv
 ../../rtl/bad/router.v
-63
+64
 XDG_VTNR=2
-XDG_SESSION_TYPE=wayland
+XDG_SESSION_TYPE=x11
 XDG_SESSION_ID=6
 XDG_SESSION_DESKTOP=gnome
 XDG_SEAT=seat0
@@ -54,8 +54,8 @@ XDG_RUNTIME_DIR=/run/user/1000
 XDG_MENU_PREFIX=gnome-
 XDG_DATA_DIRS=/home/idec/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/
 XDG_CURRENT_DESKTOP=GNOME
-XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.MVL6S3
-WAYLAND_DISPLAY=wayland-0
+XAUTHORITY=/run/user/1000/gdm/Xauthority
+WINDOWPATH=2
 VTE_VERSION=5204
 VMR_MODE_FLAG=32
 VERDI_HOME=/tools/synopsys/Verdi/W-2024.09-SP2/
@@ -98,12 +98,13 @@ KDEDIRS=/usr
 HOSTTYPE=x86_64-linux
 GROUP=idec
 GNOME_TERMINAL_SERVICE=:1.73
-GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/1f861e4a_36dc_44fd_bfdc_fe6fa5f9e173
+GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/c2f6af45_64eb_48a0_a1f1_d7c59ebcf223
 GNOME_DESKTOP_SESSION_ID=this-is-deprecated
 GJS_DEBUG_TOPICS=JS ERROR;JS LOG
 GJS_DEBUG_OUTPUT=stderr
 GDM_LANG=ko_KR.UTF-8
 GDMSESSION=gnome
+GDK_BACKEND=x11
 DESKTOP_SESSION=gnome
 DEBUGINFOD_URLS=https://debuginfod.centos.org/
 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
@@ -113,7 +114,7 @@ COLORTERM=truecolor
 7
 1784792720 Packet.sv
 1784776153 ../../rtl/bad/router.v
-1784793513 ./test.sv
+1784854147 ./test.sv
 1784784317 ./router_io.sv
 1784784317 ./router_test_top.sv
 1741064136 /tools/synopsys/Verdi/W-2024.09-SP2//share/PLI/VCS/LINUX/verdi.tab
@@ -123,5 +124,5 @@ COLORTERM=truecolor
 1740889114 /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/liberrorinf.so
 1740889109 /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/libsnpsmalloc.so
 1740889102 /tools/synopsys/VCS/W-2024.09-SP2/linux/lib/libvfs.so
-1784793533 simv.daidir
+1784854174 simv.daidir
 -1 partitionlib

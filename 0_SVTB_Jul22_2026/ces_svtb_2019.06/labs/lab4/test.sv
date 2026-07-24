@@ -133,7 +133,7 @@ program automatic test(router_io.TB rtr_io);
 	  string message;
 	  static int pkts_checked = 0;
 
-	  if(pkt2cmp.compare(pkt2cmp, message)) $display("[NOTE]%t Packet #%0d %s", $realtime, pkts_checked++, message);
+	  if(pkt2send.compare(pkt2cmp, message)) $display("[NOTE]%t Packet #%0d %s", $realtime, pkts_checked++, message);
 	  else begin
 		  $display("\n%m\n[ERROR]%t Packet #%0d %s", $realtime, pkts_checked, message);
 		  pkt2send.display("ERROR");

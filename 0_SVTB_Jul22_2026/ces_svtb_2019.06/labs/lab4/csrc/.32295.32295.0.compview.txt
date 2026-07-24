@@ -1,9 +1,0 @@
-{"vcs1":{"timestamp_begin":1784793523.001139097, "rt":1.24, "ut":0.17, "st":0.04}}
-{"vcselab":{"timestamp_begin":1784793524.270242829, "rt":0.16, "ut":0.11, "st":0.02}}
-{"link":{"timestamp_begin":1784793524.452426511, "rt":0.09, "ut":0.07, "st":0.01}}
-{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1784793522.784032752}
-{"VCS_COMP_START_TIME": 1784793522.784032752}
-{"VCS_COMP_END_TIME": 1784793524.592299009}
-{"VCS_USER_OPTIONS": "-l vcs.log -sverilog -kdb -debug_access+all ./router_test_top.sv ./router_io.sv ./test.sv ../../rtl/router.v +vcs+vcdpluson -lca"}
-{"vcs1": {"peak_mem": 300476}}
-{"vcselab": {"peak_mem": 154420}}

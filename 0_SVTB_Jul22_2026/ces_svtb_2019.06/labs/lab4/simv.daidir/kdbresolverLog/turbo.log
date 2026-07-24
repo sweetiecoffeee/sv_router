@@ -1,3 +1,3 @@
 Command Line: /tools/synopsys/VCS/W-2024.09-SP2//linux/bin/elabcom -simflow -KDBRESOLVER -simvdaidir simv.daidir -saveLevel -ssv -ssy -q -logdir simv.daidir/kdbresolverLog
 uname(Linux train15 4.18.0-553.el8_10.x86_64 #1 SMP Fri May 24 13:05:10 UTC 2024 x86_64)
-au time 1.016952 0.005604 0.004557 delta 15577088 15577088 total 163020800 163020800
+au time 1.069412 0.005673 0.004744 delta 15577088 15577088 total 163020800 163020800
